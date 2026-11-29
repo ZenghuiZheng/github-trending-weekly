@@ -1,0 +1,2130 @@
+{
+  "version": 1,
+  "since": "monthly",
+  "capturedAt": "2026-11-29T22:27:13.104Z",
+  "capturedAtCN": "2026-11-30 06:27:13",
+  "dateKey": "2026-11-30",
+  "window": {
+    "startISO": "2026-11-01",
+    "endISO": "2026-11-30",
+    "year": 2026,
+    "month": 11,
+    "label": "2026-11-01 至 2026-11-30（过去 30 日）"
+  },
+  "source": "https://api.github.com/search/repositories（分层查询：近 1 月新建 / 近 3 月新建 / 近 6 月新建）",
+  "snapshotFile": null,
+  "threshold": 0,
+  "maxItems": 20,
+  "totalParsed": 196,
+  "passedCount": 196,
+  "items": [
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "lang": "TypeScript",
+      "desc": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 288756,
+      "forks": 36104,
+      "gain": 80210,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "createdAt": "2026-08-13T11:56:32Z",
+      "pushedAt": "2026-11-28T12:36:09Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 0,
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "homepage": "https://deepseek.com/harness",
+      "defaultBranch": "master",
+      "createdInWindow": false,
+      "_tier": "近 6 月新建",
+      "_ageDays": 108,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "ai-agents, cordis, dsh, dsh-plugin",
+      "ageDays": 108,
+      "isNew": false,
+      "relativeHeatPct": 27.8,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "1 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [
+          "npx @deepseek-ai/dsh web",
+          "git clone https://github.com/deepseek-ai/deepseek-harness.git\ncd deepseek-harness\npnpm install\npnpm run build\npnpm dsh web"
+        ],
+        "intro": "English | [中文](README.zh.md) DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com). It is built on an **everything-is-a-plugin** architecture and powered by [Cordis](https://github.com/cordiverse/cordis), whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512). Documentation: [https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harne",
+        "found": true,
+        "source": "api",
+        "readmeLength": 2669
+      }
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "lang": "Rust",
+      "desc": "Craft Anything: understand how any software works, and craft your own.",
+      "stars": 45666,
+      "forks": 9008,
+      "gain": 45666,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/storytold/craft-anything",
+      "createdAt": "2026-10-31T14:50:00Z",
+      "pushedAt": "2026-11-29T21:42:51Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "openIssues": 434,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 29,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 29,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [
+          "git clone https://github.com/storytold/craft-anything && cd craft-anything\ncargo run --release -p craft-anything                # the desktop app\ncargo install --path apps/craft-anything-cli         # the CLI, as `craft-anything-cli`\ncraft-anything-cli doctor                            # checks the install, coding agents and engines",
+          "ver=0.2.0   # change this to the version you want\ncurl -fLO \"https://github.com/storytold/craft-anything/releases/download/v$ver/craft-anything-cli-$ver-macos-universal.zip\"\nditto -x -k \"craft-anything-cli-$ver-macos-universal.zip\" .\nmkdir -p ~/.local/bin\nmv \"craft-anything-cli-$ver-macos-universal/craft-anything-cli\" ~/.local/bin/\n~/.local/bin/craft-anything-cli --version"
+        ],
+        "intro": " Point it at a target, say what you want, and it studies the original with real inspection tools,<br> has a coding agent build a new project, checks the result against the original and refines it. > [!NOTE] > **ArtCraft is a community of artists from all walks of life.** Painters, photographers, > filmmakers, illustrators, designers, animators, hobbyists, and people who picked up a pencil > last week. If you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).*",
+        "found": true,
+        "source": "api",
+        "readmeLength": 28010
+      }
+    },
+    {
+      "repo": "Gathin23/cleanyourtv",
+      "lang": "Python",
+      "desc": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "stars": 61914,
+      "forks": 8192,
+      "gain": 42214,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "createdAt": "2026-10-17T08:12:35Z",
+      "pushedAt": "2026-11-29T12:04:05Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "openIssues": 164,
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "fire-tv",
+        "google-tv",
+        "launcher",
+        "privacy",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "vibe-coding",
+        "xiaomi"
+      ],
+      "homepage": "https://cleanyour.tv",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 44,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal",
+      "ageDays": 43,
+      "isNew": true,
+      "relativeHeatPct": 68.2,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quick start",
+        "installSection": "## Quick start\n\n| You have | Do this |\n|---|---|\n| **A computer** | Use the prompt with a coding assistant: the three steps below. |\n| **A computer, no coding assistant** | Run the three steps yourself: the commands are in [Doing it by hand](#doing-it-by-hand). |\n| **A phone or laptop, no coding assistant** | Pick one of the [community apps](https://cleanyour.tv/app): free, open-source apps built on these TV lists by independent developers. |\n\nThe three steps below are written for a coding assistant: the computer needs to be on the same Wi-Fi as\nthe TV, with a shell on it, plus Python 3, a JDK from 17 through 22, and Android SDK platform 34\nwith build-tools 34 (the assistant builds the launcher there).\nWithout an assistant, [Doing it by hand](#doing-it-by-hand)\nis the same job, run by you, and it has the install commands.\n\nAny of these work: Claude Code (on [0G Private Computer](https://pc.0g.ai/?utm_source=cleanyourtv&utm_medium=github&utm_campaign=readme) or an [Anthropic plan](https://claude.com/pricing)), [Codex](https://github.com/openai/codex), [Gemini CLI](https://github.com/google-gemini/gemini-cli), [Antigravity CLI](https://antigravity.google/product/antigravity-cli) or [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).\n\n| Where | What to do |\n|---|---|\n| **1. On the TV** | Settings → Device Preferences → About → press OK on **Build** seven times → back → Developer options → **USB debugging** on. If you see a Network or ADB debugging toggle, turn that on too. Keep the TV on. |\n| **2. On your computer** | Clone the repo and open that folder in your assistant (`git clone https://github.com/Gathin23/cleanyourtv`), then paste [`PROMPT.md`](PROMPT.md) and fill in your TV model. |\n| **3. Follow along** | Accept \"Allow USB debugging?\" on the TV, then answer the checklist: which apps you use, the dock size and app order, whether to keep the voice assistant, Chromecast and updates. |\n\nCloning matters: the assistant reuses this repo's `tools/disable.sh` and `launcher/build-and-install.sh`\ninstead of writing its own, and that is where the backup, the Home guard and the restore record live.\n\nThe assistant backs up, debloats, builds and installs the launcher, and checks each step with\nscreenshots pulled from the TV. With this repo as context it takes about fifteen minutes.",
+        "installCommands": [
+          "python -m venv tools\\venv; tools\\venv\\Scripts\\python.exe -m pip install -r tools\\requirements.txt\npowershell -ExecutionPolicy Bypass -File launcher\\build-and-install.ps1 -TvHost 192.168.1.50\npowershell -ExecutionPolicy Bypass -File tools\\disable.ps1 -TvHost 192.168.1.50 examples\\xiaomi-mi-tv-4a\\debloat.txt\npowershell -ExecutionPolicy Bypass -File tools\\restore.ps1 -TvHost 192.168.1.50 examples\\xiaomi-mi-tv-4a\\debloat.txt\npowershell -ExecutionPolicy Bypass -File tools\\theme.ps1 -TvHost 192.168.1.50 themes\\aurora",
+          "tools/venv/bin/pip install -r tools/requirements-photos.txt\n   tools/venv/bin/python -I tools/wallpaper_prep.py ~/Pictures/trip mytheme/wallpapers"
+        ],
+        "intro": " Read in: <a href=\"README.he.md\" lang=\"he\" dir=\"rtl\">עברית</a> · <a href=\"README.zh-CN.md\">简体中文</a> · <a href=\"README.zh-TW.md\">正體中文</a> · <a href=\"README.vi.md\">Tiếng Việt</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.it.md\">Italiano</a> · <a href=\"README.pt-BR.md\">Português</a> · <a href=\"README.nl.md\">Nederlands</a> · <a href=\"README.de.md\">Deutsch</a> · <a href=\"README.uk.md\">Українська</a> · <a href=\"README.tr.md\">Türkçe</a> · <a href=\"README.uz.md\">Oʻzbekcha</a> · <a href=\"README.",
+        "found": true,
+        "source": "api",
+        "readmeLength": 42777
+      }
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "lang": "JavaScript",
+      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "stars": 90617,
+      "forks": 2574,
+      "gain": 41190,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "createdAt": "2026-09-24T16:17:19Z",
+      "pushedAt": "2026-11-29T15:37:26Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "openIssues": 119,
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 66,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "ai-agents, deepseek, deepseek-harness, developer-tools, dsh, dsh-plugin",
+      "ageDays": 66,
+      "isNew": true,
+      "relativeHeatPct": 45.5,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## 快速开始",
+        "installSection": "## 快速开始\n\n### 装进 dsh（推荐）\n\n在 dsh 的插件管理器里添加本仓库，或者用命令行：\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n装完重启应用一次，`--profile` 填你实际使用的 profile 名称。桌面端（Electron）的 profile 只允许桌面应用自己管理，这种情况请在桌面端的插件管理器里安装。\n\n### 从 npm 装\n\n本仓库发布的是带 scope 的 `@ebony-vinyl/dsh-our-free-model`：\n\n```\ndsh plugin --profile web add @ebony-vinyl/dsh-our-free-model\n```\n\n不写版本号就装 npm 上的最新版。\n\nnpm 上那个裸名的 `dsh-our-free-model` 由第三方打包，与本仓库不一致：`index.js` 与 `client.js` 被改动，还多出本仓库从未有过的 `src/channel-visibility.js`。装它拿不到签名清单校验与应用内升级。\n\n### 桌面安装包\n\nWindows 版随 Release 发布。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `<DSH_HOME>/profiles/<profile>/vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-2.9.2.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n### 独立本地服务\n\n不装 dsh 也能跑，在完整仓库根目录执行：\n\n```\nnpm run start:standalone\n```\n\n默认数据目录 `~/.our-free-model`，端口 18900，拥有自己的 API Key，不读取插件数据。启动后打开终端打印的一次性管理链接即可使用，详见[独立服务说明](packages/standalone/README.md)。\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。",
+        "installCommands": [],
+        "intro": "**简体中文** | [English](README_EN.md) > 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。 > > *Install the plugin in dsh to use the free lane without signing in, creating an > account, or entering an API key.* > > 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出， > 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。",
+        "found": true,
+        "source": "api",
+        "readmeLength": 18381
+      }
+    },
+    {
+      "repo": "storytold/photocraft",
+      "lang": "Rust",
+      "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "stars": 82145,
+      "forks": 14428,
+      "gain": 41073,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/storytold/photocraft",
+      "createdAt": "2026-09-30T13:37:48Z",
+      "pushedAt": "2026-11-29T21:35:40Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "openIssues": 6335,
+      "topics": [
+        "art",
+        "image-editing",
+        "image-editing-software",
+        "image-editor",
+        "images",
+        "photo-editing",
+        "rust"
+      ],
+      "homepage": "https://getartcraft.com/apps/photocraft",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 60,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "art, image-editing, image-editing-software, image-editor, images, photo-editing",
+      "ageDays": 60,
+      "isNew": true,
+      "relativeHeatPct": 50,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "慎用",
+      "maintenanceNote": "未处理 issue 6335 个",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [
+          "git clone https://github.com/storytold/photocraft\ncd photocraft\ncargo run --release -p photocraft -- image.psd   # the desktop app\ncargo test --workspace                           # the test suite",
+          "git clone https://github.com/storytold/craft-fonts ../craft-fonts\nCRAFT_FONTS_DIR=\"$PWD/../craft-fonts\" cargo run --release -p photocraft"
+        ],
+        "intro": " Layers, masks, adjustment layers, layer styles, type, vectors, brushes and real PSD files,<br> in a native app written entirely in Rust. Open source, offline, and yours. > [!NOTE] > **ArtCraft is a community of artists from all walks of life.** Digital, generative, music, > games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).** The menus, shortcuts, panels and tools are where your hands expect them, from ⌘J to ⇧⌘D. If you know Photoshop, y",
+        "found": true,
+        "source": "api",
+        "readmeLength": 36525
+      }
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "lang": "JavaScript",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 201412,
+      "forks": 11480,
+      "gain": 35335,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "pushedAt": "2026-11-22T02:31:58Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 366,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "homepage": "https://ponytail.dev",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 6 月新建",
+      "_ageDays": 171,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor-rules",
+      "ageDays": 170,
+      "isNew": false,
+      "relativeHeatPct": 17.5,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "7 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\n**Claude Code**, as two separate prompts:\n\n```\n/plugin marketplace add DietrichGebert/ponytail\n```\n```\n/plugin install ponytail@ponytail\n```\n\n**Codex:**\n\n```bash\ncodex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail\n```\n\nThen open `/hooks` in Codex, trust its two lifecycle hooks, and start a new thread.\n\n**Any other agent:** copy [`AGENTS.md`](AGENTS.md) into your project, or ask your agent to install [`skills/ponytail/SKILL.md`](skills/ponytail/SKILL.md) as a skill. Step by step for Copilot, Cursor, OpenCode, Gemini and the rest: **[INSTALL.md](INSTALL.md)**.\n\nThat was it. He'd be proud. He won't say it.\n\nActive every session, with a handful of commands (see [Commands](#commands)). `/ponytail ultra` exists for when the codebase has wronged you personally. Startup and mode-change text shows the current mode.\n\nOnly install ponytail from `DietrichGebert/ponytail` on GitHub or `@dietrichgebert/ponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is not mine.",
+        "installCommands": [],
+        "intro": "--- --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Ponytail puts him inside your AI agent. Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path traversal, forged tokens, rate limiting, malformed CSV rows, caching) it passed all 30 runs: le",
+        "found": true,
+        "source": "api",
+        "readmeLength": 15052
+      }
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "lang": "Dart",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 34559,
+      "forks": 1667,
+      "gain": 28799,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "createdAt": "2026-10-25T08:09:52Z",
+      "pushedAt": "2026-11-29T19:32:14Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 1125,
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 36,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness",
+      "ageDays": 35,
+      "isNew": true,
+      "relativeHeatPct": 83.3,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## 安装",
+        "installSection": "## 安装\n\n安装要求为 Android 8.0（API 26）及以上。Release 页面上的 **arm64** 安装包适用于常见的 64 位 Android 手机；x86_64 设备和模拟器用的 x64 包在发布说明末尾的「其他版本下载」里。仓库没有 32 位 ARM 构建。\n\n1. 从 [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) 或[官网下载页](https://go.dshtui.com/download)下载对应架构的 APK，并按系统提示允许该安装来源。\n2. 首次启动时，选择在本机安装运行环境，或连接远程主机。\n3. 为所选主机配置模型和所需凭据，再开始对话；部分远程渠道需要在主机侧配置。\n\n仅连接远程主机时，不必在手机上安装本机运行环境。手机操控只对正常模式下的本机引擎开放，需要按界面说明开启无障碍等权限；不打扰模式另外要求 Android 14 及以上，以及 Shizuku 或自连 ADB。首次使用可按[使用指南](docs/guide/README.md)逐项配置。\n\n本地引擎默认使用 PRoot 兼容启动。开发者选项中的直接启动默认关闭，开启后的兼容性和回退方式见[常见问题](docs/guide/zh/11-faq.md)。当前 Android 构建以 APK 侧载为目标，不是 Google Play 发布配置。",
+        "installCommands": [
+          "git clone https://github.com/ccch1mneyyy/dsh-go.git\ncd dsh-go\n\nbash tooling/setup-toolchain.sh\nsource tooling/env.sh\nflutter --version\njava -version\n\nbash runtime/build-runtime.sh arm64-v8a\nDSH_BETA_TOKEN_FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon"
+        ],
+        "intro": " DeepSeek Harness 的手机应用：Android 版已发布；iOS 版仍在开发和真机测试，需在 Mac 上自行签名编译（<a href=\"app/ios/README.md\">iOS 工程</a> · <a href=\"docs/architecture.md\">架构</a>）。 DSH Go 提供聊天界面、本机运行环境和远程连接，是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的第三方项目。运行在手机上的是 DSH 引擎；模型请求仍由你配置的模型提供方处理。 - **本机运行**：在 App 内安装 Ubuntu、Node.js 与 DSH 运行环境，无需 Root 或另装 Termux。 - **远程连接**：通过 SSH 或李国宝老师开发的 [DSHarness Remote](https://github.com/liguobao/ds-harness-remote) 使用电脑、服务器上的 DSH。 - **聊天与工具**：切换模型，发送图片、使用语音输入，处理工具审批",
+        "found": true,
+        "source": "api",
+        "readmeLength": 14815
+      }
+    },
+    {
+      "repo": "eternity4719/HowToLiveBetter",
+      "lang": "HTML",
+      "desc": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
+      "stars": 77990,
+      "forks": 6905,
+      "gain": 27854,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/eternity4719/HowToLiveBetter",
+      "createdAt": "2026-09-07T01:53:36Z",
+      "pushedAt": "2026-11-29T07:18:30Z",
+      "license": "CC-BY-4.0",
+      "archived": false,
+      "openIssues": 16,
+      "topics": [],
+      "homepage": "https://eternity4719.github.io/HowToLiveBetter/",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 84,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "",
+      "ageDays": 83,
+      "isNew": true,
+      "relativeHeatPct": 35.7,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [
+          "git clone https://github.com/eternity4719/HowToLiveBetter.git\ncd HowToLiveBetter\npython -m http.server 8000"
+        ],
+        "intro": "讲怎么活得久、怎么少生病，出了意外怎么救。讲怎么少花冤枉钱，哪些事会让人被骗、摊上官司。讲没工作没钱时能去领什么，开店、开公司、做网站要办什么手续。也讲恋爱结婚生孩子、出国和学手艺。法律、医保、社保这些制度上的内容，按中国大陆的现行规定写。<br> 785 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引期刊论文和官方文件，少数官方不公开的案件引署名的原创新闻报道并附网页存档。 不用全做：这是一份备选单，不是任务清单——挑走一两条就算数，作者自己也没做到其中大部分。 书里的内容可能过时，也可能有错。不少政策各地执行不一样。真去办事、看病、打官司时，以当地部门、医生和律师的说法为准。发现写错了，欢迎[提 issue](https://github.com/eternity4719/HowToLiveBetter/issues)。 **电子书平台上的官方版本由果麦文化独家出品**，2026 年 10 月上架，其他版本都不是官方的。本页的网页版、EPUB、PDF 照旧免费，更新也最快。 AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担保签不",
+        "found": true,
+        "source": "api",
+        "readmeLength": 23575
+      }
+    },
+    {
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "lang": "TypeScript",
+      "desc": "Towards a More Autonomous Agent System",
+      "stars": 24823,
+      "forks": 3139,
+      "gain": 24823,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "createdAt": "2026-10-31T09:32:46Z",
+      "pushedAt": "2026-11-03T09:29:14Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 30,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 29,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "维护中",
+      "maintenanceNote": "最近提交在 26 天前",
+      "install": {
+        "installHeading": "## Setup",
+        "installSection": "## Setup\n\nSetup has many steps, so an agent does it with you. Ask your coding agent:\n\n> Read SETUP.md in this repository and set up dsh-superagent with me.\n\nIt asks one short question at a time, shows the full plan once, and then installs and configures everything. [SETUP.md](SETUP.md) is what it follows.",
+        "installCommands": [],
+        "intro": "> **Research prototype for reference only, not an official DeepSeek product.** This code grew out of our team's day-to-day development work, with much of the engineering done by coding agents. Treat it as research code, not production-ready software. It may still contain bugs, and its coding style and engineering practices may be inconsistent. Review and adapt it before using it in your own environment. > > We have adapted it for publication, so it is not identical to our internal version or the",
+        "found": true,
+        "source": "api",
+        "readmeLength": 2571
+      }
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "lang": "JavaScript",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 80065,
+      "forks": 5448,
+      "gain": 24681,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "createdAt": "2026-06-18T14:08:44Z",
+      "pushedAt": "2026-09-14T19:29:02Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 145,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 6 月新建",
+      "_ageDays": 164,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 164,
+      "isNew": false,
+      "relativeHeatPct": 30.8,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "维护中",
+      "maintenanceNote": "最近提交在 76 天前",
+      "install": {
+        "installHeading": "## Installation",
+        "installSection": "## Installation\n\nInstall the skill with the [Skills CLI](https://skills.sh):\n\n```bash\nnpx skills add https://github.com/cloudflare/security-audit-skill \\\n  --skill security-audit\n```\n\nUse `--global` for a user-level installation:\n\n```bash\nnpx skills add https://github.com/cloudflare/security-audit-skill \\\n  --skill security-audit \\\n  --global\n```\n\nRun `npx skills --help` for agent-selection and non-interactive options.",
+        "installCommands": [
+          "npx skills add https://github.com/cloudflare/security-audit-skill \\\n  --skill security-audit",
+          "npx skills add https://github.com/cloudflare/security-audit-skill \\\n  --skill security-audit \\\n  --global"
+        ],
+        "intro": "A coding-agent skill that turns your agent into a security auditor. It orchestrates isolated agents through reconnaissance, coverage-led hunting, candidate validation, structured output, independent record verification, and target-neutral reporting. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness). The harness grew into a multi-stage, fleet-wide system;",
+        "found": true,
+        "source": "api",
+        "readmeLength": 6946
+      }
+    },
+    {
+      "repo": "heydamir/unslop",
+      "lang": "JavaScript",
+      "desc": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "stars": 23546,
+      "forks": 1482,
+      "gain": 22786,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/heydamir/unslop",
+      "createdAt": "2026-10-29T15:41:21Z",
+      "pushedAt": "2026-11-15T00:55:20Z",
+      "license": "CC-BY-4.0",
+      "archived": false,
+      "openIssues": 24,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 31,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "",
+      "ageDays": 31,
+      "isNew": true,
+      "relativeHeatPct": 96.8,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "14 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\nFor Claude Code, install it as a plugin. Run this in a terminal to get it in every project:\n\n```bash\nclaude plugin install unslop --marketplace heydamir/unslop\n```\n\nOn an older Claude Code without `--marketplace`, the same in two steps:\n\n```bash\nclaude plugin marketplace add heydamir/unslop\nclaude plugin install unslop@heydamir\n```\n\nTo get it in a single project only, run the install from that project's root folder, the one you start Claude Code in, and add `--scope local`. To turn it on for everyone who works in the project, add `--scope project` instead and commit `.claude/settings.json`. Each teammate then runs this once in their own copy of the project:\n\n```bash\nclaude plugin marketplace add heydamir/unslop\nclaude plugin install unslop@heydamir --scope project\n```\n\nThen start a new Claude Code session, or run `/reload-plugins` in one that is already open.\n\nTo update, run `claude plugin update unslop@heydamir`, or turn on auto-update for the heydamir marketplace under Marketplaces in `/plugin`.\n\nIf you copied unslop into `~/.claude/skills/` or a project's `.claude/skills/` before, delete that copy, or `/unslop` keeps running it instead of the plugin.\n\nFor Codex, ask it to install the skill straight from this repo.\n\n```\n$skill-installer install https://github.com/heydamir/unslop/tree/main/skills/unslop\n```\n\nOr copy it by hand into `~/.agents/skills/`, or into `.agents/skills/` inside a single project.\n\n```bash\ngit clone https://github.com/heydamir/unslop\nmkdir -p ~/.agents/skills && cp -r unslop/skills/unslop ~/.agents/skills/\n```\n\nFor Google Antigravity, copy the skill into your skills folder.\n\n```bash\ngit clone https://github.com/heydamir/unslop\nmkdir -p ~/.gemini/config/skills && cp -r unslop/skills/unslop ~/.gemini/config/skills/\n```\n\nFor a single project, copy it into `.agents/skills/` inside that project instead.\n\nTo snapshot a live site or create a story video, install Playwright and its Chromium browser from the project directory where you run the skill:\n\n```bash\nnpm install -D playwright\nnpx playwright install chromium\n```\n\nStory videos also require ffmpeg installed and available on your PATH.",
+        "installCommands": [
+          "git clone https://github.com/heydamir/unslop\nmkdir -p ~/.agents/skills && cp -r unslop/skills/unslop ~/.agents/skills/",
+          "git clone https://github.com/heydamir/unslop\nmkdir -p ~/.gemini/config/skills && cp -r unslop/skills/unslop ~/.gemini/config/skills/",
+          "npm install -D playwright\nnpx playwright install chromium"
+        ],
+        "intro": "Created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the [Unslopping series](https://x.com/heydamir/status/2115063463063998736) on X. unslop is a skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface with its own character. It finds the slop first, the purple gradients, glows, emoji labels, shouty copy and uneven spacing, then sets a direction from your product and fixes the screen pass by pass like a designer ",
+        "found": true,
+        "source": "api",
+        "readmeLength": 4846
+      }
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "lang": "C++",
+      "desc": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+      "stars": 49189,
+      "forks": 5577,
+      "gain": 22359,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Niko1221/Strata",
+      "createdAt": "2026-09-24T16:40:20Z",
+      "pushedAt": "2026-11-28T17:27:31Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 1845,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 66,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "",
+      "ageDays": 66,
+      "isNew": true,
+      "relativeHeatPct": 45.5,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "1 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\n<a id=\"option-a-the-strata-app\"></a>\n\n### Desktop app\n\n**[Download Strata for Windows, Linux or Mac →](https://github.com/Niko1221/Strata/releases/latest)**\n\nInstall the app, choose a model, and start chatting. There is one installer for each system. On first start the app\ndownloads the engine for your graphics card. [Help with the installer](docs/INSTALL.md#the-app).\n\n<sub>Files: `Strata-0.2.23-windows-x64-setup.exe` · `Strata-0.2.23-linux-x86_64.AppImage` · `Strata-0.2.23-macos-arm64.dmg`</sub>\n\n<p align=\"center\">\n  <img src=\"docs/media/app-chat.png\" width=\"900\" alt=\"Strata desktop app with a chat and live code preview side by side\">\n  <br><sub>Chat, files and a live preview in one window.</sub>\n</p>\n\n<a id=\"option-b-the-terminal-one-line\"></a>\n\n### Terminal app\n\nPrefer the terminal? Install Strata, then run **`strata launch`**.\n\n<details open>\n<summary><b>Install commands</b></summary>\n\n**Linux / Mac**\n\n```sh\ncurl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n```\n\n**Windows PowerShell**\n\n```powershell\nirm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex\n```\n\nOn Windows, open a new terminal afterwards. Then:\n\n```sh\nstrata launch\n```\n\nFollow the prompts to download and start a model. [Terminal guide](docs/TERMINAL_LAUNCH.md).\n\n</details>\n\n<p align=\"center\">\n  <img src=\"docs/media/terminal-monitor.png\" width=\"900\" alt=\"Strata terminal app showing model activity, speed, memory and recent requests\">\n  <br><sub>Watch your model and hardware while it runs.</sub>\n</p>\n\n<a id=\"build-from-source\"></a>\n\n[Build from source](docs/SOURCE_INSTALL.md) · [Docker](docs/DOCKER.md) · [Full install guide](docs/INSTALL.md)\n\n<a id=\"what-you-need\"></a>",
+        "installCommands": [
+          "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh"
+        ],
+        "intro": "**Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits. | Provider | Choices | | --- | --- | | **ISTA-DASLab · recommended** | Q2\\_0, IQ2\\_XS, IQ3\\_XXS, IQ3\\_S. [Coder: IQ1\\_M](docs/MODELS.md#coder) for coding. | | **Unsloth** | UD-IQ4\\_XS, UD-Q4\\_K\\_XL, UD-Q5\\_K\\_XL, UD-Q6\\_K\\_XL, Q8\\_0 | | **Gyro · agentionai** | [Gyro-S, Gy",
+        "found": true,
+        "source": "api",
+        "readmeLength": 13068
+      }
+    },
+    {
+      "repo": "yetone/magpie",
+      "lang": "Go",
+      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "stars": 43216,
+      "forks": 3964,
+      "gain": 19350,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/yetone/magpie",
+      "createdAt": "2026-09-23T16:22:35Z",
+      "pushedAt": "2026-11-29T22:25:35Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 5511,
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "gemini-cli",
+        "github-copilot",
+        "glm",
+        "kimi",
+        "linux",
+        "llm",
+        "llm-gateway",
+        "macos",
+        "windows"
+      ],
+      "homepage": "https://usemagpie.ai",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 67,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "ai-agents, chatgpt, claude, claude-code, codex, deepseek",
+      "ageDays": 67,
+      "isNew": true,
+      "relativeHeatPct": 44.8,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "慎用",
+      "maintenanceNote": "未处理 issue 5511 个",
+      "install": {
+        "installHeading": "## Quick start",
+        "installSection": "## Quick start\n\n**1 · Install.** Download the app from **[usemagpie.ai](https://usemagpie.ai)**, or run:\n\n```sh\ncurl -fsSL https://usemagpie.ai/install.sh | sh\n```\n\n<sub>Mac builds are signed and notarised, every release file carries a GitHub Actions build attestation (`gh attestation verify <file> -R yetone/magpie-releases`), and every build updates itself. On Linux the script installs the desktop app, and on a desktop without WebKitGTK 4.1 installs it first with your package manager (sudo asks for your password); with no desktop, or no terminal to ask at, it installs the terminal build and says which package to add. `--gui` or `--tui` chooses. Behind a firewall, use `--proxy` or `--mirror`. With Nix, `nix profile install github:yetone/magpie-releases` (`#magpie-cli` for the terminal build; Linux and Apple silicon Macs, updated with each release). Or `go install github.com/yetone/magpie@latest`, or the [Docker image](https://usemagpie.ai/docs/docker). Remove magpie with `curl -fsSL https://usemagpie.ai/install.sh | sh -s -- --uninstall`: it puts your agents back as they were, then takes off what the script installed (with magpie deleted already, it downloads one to put them back); your settings in `~/.config/magpie` stay unless you add `--purge`.</sub>\n\n**2 · Add a provider.** Open magpie and go to **Providers → Add provider**. Pick a preset and paste a key, or sign in with a subscription.\n\n**3 · Pick a model** for each agent on the **Agents** page. Start a new session and it's on the new model.\n\nOr do it all from the terminal:\n\n```sh\nmagpie provider add deepseek sk-…              # a preset needs only the key\nmagpie claude deepseek/deepseek-v4-pro          # Claude Code on DeepSeek\nmagpie codex moonshot/kimi-k2.5                 # Codex on Kimi\nmagpie group add \"Opus anywhere\" models=claude/claude-opus-5-5,copilot/claude-opus-5.5 routing=smart\nmagpie claude group/opus-anywhere               # fails over between subscriptions\nmagpie save work && magpie use work             # profiles\nmagpie quota                                    # what's left on every plan\nmagpie settings set theme dark                  # every Settings switch, from the terminal\nmagpie tool generate_image \"a magpie, watercolour\" -o hero.png   # magpie's image, vision and search tools, called directly\nmagpie tui                                      # the whole thing, in a terminal\n```\n\nmagpie finds the subscriptions your agents are signed in to by reading their sign-ins (Claude Code's an",
+        "installCommands": [
+          "curl -fsSL https://usemagpie.ai/install.sh | sh"
+        ],
+        "intro": "**Claude Code on your ChatGPT Pro. Codex on your Claude Max. Claude Desktop on your GLM Coding Plan.**<br> Add every plan you pay for once, and every agent can use all of them.<br> No plan stays locked to the agent you bought it for, and when one runs out, the next takes over. Thanks to [Kimi](https://usemagpie.ai/go/kimi/readme) for supporting magpie and the open source community. **[Download](https://usemagpie.ai)** &nbsp;·&nbsp; **[Docs](https://usemagpie.ai/docs/start)** &nbsp;·&nbsp; **[Ref",
+        "found": true,
+        "source": "api",
+        "readmeLength": 25186
+      }
+    },
+    {
+      "repo": "anefzaoui/misterdownloadmanager",
+      "lang": "Rust",
+      "desc": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "stars": 19510,
+      "forks": 1675,
+      "gain": 18291,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "createdAt": "2026-10-29T01:25:19Z",
+      "pushedAt": "2026-11-29T20:54:28Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "openIssues": 124,
+      "topics": [
+        "bittorrent-client",
+        "debrid",
+        "download-accelerator",
+        "download-manager",
+        "downloadmanager",
+        "egui",
+        "file-downloader",
+        "gallery-dl",
+        "idm",
+        "idm-alternative",
+        "internet-download-manager",
+        "m3u8-downloader",
+        "magnet",
+        "playlist-downloader",
+        "real-debrid",
+        "rust",
+        "torrent-client",
+        "video-downloader",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "homepage": "https://misterdownloadmanager.com",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 32,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "bittorrent-client, debrid, download-accelerator, download-manager, downloadmanager, egui",
+      "ageDays": 31,
+      "isNew": true,
+      "relativeHeatPct": 93.8,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [
+          "winget install AhmedNefzaoui.MisterDownloadManager\nwinget upgrade AhmedNefzaoui.MisterDownloadManager"
+        ],
+        "intro": " 🧩 <b>Browser extension:</b><br> Windows 10 and 11 (x64, ARM64, 32-bit) · Linux (Ubuntu, Debian, Mint, Fedora, openSUSE, Arch and more; x86-64 and ARM64) · macOS (Apple Silicon and Intel, experimental)<br> 87 languages · no ads, no trial, no sign-up | 🚀 [Download](#download) | ⚡ [Why switch](#why-switch-from-idm) | 🖼️ [Screenshots](#screenshots) | ✨ [Getting started](docs/getting-started.md) | 📜 [Help and tutorials](docs/README.md) | | --- | --- | --- | --- | --- | **Same window you know. Yo",
+        "found": true,
+        "source": "api",
+        "readmeLength": 49807
+      }
+    },
+    {
+      "repo": "deepseek-ai/DeepInfer",
+      "lang": "Python",
+      "desc": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "stars": 26445,
+      "forks": 3270,
+      "gain": 17630,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "createdAt": "2026-10-16T07:47:23Z",
+      "pushedAt": "2026-11-19T08:28:29Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "openIssues": 313,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 45,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "",
+      "ageDays": 44,
+      "isNew": true,
+      "relativeHeatPct": 66.7,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "10 天内有提交",
+      "install": {
+        "installHeading": "## Getting started",
+        "installSection": "## Getting started\n\n### Prerequisites\n\n- Linux\n- GCC >= 13.0\n- Python 3.12\n- CUDA 13 (NVIDIA only)\n- CANN 9.2 (Ascend only)\n\n### Build from source\n\nBefore building DeepInfer, please create and activate an empty Python 3.12 environment.\n\n``` bash",
+        "installCommands": [],
+        "intro": "DeepInfer is the high-performance inference framework that powers DeepSeek's large-scale production services. This open-source release provides offline inference with the core features needed for serving at scale. Supported models: - DeepSeek-V4.1-Flash Supported features: - Optimized kernels, model and sampler runtime - Parallelism: Attention DP / balanced CP, MoE EP + EPLB - DSpark and confidence-scheduled verification - SWA bounded replay",
+        "found": true,
+        "source": "api",
+        "readmeLength": 4658
+      }
+    },
+    {
+      "repo": "wheresryan22/anatomy",
+      "lang": "JavaScript",
+      "desc": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+      "stars": 29758,
+      "forks": 2526,
+      "gain": 16844,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "createdAt": "2026-10-08T10:12:49Z",
+      "pushedAt": "2026-10-18T20:20:24Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 72,
+      "topics": [
+        "agent-skill",
+        "open-source",
+        "svg",
+        "vizualization"
+      ],
+      "homepage": "https://skills.wheresryan.sh/anatomy",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 53,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "agent-skill, open-source, svg, vizualization",
+      "ageDays": 52,
+      "isNew": true,
+      "relativeHeatPct": 56.6,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "维护中",
+      "maintenanceNote": "最近提交在 42 天前",
+      "install": {
+        "installHeading": "## Quick start",
+        "installSection": "## Quick start\n\n```sh\nnpx skills add wheresryan22/anatomy -g\n```\n\nThe CLI asks which agents to set up (Claude Code, Antigravity, OpenCode, Codex, MiniMax Code). To skip the question, add `-a claude-code`, `-a antigravity`, `-a opencode`, `-a codex`, or `-a minimax-code`.\n\nThen, in Claude Code:\n\n```text\n/anatomy explain how a token bucket rate limiter works, interactive\n```\n\nFor Antigravity, OpenCode, Codex, or MiniMax Code, target that agent: `-a antigravity`, `-a opencode`, `-a codex`, or `-a minimax-code`. Antigravity, OpenCode and MiniMax Code take the same `/anatomy` command; in Codex, type `$anatomy`.\n\nThat's it. No API keys and nothing to `npm install`: the kit uses only Node's built-in modules.",
+        "installCommands": [
+          "npx skills add wheresryan22/anatomy -g",
+          "mkdir -p ~/.claude/skills/anatomy && curl -L https://github.com/wheresryan22/anatomy/archive/refs/heads/main.tar.gz | tar -xz --strip-components=1 -C ~/.claude/skills/anatomy",
+          "mkdir -p ~/.gemini/antigravity/skills/anatomy && curl -L https://github.com/wheresryan22/anatomy/archive/refs/heads/main.tar.gz | tar -xz --strip-components=1 -C ~/.gemini/antigravity/skills/anatomy",
+          "mkdir -p ~/.config/opencode/skills/anatomy && curl -L https://github.com/wheresryan22/anatomy/archive/refs/heads/main.tar.gz | tar -xz --strip-components=1 -C ~/.config/opencode/skills/anatomy"
+        ],
+        "intro": " &nbsp; &nbsp; --- Ask Claude for a figure that explains a technical idea, and Anatomy has it invent a physical thing whose working *is* the concept. A cache key that skips work when nothing changed becomes a pin-tumbler lock that only turns when every pin matches. One GPU context serving many canvases becomes a gantry plotter whose single print head visits 16 wells. Then Claude builds that thing out of dozens of small, solid, shaded parts, puts it in a framed card with a title, a hint and a liv",
+        "found": true,
+        "source": "api",
+        "readmeLength": 25983
+      }
+    },
+    {
+      "repo": "boykopovar/AnyPS5",
+      "lang": "C++",
+      "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "stars": 63281,
+      "forks": 6185,
+      "gain": 16088,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "createdAt": "2026-08-03T21:30:25Z",
+      "pushedAt": "2026-11-29T18:05:12Z",
+      "license": "GPL-2.0",
+      "archived": false,
+      "openIssues": 2469,
+      "topics": [
+        "anyps5",
+        "dynamic-library",
+        "game-porting",
+        "ps5",
+        "ps5-tools",
+        "spir-v",
+        "vulkan"
+      ],
+      "homepage": "https://boykopovar.github.io/AnyPS5/",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 6 月新建",
+      "_ageDays": 118,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v",
+      "ageDays": 118,
+      "isNew": false,
+      "relativeHeatPct": 25.4,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**English** | [Português (Brasil)](docs/user/README.pt-BR.md) | [Español](docs/user/README.es.md) | [Català](docs/user/README.ca.md) | [Italiano](docs/user/README.it.md) | [简体中文](docs/user/README.zh-CN.md) | [Русский](docs/user/README.ru.md) | [Bahasa Indonesia](docs/user/README.id.md) | [Polski](docs/user/README.pl.md) | [日本語](docs/user/README.ja.md) | [العربية](docs/user/README.ar.md) | [Ελληνικά](docs/user/README.el.md) | [Türkçe](docs/user/README.tr.md) | [עברית](docs/user/README.he.md) | [D",
+        "found": false,
+        "source": "api",
+        "readmeLength": 3794,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "KnifeLemon/Filee",
+      "lang": "C#",
+      "desc": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+      "stars": 32528,
+      "forks": 1871,
+      "gain": 15997,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "createdAt": "2026-09-29T20:05:15Z",
+      "pushedAt": "2026-11-29T01:37:21Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 187,
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp",
+        "document-converter",
+        "docx-to-pdf",
+        "dotnet",
+        "drag-and-drop",
+        "file-conversion",
+        "file-converter",
+        "heic-converter",
+        "hwp",
+        "hwpx",
+        "image-converter",
+        "linux",
+        "macos",
+        "pdf-converter",
+        "video-converter",
+        "windows"
+      ],
+      "homepage": "https://filee.sh",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 61,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "audio-converter, avalonia, batch-conversion, converter, csharp, document-converter",
+      "ageDays": 61,
+      "isNew": true,
+      "relativeHeatPct": 49.2,
+      "category": "资料合集",
+      "categoryEmoji": "📚",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\nDownload from [Releases](https://github.com/KnifeLemon/Filee/releases/latest).\n\n<a href=\"https://apps.microsoft.com/detail/XPDCN05L89WS0C?referrer=appbadge&cid=github&mode=full\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" alt=\"Microsoft Store\" width=\"200\"></a>\n\nOr with WinGet:\n\n```powershell\nwinget install KnifeLemon.Filee\n```\n\n- **Windows 10/11**: run `Filee-<version>-win-Setup.exe`, or unzip the `win-Portable.zip` and run `Filee.exe`.\n  - On a Windows on ARM PC (Settings → System → About says \"ARM-based processor\"), take `win-arm64-Setup.exe` or `win-arm64-Portable.zip` instead: it runs natively, not under x64 emulation.\n  - Setup is Filee's own installer, in Filee's languages, and needs nothing else on the PC.\n  - It can add the Explorer menu, start at sign-in, the `filee` command and optional engines.\n  - Silent installs take Inno Setup's switches (`/VERYSILENT /SUPPRESSMSGBOXES`).\n- **macOS 13+** (preview): unpack the `osx-arm64` or `osx-x64` package and run `./install.sh`.\n  - Or open the `.dmg` and drag Filee to Applications (the `filee` command comes with `install.sh`).\n  - The build isn't notarized yet, so allow the first start in System Settings → Privacy & Security → **Open Anyway**.\n- **Linux x64/ARM64** (Ubuntu 22.04+): unpack the package and run `./install.sh` (no root, needs Python 3).\n  - Drag gestures need X11.\n    On Wayland, use the drop zone and the file manager's right-click menu.\n\nPortable releases keep their data beside the app; see [portable mode](docs/PORTABLE.md).\n\nFilee shows new releases in its menu and updates itself, keeping your settings and engines.\nAfter an update, a few slides show what's new.\n\n**Windows: Filee doesn't start (no window, no error)?**\nThis happens on Windows 10 that hasn't been updated for a long time, on a PC whose processor supports Hardware-enforced Stack Protection (CET).\nWindows turns that protection on but lacks a part that .NET needs, so Filee and Setup stop right away.\n\n- **Recommended:** install the available Windows updates (the latest cumulative update).\n- **If updating isn't possible:** turning the protection off for Filee alone usually works.\n  Run this in PowerShell as administrator:\n\n```powershell\nSet-ProcessMitigation -Name Filee.exe -Disable UserShadowStack\nSet-ProcessMitigation -Name filee-cli.exe -Disable UserShadowStack\n```\n\nDo the same with Setup's file name (e.g. `Filee-<version>-win-Setup.exe`), or use the portable ZIP, which needs only these two lines.\nTo ",
+        "installCommands": [
+          "winget install KnifeLemon.Filee",
+          "git clone https://github.com/KnifeLemon/Filee.git\ncd Filee\npwsh build/fetch-engines.ps1 -Only rhwp,pandoc   # optional engines\ndotnet run --project src/Filee.App\ndotnet test"
+        ],
+        "intro": " Hold a key (<kbd>Ctrl</kbd>, <kbd>Option</kbd> on macOS), drag files and drop them on a format in the donut that opens at your cursor. No app window to open. The formats appear where you already are, only the ones that make sense for the files you drag. Images, PDF, Word, Excel, PowerPoint, HWP, e-books, archives, fonts, CAD, 3D models and geospatial data work without Office, Hancom Office or LibreOffice. Nothing is uploaded. Filee works offline and saves the result next to the original. Downlo",
+        "found": true,
+        "source": "api",
+        "readmeLength": 19336
+      }
+    },
+    {
+      "repo": "Zagitta/gpu-unlock",
+      "lang": "C",
+      "desc": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+      "stars": 21547,
+      "forks": 2273,
+      "gain": 15033,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "createdAt": "2026-10-18T01:28:31Z",
+      "pushedAt": "2026-11-18T23:46:12Z",
+      "license": "未声明",
+      "archived": false,
+      "openIssues": 158,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 43,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "",
+      "ageDays": 42,
+      "isNew": true,
+      "relativeHeatPct": 69.8,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "10 天内有提交",
+      "install": {
+        "installHeading": "## How to install",
+        "installSection": "## How to install\n\nFirst run:\n\n```sh\ngit clone https://github.com/Zagitta/gpu-unlock\ncd gpu-unlock\nmake install\n```\n\nThen append `gpu_unlock.targets=all` to your kernel command line, keeping\nexisting options:\n\n- **GRUB (Debian/Ubuntu/Mint):** add it inside `GRUB_CMDLINE_LINUX_DEFAULT`\nin `/etc/default/grub`, then run `sudo update-grub`.\n- **GRUB (Arch/CachyOS):** same edit, then run\n`sudo grub-mkconfig -o /boot/grub/grub.cfg`.\n- **Fedora/RHEL:** run\n`sudo grubby --update-kernel=ALL --args=\"gpu_unlock.targets=all\"`.\n- **systemd-boot:** append it to the `options` line in your boot entry\n(`bootctl status` shows its location).\n- **UKI / generated entries:** add it to `/etc/kernel/cmdline` and regenerate\nyour boot images/entries (e.g. `sudo mkinitcpio -P` for mkinitcpio UKIs).",
+        "installCommands": [
+          "git clone https://github.com/Zagitta/gpu-unlock\ncd gpu-unlock\nmake install"
+        ],
+        "intro": "**Up to 2× FP16 / BF16 / TF32 tensor throughput** · **+25–55% LLM prefill** · **+25–50% fine-tuning** · **+30–55% image generation** --- NVIDIA ships GeForce cards with their tensor cores capped to **half speed** for FP16, BF16 and TF32 math with FP32 accumulation, which is what nearly all AI training and unquantized inference uses. The same silicon sold as an RTX A-series or professional card runs at full rate. `gpu_unlock` removes that cap at boot, before the stock NVIDIA driver loads. No patc",
+        "found": true,
+        "source": "api",
+        "readmeLength": 13041
+      }
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "lang": "Go",
+      "desc": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "stars": 25696,
+      "forks": 9375,
+      "gain": 14825,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "pushedAt": "2026-11-29T21:19:49Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 54,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 52,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "ai, ai-agents, artex, autonomous-agents, bug-bounty, docker",
+      "ageDays": 52,
+      "isNew": true,
+      "relativeHeatPct": 57.7,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quick start",
+        "installSection": "## Quick start\n\n```bash\ngit clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD (and optionally an LLM key)\ndocker compose up -d --build    # builds from this checkout, starts PostgreSQL\n```\n\nOpen **http://localhost:8787**. On the first visit `/setup` asks for the one-time setup token\nprinted at startup:\n\n```bash\ndocker compose logs artex | grep \"Setup token\"\n```\n\n> **On Docker Desktop for Windows or macOS**, add the Desktop overlay so agent isolation holds:\n> `docker compose -f docker-compose.yml -f docker-compose.desktop.yml up -d --build`. Without it the\n> `artex` container crash-loops on the isolation self-test. See\n> [Docker Desktop on Windows and macOS](#docker-desktop-on-windows-and-macos).\n\n> Multi-arch release images (`linux/amd64`, `linux/arm64`) are published to GitHub Container\n> Registry at `ghcr.io/baarai/artex` from the next tagged release; v0.7.0 predates the publish\n> step. For pulling the prebuilt image and all other installation paths (script, binaries,\n> source, release archives), see [Installation](#installation).\n\n---",
+        "installCommands": [
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD (and optionally an LLM key)\ndocker compose up -d --build    # builds from this checkout, starts PostgreSQL",
+          "docker compose logs artex | grep \"Setup token\"",
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\n./install.sh",
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD, optionally ANTHROPIC_API_KEY\ndocker compose up -d --build\n# → http://localhost:8787"
+        ],
+        "intro": "**Autonomous penetration testing that keeps its receipts.** Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. --- ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into **two linked graphs**: one for what you know about",
+        "found": true,
+        "source": "api",
+        "readmeLength": 58351
+      }
+    }
+  ],
+  "allParsed": [
+    {
+      "repo": "storytold/craft-anything",
+      "gain": 45666,
+      "stars": 45666
+    },
+    {
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "gain": 24823,
+      "stars": 24823
+    },
+    {
+      "repo": "Marvisak/VIctory",
+      "gain": 14377,
+      "stars": 14377
+    },
+    {
+      "repo": "libracoder/kiri",
+      "gain": 14346,
+      "stars": 14346
+    },
+    {
+      "repo": "Minireel/HGhub",
+      "gain": 12404,
+      "stars": 12404
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "gain": 12278,
+      "stars": 12278
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "gain": 11538,
+      "stars": 11538
+    },
+    {
+      "repo": "zortos293/Lichii",
+      "gain": 10436,
+      "stars": 10436
+    },
+    {
+      "repo": "Lee-xeo/Claude-Cage",
+      "gain": 9413,
+      "stars": 9413
+    },
+    {
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "gain": 9211,
+      "stars": 9211
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "gain": 9140,
+      "stars": 9140
+    },
+    {
+      "repo": "ersinkoc/phonebox",
+      "gain": 8924,
+      "stars": 8924
+    },
+    {
+      "repo": "xcl-dev/xcl",
+      "gain": 8869,
+      "stars": 8869
+    },
+    {
+      "repo": "4lwayz/portwatch-vi",
+      "gain": 7647,
+      "stars": 7647
+    },
+    {
+      "repo": "KKKKhazix/agent-autoloop",
+      "gain": 6840,
+      "stars": 6840
+    },
+    {
+      "repo": "Hut-hzf/ung220z-tool",
+      "gain": 6188,
+      "stars": 6188
+    },
+    {
+      "repo": "XinaTian/MROffice",
+      "gain": 5820,
+      "stars": 5820
+    },
+    {
+      "repo": "mromidev/claude-animated-shorts",
+      "gain": 5571,
+      "stars": 5571
+    },
+    {
+      "repo": "deepseek-ai/chat-demo",
+      "gain": 5557,
+      "stars": 5557
+    },
+    {
+      "repo": "simplexai-labs/linger",
+      "gain": 5419,
+      "stars": 5419
+    },
+    {
+      "repo": "expo/exact",
+      "gain": 5331,
+      "stars": 5331
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "gain": 4887,
+      "stars": 4887
+    },
+    {
+      "repo": "AFK-surf/xnulinux",
+      "gain": 4754,
+      "stars": 4754
+    },
+    {
+      "repo": "JenkinWoo/sheeridVerify",
+      "gain": 4670,
+      "stars": 4670
+    },
+    {
+      "repo": "tangerineturtle1/NX2navi",
+      "gain": 4363,
+      "stars": 4363
+    },
+    {
+      "repo": "pithings/unkernel",
+      "gain": 4159,
+      "stars": 4159
+    },
+    {
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "gain": 4136,
+      "stars": 4136
+    },
+    {
+      "repo": "jhaizhou-ops/S2Arm",
+      "gain": 4095,
+      "stars": 4095
+    },
+    {
+      "repo": "shanselman/gputaskman",
+      "gain": 3923,
+      "stars": 3923
+    },
+    {
+      "repo": "FrigadeHQ/yogurt",
+      "gain": 3887,
+      "stars": 3887
+    },
+    {
+      "repo": "wquguru/cicada",
+      "gain": 3824,
+      "stars": 3824
+    },
+    {
+      "repo": "Verlintas/NOIR",
+      "gain": 3779,
+      "stars": 3779
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "gain": 3667,
+      "stars": 3667
+    },
+    {
+      "repo": "ProjectLeonida/mandy",
+      "gain": 3525,
+      "stars": 3525
+    },
+    {
+      "repo": "jamesondh/chimera-vocal-synth",
+      "gain": 3512,
+      "stars": 3512
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "gain": 3498,
+      "stars": 3498
+    },
+    {
+      "repo": "fxceless/victory-fork",
+      "gain": 3400,
+      "stars": 3400
+    },
+    {
+      "repo": "RMvdesi/obsidian-prism",
+      "gain": 3334,
+      "stars": 3334
+    },
+    {
+      "repo": "sarpstar/cinecode",
+      "gain": 3250,
+      "stars": 3250
+    },
+    {
+      "repo": "ZiChuanLan/freebie-radar",
+      "gain": 3248,
+      "stars": 3248
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "gain": 3236,
+      "stars": 3236
+    },
+    {
+      "repo": "imxieyi/Kernarium",
+      "gain": 3218,
+      "stars": 3218
+    },
+    {
+      "repo": "apex-compute/ANR",
+      "gain": 3202,
+      "stars": 3202
+    },
+    {
+      "repo": "s1dashu/quiet-md",
+      "gain": 3165,
+      "stars": 3165
+    },
+    {
+      "repo": "Immortal-Protocols/lastbook",
+      "gain": 3132,
+      "stars": 3132
+    },
+    {
+      "repo": "Noniv/abyssal-garden",
+      "gain": 3098,
+      "stars": 3098
+    },
+    {
+      "repo": "iamajmeena/neonclipping",
+      "gain": 3092,
+      "stars": 3092
+    },
+    {
+      "repo": "HolyArrs/HolyArrs",
+      "gain": 3072,
+      "stars": 3072
+    },
+    {
+      "repo": "caru-ini/stack-diagram",
+      "gain": 2999,
+      "stars": 2999
+    },
+    {
+      "repo": "govijr/terminal-mac",
+      "gain": 2992,
+      "stars": 2992
+    },
+    {
+      "repo": "sybil-solutions/inference-optimisation-skill",
+      "gain": 2971,
+      "stars": 2971
+    },
+    {
+      "repo": "Kianuni/Erosion-CN",
+      "gain": 2970,
+      "stars": 2970
+    },
+    {
+      "repo": "DIYgod/pinky",
+      "gain": 2887,
+      "stars": 2887
+    },
+    {
+      "repo": "pierridotite/mobile-agent-testers",
+      "gain": 2816,
+      "stars": 2816
+    },
+    {
+      "repo": "WhiteBr1ck/agy-powertools",
+      "gain": 2787,
+      "stars": 2787
+    },
+    {
+      "repo": "Leviidev/Henge",
+      "gain": 2718,
+      "stars": 2718
+    },
+    {
+      "repo": "INK-Q/agy-fast",
+      "gain": 2695,
+      "stars": 2695
+    },
+    {
+      "repo": "opensetlabs/openset-llm",
+      "gain": 2565,
+      "stars": 2565
+    },
+    {
+      "repo": "CzzzzzzJ/mdldm-maitian",
+      "gain": 2441,
+      "stars": 2441
+    },
+    {
+      "repo": "IainKay/ram-altman",
+      "gain": 2439,
+      "stars": 2439
+    },
+    {
+      "repo": "Sandflow-ai/sand3d",
+      "gain": 2396,
+      "stars": 2396
+    },
+    {
+      "repo": "JosssphZhou/poki",
+      "gain": 2303,
+      "stars": 2303
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "gain": 2283,
+      "stars": 2283
+    },
+    {
+      "repo": "CzJam/gjgjxweb",
+      "gain": 2219,
+      "stars": 2219
+    },
+    {
+      "repo": "Renly1994/xiaotang-daozai",
+      "gain": 2152,
+      "stars": 2152
+    },
+    {
+      "repo": "WoYun520/gif-factory",
+      "gain": 2145,
+      "stars": 2145
+    },
+    {
+      "repo": "HybridRobotics/supermimic",
+      "gain": 2128,
+      "stars": 2128
+    },
+    {
+      "repo": "mmdoctor/google-pro-helper",
+      "gain": 2119,
+      "stars": 2119
+    },
+    {
+      "repo": "Goblinmine/homelab-diagram",
+      "gain": 2119,
+      "stars": 2119
+    },
+    {
+      "repo": "agentes-chat/agentes-chat",
+      "gain": 2113,
+      "stars": 2113
+    },
+    {
+      "repo": "qianyiai/KuroCat",
+      "gain": 2097,
+      "stars": 2097
+    },
+    {
+      "repo": "R0Y00/Xbox2Windows",
+      "gain": 2073,
+      "stars": 2073
+    },
+    {
+      "repo": "haziqahmedqasmi/PeakCut",
+      "gain": 2051,
+      "stars": 2051
+    },
+    {
+      "repo": "os6/nospeaker",
+      "gain": 2050,
+      "stars": 2050
+    },
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "gain": 80210,
+      "stars": 288756
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "gain": 35335,
+      "stars": 201412
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "gain": 41190,
+      "stars": 90617
+    },
+    {
+      "repo": "storytold/photocraft",
+      "gain": 41073,
+      "stars": 82145
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "gain": 24681,
+      "stars": 80065
+    },
+    {
+      "repo": "eternity4719/HowToLiveBetter",
+      "gain": 27854,
+      "stars": 77990
+    },
+    {
+      "repo": "bilawalsidhu/gods-eye-view",
+      "gain": 12649,
+      "stars": 67463
+    },
+    {
+      "repo": "boykopovar/AnyPS5",
+      "gain": 16088,
+      "stars": 63281
+    },
+    {
+      "repo": "Gathin23/cleanyourtv",
+      "gain": 42214,
+      "stars": 61914
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "gain": 10731,
+      "stars": 54012
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "gain": 22359,
+      "stars": 49189
+    },
+    {
+      "repo": "yetone/magpie",
+      "gain": 19350,
+      "stars": 43216
+    },
+    {
+      "repo": "anywhere-labs/dsh-desktop",
+      "gain": 10290,
+      "stars": 37045
+    },
+    {
+      "repo": "vorssaint/vorssaint-utils",
+      "gain": 6528,
+      "stars": 36992
+    },
+    {
+      "repo": "NandhaKishorM/laya",
+      "gain": 14817,
+      "stars": 36055
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "gain": 28799,
+      "stars": 34559
+    },
+    {
+      "repo": "baidu/Unlimited-OCR",
+      "gain": 5992,
+      "stars": 32954
+    },
+    {
+      "repo": "KnifeLemon/Filee",
+      "gain": 15997,
+      "stars": 32528
+    },
+    {
+      "repo": "hypit-ai/hypit",
+      "gain": 7774,
+      "stars": 31875
+    },
+    {
+      "repo": "wheresryan22/anatomy",
+      "gain": 16844,
+      "stars": 29758
+    },
+    {
+      "repo": "guillaumemeyer/watermarks-remover",
+      "gain": 7960,
+      "stars": 29185
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "gain": 7927,
+      "stars": 29066
+    },
+    {
+      "repo": "xai-org/grok-build",
+      "gain": 6075,
+      "stars": 27946
+    },
+    {
+      "repo": "deepseek-ai/DeepInfer",
+      "gain": 17630,
+      "stars": 26445
+    },
+    {
+      "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "gain": 7187,
+      "stars": 25872
+    },
+    {
+      "repo": "google-research/harness2",
+      "gain": 14276,
+      "stars": 25696
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "gain": 14825,
+      "stars": 25696
+    },
+    {
+      "repo": "browser-use/jev-ultrafast",
+      "gain": 10053,
+      "stars": 24798
+    },
+    {
+      "repo": "DuarteSantos8/openGym",
+      "gain": 5525,
+      "stars": 24680
+    },
+    {
+      "repo": "lexmount/moli",
+      "gain": 6660,
+      "stars": 24643
+    },
+    {
+      "repo": "google/elephant-goldfish-model",
+      "gain": 9347,
+      "stars": 23991
+    },
+    {
+      "repo": "firecrawl/anydoc",
+      "gain": 6042,
+      "stars": 23764
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "gain": 4319,
+      "stars": 23609
+    },
+    {
+      "repo": "heydamir/unslop",
+      "gain": 22786,
+      "stars": 23546
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "gain": 5304,
+      "stars": 23514
+    },
+    {
+      "repo": "jub0t/Concat",
+      "gain": 7262,
+      "stars": 23237
+    },
+    {
+      "repo": "latent-spaces/brag",
+      "gain": 4144,
+      "stars": 22930
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "gain": 10530,
+      "stars": 22814
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "gain": 4459,
+      "stars": 22740
+    },
+    {
+      "repo": "Droid-Deck/DroidDeck",
+      "gain": 10285,
+      "stars": 22628
+    },
+    {
+      "repo": "img2threejs/img2threejs",
+      "gain": 4809,
+      "stars": 22120
+    },
+    {
+      "repo": "storytold/pdfcraft",
+      "gain": 11042,
+      "stars": 22083
+    },
+    {
+      "repo": "Zagitta/gpu-unlock",
+      "gain": 15033,
+      "stars": 21547
+    },
+    {
+      "repo": "dataelement/dsh-desktop",
+      "gain": 5759,
+      "stars": 20734
+    },
+    {
+      "repo": "experientiallabs/experiential",
+      "gain": 3792,
+      "stars": 19973
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "gain": 4440,
+      "stars": 19682
+    },
+    {
+      "repo": "anefzaoui/misterdownloadmanager",
+      "gain": 18291,
+      "stars": 19510
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "gain": 9614,
+      "stars": 19228
+    },
+    {
+      "repo": "tangency-labs/solidcraft",
+      "gain": 10830,
+      "stars": 19133
+    },
+    {
+      "repo": "robbietilton/Compositor",
+      "gain": 7678,
+      "stars": 18938
+    },
+    {
+      "repo": "lidge-jun/opencodex",
+      "gain": 3437,
+      "stars": 18790
+    },
+    {
+      "repo": "storytold/wordcraft",
+      "gain": 10426,
+      "stars": 18767
+    },
+    {
+      "repo": "openai/math",
+      "gain": 10352,
+      "stars": 18633
+    },
+    {
+      "repo": "google/artemis",
+      "gain": 5075,
+      "stars": 18270
+    },
+    {
+      "repo": "langchain-ai/openwiki",
+      "gain": 3407,
+      "stars": 18168
+    },
+    {
+      "repo": "FlashML-org/FreeToken",
+      "gain": 4053,
+      "stars": 17833
+    },
+    {
+      "repo": "seedds/nxnative",
+      "gain": 10626,
+      "stars": 17002
+    },
+    {
+      "repo": "laoma528/awesome-zhuiju-free",
+      "gain": 2879,
+      "stars": 16984
+    },
+    {
+      "repo": "elayadesign/ai-design-skills",
+      "gain": 4098,
+      "stars": 16937
+    },
+    {
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "gain": 7878,
+      "stars": 16807
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "gain": 8283,
+      "stars": 16565
+    },
+    {
+      "repo": "yc-software/qm",
+      "gain": 3914,
+      "stars": 16048
+    },
+    {
+      "repo": "miuuyy/codex-chatgpt-web",
+      "gain": 3813,
+      "stars": 16013
+    },
+    {
+      "repo": "Fei-Away/Codex-Dream-Skin",
+      "gain": 3393,
+      "stars": 15495
+    },
+    {
+      "repo": "peach-mitao/peach",
+      "gain": 4554,
+      "stars": 15482
+    },
+    {
+      "repo": "cdyforever/how-to-live-better",
+      "gain": 6319,
+      "stars": 15165
+    },
+    {
+      "repo": "JuneYaooo/rea-video",
+      "gain": 14075,
+      "stars": 14544
+    },
+    {
+      "repo": "shihabal3amri/DiPlay",
+      "gain": 6510,
+      "stars": 14322
+    },
+    {
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "gain": 9165,
+      "stars": 13748
+    },
+    {
+      "repo": "pengchujin/aerial-tv",
+      "gain": 9968,
+      "stars": 13623
+    },
+    {
+      "repo": "amosblomqvist/learnharness",
+      "gain": 9269,
+      "stars": 13595
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "gain": 4352,
+      "stars": 12620
+    },
+    {
+      "repo": "storytold/vectorcraft",
+      "gain": 6101,
+      "stars": 12201
+    },
+    {
+      "repo": "KKKKhazix/AIHOT",
+      "gain": 5597,
+      "stars": 11567
+    },
+    {
+      "repo": "Edge0-AI/Edge0",
+      "gain": 4028,
+      "stars": 11011
+    },
+    {
+      "repo": "Jakeschincariol/replica-skill",
+      "gain": 5783,
+      "stars": 10987
+    },
+    {
+      "repo": "lnkiai/m3e-canvas",
+      "gain": 3702,
+      "stars": 10982
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "gain": 8147,
+      "stars": 10591
+    },
+    {
+      "repo": "RoutineMiku/apkstart",
+      "gain": 10139,
+      "stars": 10477
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "gain": 4043,
+      "stars": 10378
+    },
+    {
+      "repo": "wangzan101/Mika",
+      "gain": 9938,
+      "stars": 10269
+    },
+    {
+      "repo": "Albert-Weasker/niubigeo",
+      "gain": 3538,
+      "stars": 10261
+    },
+    {
+      "repo": "aws/aws-emulator",
+      "gain": 3896,
+      "stars": 10259
+    },
+    {
+      "repo": "jaredpalmer/kev",
+      "gain": 4177,
+      "stars": 10164
+    },
+    {
+      "repo": "Jakeschincariol/day-trader-skill",
+      "gain": 7608,
+      "stars": 10144
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "gain": 6377,
+      "stars": 9991
+    },
+    {
+      "repo": "rehan-remade/universal-modder",
+      "gain": 4894,
+      "stars": 9952
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "gain": 9600,
+      "stars": 9920
+    },
+    {
+      "repo": "openfilm/openfilm",
+      "gain": 5163,
+      "stars": 9810
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "gain": 8791,
+      "stars": 9670
+    },
+    {
+      "repo": "xiaoyang111222/cn-math-taxonomy",
+      "gain": 6656,
+      "stars": 9540
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "gain": 4765,
+      "stars": 9372
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "gain": 5264,
+      "stars": 9299
+    },
+    {
+      "repo": "rddmwmddr/android-ad-cleaner",
+      "gain": 7404,
+      "stars": 9131
+    },
+    {
+      "repo": "mdiri-ai/SoduWork",
+      "gain": 8522,
+      "stars": 9090
+    },
+    {
+      "repo": "unclebob/ub-mode",
+      "gain": 7743,
+      "stars": 9034
+    },
+    {
+      "repo": "zai-org/ZCode",
+      "gain": 3847,
+      "stars": 8977
+    },
+    {
+      "repo": "anomalyco/rune",
+      "gain": 6772,
+      "stars": 8804
+    },
+    {
+      "repo": "LNPANDY/NX2Apple",
+      "gain": 6597,
+      "stars": 8796
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "gain": 4783,
+      "stars": 8610
+    },
+    {
+      "repo": "jev-chat/jev-chat-jarvis",
+      "gain": 3715,
+      "stars": 8544
+    },
+    {
+      "repo": "valentderah/totk-pc-recomp",
+      "gain": 8245,
+      "stars": 8520
+    },
+    {
+      "repo": "ly05010419/MacNativeGames",
+      "gain": 5867,
+      "stars": 8410
+    },
+    {
+      "repo": "yang0/handraw-style",
+      "gain": 2944,
+      "stars": 8342
+    },
+    {
+      "repo": "tidain/YunX-Desktop",
+      "gain": 2941,
+      "stars": 8334
+    },
+    {
+      "repo": "microsoft/TokenEconomizer",
+      "gain": 5152,
+      "stars": 8243
+    },
+    {
+      "repo": "qingjian-team/qingjian",
+      "gain": 2931,
+      "stars": 8206
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "gain": 3737,
+      "stars": 8097
+    },
+    {
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "gain": 3268,
+      "stars": 8062
+    },
+    {
+      "repo": "tamaratran/fast-jev-compaction",
+      "gain": 3257,
+      "stars": 8035
+    },
+    {
+      "repo": "vercel-labs/ui",
+      "gain": 7070,
+      "stars": 8013
+    },
+    {
+      "repo": "alchaincyf/huashu-art-motion",
+      "gain": 4328,
+      "stars": 7935
+    },
+    {
+      "repo": "storytold/gridcraft",
+      "gain": 4393,
+      "stars": 7908
+    },
+    {
+      "repo": "havenicec/google-qr-sms-helper",
+      "gain": 6927,
+      "stars": 7851
+    },
+    {
+      "repo": "Oldcircle/geo-sleuth",
+      "gain": 3225,
+      "stars": 7847
+    },
+    {
+      "repo": "thtbee/nectarlink",
+      "gain": 4119,
+      "stars": 7688
+    },
+    {
+      "repo": "Louis-CFM/coucou",
+      "gain": 3578,
+      "stars": 7514
+    },
+    {
+      "repo": "qybaihe/bla",
+      "gain": 6054,
+      "stars": 7265
+    },
+    {
+      "repo": "haydenschmitty/floorplan",
+      "gain": 6588,
+      "stars": 7247
+    },
+    {
+      "repo": "Mak5er/AirCard",
+      "gain": 2932,
+      "stars": 7233
+    },
+    {
+      "repo": "egoist/mygo",
+      "gain": 3360,
+      "stars": 7167
+    },
+    {
+      "repo": "mizorewww/laya-mlx",
+      "gain": 3016,
+      "stars": 7138
+    }
+  ],
+  "enrichedAt": "2026-11-29T22:27:18.088Z",
+  "readmeAt": "2026-11-29T22:27:22.065Z",
+  "streaks": [
+    {
+      "repo": "storytold/craft-anything",
+      "weeks": 2,
+      "totalGain": 21830,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 15027,
+          "stars": 34348,
+          "rank": 1
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 6803,
+          "stars": 41151,
+          "rank": 4
+        }
+      ],
+      "bestRank": 1
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "weeks": 2,
+      "totalGain": 18686,
+      "detail": [
+        {
+          "week": "2026-11-02",
+          "gain": 12062,
+          "stars": 44714,
+          "rank": 1
+        },
+        {
+          "week": "2026-11-09",
+          "gain": 6624,
+          "stars": 50842,
+          "rank": 7
+        }
+      ],
+      "bestRank": 1
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "weeks": 2,
+      "totalGain": 17228,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 10149,
+          "stars": 76846,
+          "rank": 5
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 7079,
+          "stars": 83925,
+          "rank": 3
+        }
+      ],
+      "bestRank": 3
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "weeks": 2,
+      "totalGain": 13503,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 7767,
+          "stars": 24412,
+          "rank": 7
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 5736,
+          "stars": 30148,
+          "rank": 5
+        }
+      ],
+      "bestRank": 5
+    },
+    {
+      "repo": "heydamir/unslop",
+      "weeks": 2,
+      "totalGain": 9809,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 6620,
+          "stars": 17024,
+          "rank": 9
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 3189,
+          "stars": 20213,
+          "rank": 9
+        }
+      ],
+      "bestRank": 9
+    }
+  ]
+}
