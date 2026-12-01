@@ -1,0 +1,2242 @@
+{
+  "version": 1,
+  "since": "monthly",
+  "capturedAt": "2026-12-01T06:25:05.547Z",
+  "capturedAtCN": "2026-12-01 14:25:05",
+  "dateKey": "2026-12-01",
+  "window": {
+    "startISO": "2026-11-01",
+    "endISO": "2026-11-30",
+    "year": 2026,
+    "month": 11,
+    "label": "2026-11-01 至 2026-11-30（过去 30 日）"
+  },
+  "source": "https://api.github.com/search/repositories（分层查询：近 1 月新建 / 近 3 月新建 / 近 6 月新建）",
+  "snapshotFile": null,
+  "threshold": 0,
+  "maxItems": 20,
+  "totalParsed": 203,
+  "passedCount": 201,
+  "items": [
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "lang": "Python",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 3386,
+      "forks": 344,
+      "gain": 3386,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "createdAt": "2026-11-26T17:53:07Z",
+      "pushedAt": "2026-11-30T23:31:18Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 22,
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "homepage": "https://agent.garrettstimpson.ca/remove",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 5,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "ccpa, cli, data-brokers, data-deletion, gdpr, lgpd",
+      "ageDays": 4,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "I remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride. All I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 came out. Every scraper got smarter, every profile got fatter, and every \"people search\" site got a hundred cousins. Then it hit me: I do not have a trillion dollars. By my rough estimate that is what it would cost in com",
+        "found": false,
+        "source": "api",
+        "readmeLength": 18540,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "yi1108/printfilm",
+      "lang": "Python",
+      "desc": "PRINTFILM: AI short-video marketing and AI short-drama creation platform",
+      "stars": 7107,
+      "forks": 823,
+      "gain": 2600,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/yi1108/printfilm",
+      "createdAt": "2026-09-10T02:08:47Z",
+      "pushedAt": "2026-11-27T02:21:24Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 9,
+      "topics": [
+        "ai",
+        "ai-video",
+        "short-drama",
+        "short-video"
+      ],
+      "homepage": "https://www.printfilm.com",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 82,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "ai, ai-video, short-drama, short-video",
+      "ageDays": 82,
+      "isNew": true,
+      "relativeHeatPct": 36.6,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "4 天内有提交",
+      "install": {
+        "installHeading": "## 快速开始（Docker 一键启动）",
+        "installSection": "## 快速开始（Docker 一键启动）\n\n本机只需安装 [Docker Desktop](https://www.docker.com/products/docker-desktop/)（或 Docker Engine + Compose）。镜像在阿里云 ACR `gcc` 公开命名空间，**拉取无需登录**。\n\n### 1. 克隆并准备环境变量\n\n```bash\ngit clone https://github.com/yi1108/printfilm.git\ncd printfilm\n\ncp deploy/.env.docker.example deploy/.env.docker\n```\n\n编辑 `deploy/.env.docker`，至少改这三项：\n\n| 变量 | 说明 |\n|------|------|\n| `POSTGRES_PASSWORD` | 数据库密码（勿用示例默认值） |\n| `SECRET_KEY` | 任意长随机串（会话 / 密钥加密） |\n| `OPENAI_API_KEY` / `ARK_API_KEY` | TokenFree API Key（同一把填两处即可） |\n\n无 Key 想先看界面：把 `ARK_MOCK=true`。\n\n### 2. 一键启动\n\n```bash\ndocker compose --env-file deploy/.env.docker up -d\n```\n\n等约半分钟（API 健康检查通过后，web / admin 才会起来）。\n\n| 服务 | 地址 |\n|------|------|\n| 用户端 | http://localhost:8080 |\n| 管理后台 | http://localhost:8081 |\n| API / 文档 | http://localhost:8000 · `/docs` |\n| 健康检查 | http://localhost:8000/api/health |\n\n常用：\n\n```bash\ndocker compose --env-file deploy/.env.docker ps          # 状态\ndocker compose --env-file deploy/.env.docker logs -f api # 看日志\ndocker compose --env-file deploy/.env.docker down        # 停止（保留数据卷）\n```\n\n### 3. 注册与管理员\n\n| 角色 | 怎么拿 |\n|------|--------|\n| 普通用户 | 打开用户端 → `/auth` 邮箱注册 |\n| 管理员 | 先用该邮箱注册 → 在 `.env.docker` 设 `ADMIN_BOOTSTRAP_EMAILS=你的邮箱` → `docker compose --env-file deploy/.env.docker up -d --force-recreate api`（**只提权，不造号**） |\n\n仓库无内置演示账号；生产请立刻改掉密钥。\n\n### 4. 更新到最新镜像\n\n```bash\ndocker compose --env-file deploy/.env.docker pull\ndocker compose --env-file deploy/.env.docker up -d\n```\n\n### 5. 从源码构建（可选）\n\n改过前后端代码，或拉不到 ACR 时：\n\n```bash\ndocker compose --env-file deploy/.env.docker -f docker-compose.full.yml up -d --build\n```",
+        "installCommands": [
+          "git clone https://github.com/yi1108/printfilm.git\ncd printfilm\n\ncp deploy/.env.docker.example deploy/.env.docker",
+          "docker compose --env-file deploy/.env.docker up -d",
+          "docker compose --env-file deploy/.env.docker ps          # 状态\ndocker compose --env-file deploy/.env.docker logs -f api # 看日志\ndocker compose --env-file deploy/.env.docker down        # 停止（保留数据卷）",
+          "docker compose --env-file deploy/.env.docker pull\ndocker compose --env-file deploy/.env.docker up -d"
+        ],
+        "intro": "**Languages:** [中文](README.md) | [English](README_EN.md) > **把故事做成能播的片子** — AI 漫剧与 AI 短视频，从文案到成片。 分步短视频创作：创作设置 → 文案与分镜 → 参考图生图 → 图生视频 → 合成预览。新建默认 AI 视频、3D 动画画风、9:16 竖屏、约 60 秒，也可选择静图成片，各阶段检查与编辑后再继续制作。 **源码**：[github.com/yi1108/printfilm](https://github.com/yi1108/printfilm) · **版本** 0.2.0 **工作台** **AI 短视频** — 历史、分镜、成片 | 项目历史 | 分镜工作台 | 成片预览 | |:---:|:---:|:---:|",
+        "found": true,
+        "source": "api",
+        "readmeLength": 7396
+      }
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "lang": "Rust",
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 2496,
+      "forks": 116,
+      "gain": 2496,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Koimsurai/Arke",
+      "createdAt": "2026-11-08T17:57:47Z",
+      "pushedAt": "2026-11-30T11:30:16Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 204,
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 23,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "file-explorer, file-manager, gpui, rust, windows, windows-11",
+      "ageDays": 22,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\nDownload from [Releases](https://github.com/Koimsurai/Arke/releases). Both downloads are the same\nArke, with the same features and updates, and both keep settings in `%APPDATA%\\Arke`:\n\n- **Portable**, `arke-<version>.exe`: a single exe with no runtime that runs from any folder. Nothing\n  is installed, so it isn't in the Start menu or in Settings › Apps; Settings › About › **Remove Arke\n  from this PC** removes it.\n- **Installer**, `arke-<version>-setup.exe`: installs Arke for your account without administrator\n  approval, or for all users in Program Files, and adds it to the Start menu and to Settings › Apps,\n  where you can uninstall it.\n\nOn ARM64 PCs, use the `-arm64` files (`arke-<version>-arm64.exe`,\n`arke-<version>-arm64-setup.exe`).\n\nWith [Scoop](https://scoop.sh):\n\n```bash\nscoop bucket add arke https://github.com/Koimsurai/scoop-bucket\nscoop install arke/arke\n```\n\nScoop then keeps it up to date (`scoop update arke`), and Arke leaves updating to it.\n\nBuilds aren't code-signed yet, so SmartScreen may ask for confirmation the first time. Signing\nthrough SignPath Foundation is on the way, see [Code signing policy](#code-signing-policy).\n\nArke checks GitHub for a new version at most once a day and only installs one when you say so\n(Settings › About). Updates are signed: Arke installs only files signed with its own key. Where\nGitHub is slow, you can set a download route there (see [Privacy](#privacy)).\n\n<details>\n<summary><b>Optional background service</b></summary>\n\nSettings › Search › Live updates installs a small Windows service, with administrator approval.\nIt reads only the file system's change journal and master file table, never file contents, and\nnever reports names inside other users' profile folders. You can remove it from the same place.\n\n</details>",
+        "installCommands": [
+          "scoop bucket add arke https://github.com/Koimsurai/scoop-bucket\nscoop install arke/arke"
+        ],
+        "intro": "GPU-rendered, written in Rust, one small exe.</p> **It stays responsive.** Listing, sorting, thumbnails, folder sizes, search and file operations all run off the UI thread. An unreachable network share or a folder with 100,000 files doesn't stop you from scrolling, typing or switching tabs. **It finds anything, instantly.** Arke keeps a file name index of your local drives. With the optional background service it reads the NTFS master file table directly, indexing millions of files in seconds, a",
+        "found": true,
+        "source": "api",
+        "readmeLength": 29391
+      }
+    },
+    {
+      "repo": "xikhar/papercraft",
+      "lang": "JavaScript",
+      "desc": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "stars": 2233,
+      "forks": 207,
+      "gain": 2233,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/xikhar/papercraft",
+      "createdAt": "2026-11-21T00:29:56Z",
+      "pushedAt": "2026-11-28T00:04:30Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 3,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 10,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 10,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\n```bash\nnpx skills add xikhar/papercraft\n```\n\nOr copy `skills/papercraft/` into your agent's skills folder. Works with any agent that supports\n[Agent Skills](https://agentskills.io) (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, ...). Then just ask for\nsomething paper:\n\n- \"make our bakery landing page feel like a pop-up storybook\"\n- \"a small three.js scene of a harbour town that folds up out of the ground\"\n- \"a dome on Mars as a paper diorama, with a rover that pops up\"\n- \"a 20-second paper diorama animation of a city waking up, rendered to mp4\"\n- \"a night market on stilts over a lagoon, in the colours of the photos I attached\"\n- \"a forest shrine from this moodboard; generate a few concept frames first and let me pick one\"\n- \"an 8-second vertical Reel of a paper lighthouse town waking up at dawn\"",
+        "installCommands": [
+          "npx skills add xikhar/papercraft"
+        ],
+        "intro": "An agent skill for building games, interactive scenes, web pages, animations and videos in one handcrafted **pop-up papercraft style**, for any subject: printed cardstock pieces with thin cut edges that fold up on hinges from a printed ground, soft layered shadows coloured by the world, a tilt-shift macro lens looking down into the world, calm hinge motion and soft paper sounds. It teaches the method and carries the hard-won numbers from a shipped three.js pop-up game: what makes a frame read as",
+        "found": true,
+        "source": "api",
+        "readmeLength": 8057
+      }
+    },
+    {
+      "repo": "QuixiAI/nvdriver",
+      "lang": "Rust",
+      "desc": "",
+      "stars": 2224,
+      "forks": 212,
+      "gain": 2224,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "createdAt": "2026-11-27T20:42:34Z",
+      "pushedAt": "2026-12-01T05:59:59Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 22,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "master",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 3,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quick Start",
+        "installSection": "## Quick Start\n\n### Prerequisites\n- Linux `x86_64` or `arm64` (`aarch64`) with kernel headers (`/lib/modules/$(uname -r)/build`)\n- Rust toolchain with `x86_64-unknown-none` (or `aarch64-unknown-none` for ARM64/SBCs) target\n- Existing NVIDIA userspace libraries (`libcuda.so`, `nvidia-smi`, etc.)\n\n### Build & Validate\n```sh",
+        "installCommands": [],
+        "intro": "**`nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver for NVIDIA GPUs** — built to be a drop-in replacement for NVIDIA's proprietary kernel driver while giving you back full control of the hardware you own. It works out of the box with unmodified NVIDIA userspace (`CUDA`, `PyTorch`, `cuDNN`, `NCCL`, `llama.cpp`, `nvidia-smi`, `NVENC`/`NVDEC`) and unmodified stock companion modules (`nvidia-uvm.ko`, `nvidia-modeset.ko`, `nvidia-drm.ko`), without reproduc",
+        "found": true,
+        "source": "api",
+        "readmeLength": 19697
+      }
+    },
+    {
+      "repo": "Leaf82770/windows-mica-backdrop-customizer",
+      "lang": "C#",
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "stars": 2153,
+      "forks": 1,
+      "gain": 2153,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "createdAt": "2026-11-27T15:24:42Z",
+      "pushedAt": "2026-11-27T15:26:21Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 0,
+      "topics": [
+        "acrylic",
+        "backdrop",
+        "customization",
+        "desktop",
+        "desktop-app",
+        "dotnet",
+        "fluent-design",
+        "mica",
+        "transparency",
+        "win32",
+        "windows",
+        "windows-11",
+        "windows-customization",
+        "winui",
+        "xaml-islands"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 4,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "acrylic, backdrop, customization, desktop, desktop-app, dotnet",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**Windows Mica Backdrop Customizer** is a free, open-source Windows 11 desktop customization tool that brings modern Mica, Acrylic, and translucent backdrop effects to traditional Win32 application windows. Personalize your desktop appearance through a straightforward graphical interface without writing commands or modifying application source code. **Download the Windows application** 1. Open the repository's [Releases](https://github.com/Leaf82770/windows-mica-backdrop-customizer/releases) pag",
+        "found": false,
+        "source": "api",
+        "readmeLength": 9628,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "quartzdev666/windows-pdf-editor",
+      "lang": "Python",
+      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "stars": 2131,
+      "forks": 1,
+      "gain": 2131,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "createdAt": "2026-11-27T15:09:07Z",
+      "pushedAt": "2026-11-27T15:09:33Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 3,
+      "topics": [
+        "desktop-application",
+        "document-editor",
+        "document-management",
+        "gtk",
+        "gtk3",
+        "linux",
+        "open-source",
+        "pdf",
+        "pdf-editor",
+        "pdf-manipulation",
+        "pdf-merger",
+        "pdf-organizer",
+        "pdf-splitter",
+        "pdf-tools",
+        "python3",
+        "windows"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 4,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "desktop-application, document-editor, document-management, gtk, gtk3, linux",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**Windows PDF Editor & Page Organizer is a free, open-source PDF editing application for Windows that makes managing PDF documents simple.** Merge PDF files, split documents, rotate pages, crop margins, and rearrange page layouts using an intuitive visual interface — no command line or professional editing experience required. **Download the Windows application** 1. Open the repository's [Releases](https://github.com/quartzdev666/windows-pdf-editor/releases) page. 2. Download the latest release ",
+        "found": false,
+        "source": "api",
+        "readmeLength": 7493,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "lang": "Rust",
+      "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "stars": 2117,
+      "forks": 106,
+      "gain": 2117,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "createdAt": "2026-11-07T19:58:59Z",
+      "pushedAt": "2026-12-01T02:08:32Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 133,
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "homepage": "https://rustyfiles.com",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 23,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "archive-manager, desktop-app, dual-pane, explorer-alternative, file-browser, file-explorer",
+      "ageDays": 23,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\n**Windows.** [Download rustyfiles-win-Setup.exe](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-win-Setup.exe)\n(about 50 MB) and open it. If Windows says \"Windows protected your PC\", click **More info**, then\n**Run anyway**: the installer isn't code-signed yet, and every release is scanned on\n[VirusTotal](https://www.virustotal.com) (the reports are linked at the end of its release notes).\nrustyfiles opens by itself and is in your Start menu. No administrator password; updates install\nquietly in the background.\n\n**macOS (beta).** [Download rustyfiles-mac.dmg](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-mac.dmg),\nopen it and drag rustyfiles to Applications. It is signed and notarized by Apple, so it opens like any\nother Mac app.\n\n<details>\n<summary><b>Scoop, portable, ARM64, default file manager, uninstalling</b></summary>\n\n**With [Scoop](https://scoop.sh):**\n\n```powershell\nscoop bucket add rustyfiles https://github.com/gelenmedya/scoop-rustyfiles\nscoop install rustyfiles/rustyfiles\n```\n\n**Portable or ARM64:** a portable zip and an ARM64 installer (`rustyfiles-win-arm64-Setup.exe`) are\non the [Releases](https://github.com/gelenmedya/rustyfiles/releases) page. Windows 11 is required\n(Windows 10 is untested). Linux is planned.\n\n**Folders and <kbd>Win</kbd>+<kbd>E</kbd> in rustyfiles:** turn on Settings › Advanced › Set as\ndefault file manager. You can turn it off any time.\n\n**Uninstall** like any app, from Windows Settings › Apps. Everything rustyfiles changed goes back to\nFile Explorer.\n\n**Open/Save dialogs in other apps fail or crash** after rustyfiles' files were removed without an\nuninstall (a virus scanner, a broken update)? Starting rustyfiles again fixes it. If it no longer\nstarts, this PowerShell command gives every app Windows' own dialog back:\n\n```powershell\nRemove-Item -Recurse \"HKCU:\\Software\\Classes\\CLSID\\{DC1C5A9C-E88A-4dde-A5A1-60F82A20AEF7}\", \"HKCU:\\Software\\Classes\\CLSID\\{C0B4E2F3-BA21-4773-8DBA-335EC946EB8B}\"\n```\n\n</details>\n\n<details>\n<summary><b>Build from source</b></summary>\n\nYou need [Rust](https://rustup.rs) 1.95 or newer and the Visual Studio Build Tools with the\n\"Desktop development with C++\" workload (one dependency, zstd, compiles C code).\n\n```powershell\ngit clone https://github.com/gelenmedya/rustyfiles\ncd rustyfiles\n.\\scripts\\install.ps1            # builds, then installs for your user\n.\\scripts\\install.ps1 -Default   # also makes it the default file manag",
+        "installCommands": [
+          "scoop bucket add rustyfiles https://github.com/gelenmedya/scoop-rustyfiles\nscoop install rustyfiles/rustyfiles",
+          "git clone https://github.com/gelenmedya/rustyfiles\ncd rustyfiles\n.\\scripts\\install.ps1            # builds, then installs for your user\n.\\scripts\\install.ps1 -Default   # also makes it the default file manager\n.\\scripts\\install.ps1 -Uninstall"
+        ],
+        "intro": " Tabs, dual panes, archives that open like folders and a preview on <kbd>Space</kbd>.<br> Written from scratch in Rust, for Windows and now macOS. Listing, icons, thumbnails, the context menu and every copy run off the window's thread. A slow network share or a folder of 100,000 files can't freeze it. Tabs, dual panes, archives as folders, a name index for instant search, bulk rename, undo, and its own copy engine: 14 times faster on small files. No account, no ads, nothing sent anywhere. MIT li",
+        "found": true,
+        "source": "api",
+        "readmeLength": 31206
+      }
+    },
+    {
+      "repo": "hollow-445/windows-keyboard-manager",
+      "lang": "Haskell",
+      "desc": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "stars": 2056,
+      "forks": 1,
+      "gain": 2056,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "createdAt": "2026-11-27T15:16:16Z",
+      "pushedAt": "2026-11-27T15:16:42Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 3,
+      "topics": [
+        "automation",
+        "configuration",
+        "cross-platform",
+        "customization",
+        "desktop",
+        "haskell",
+        "key-mapping",
+        "keybindings",
+        "keyboard",
+        "keyboard-layout",
+        "keyboard-remapping",
+        "linux",
+        "macos",
+        "open-source",
+        "productivity",
+        "windows"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 4,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "automation, configuration, cross-platform, customization, desktop, haskell",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**Take complete control of your keyboard with a powerful, free and open-source keyboard remapping tool for Windows.** Create custom keyboard layouts, programmable layers, advanced key combinations and intelligent tap-hold actions without needing to write command-line scripts. Whether you're a developer, power user, programmer, gamer or productivity enthusiast, customize your existing keyboard to work exactly the way you want. **Download the Windows application** 1. Open the repository's [Release",
+        "found": false,
+        "source": "api",
+        "readmeLength": 9172,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "Quill400/windows-image-viewer",
+      "lang": "C++",
+      "desc": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "stars": 2034,
+      "forks": 1,
+      "gain": 2034,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "createdAt": "2026-11-27T15:36:56Z",
+      "pushedAt": "2026-11-27T15:37:50Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 0,
+      "topics": [
+        "c-plus-plus",
+        "cross-platform",
+        "desktop-application",
+        "image-browser",
+        "image-editor",
+        "image-processing",
+        "image-viewer",
+        "libmpv",
+        "linux",
+        "photo-viewer",
+        "qt",
+        "qt5",
+        "qt6",
+        "slideshow",
+        "video",
+        "webm",
+        "webm-support",
+        "windows"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 4,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "c-plus-plus, cross-platform, desktop-application, image-browser, image-editor, image-processing",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "音视频生成",
+      "categoryEmoji": "🎬",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**Windows Image Viewer & Photo Manager is a fast, lightweight, free, and open-source desktop image viewer for Windows.** Browse photos, navigate folders, edit images, organize files, and optionally play videos through a clean graphical interface without needing command-line knowledge. **Download the Windows application** 1. Open the repository's [Releases](https://github.com/Quill400/windows-image-viewer/releases) page. 2. Download the latest release archive **`Windows Image Viewer & Photo Manag",
+        "found": false,
+        "source": "api",
+        "readmeLength": 9038,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "lang": "Rust",
+      "desc": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+      "stars": 2024,
+      "forks": 200,
+      "gain": 2024,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "createdAt": "2026-11-22T18:50:17Z",
+      "pushedAt": "2026-11-28T10:25:45Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 106,
+      "topics": [
+        "dearrow",
+        "desktop-app",
+        "gpui",
+        "mpv",
+        "rust",
+        "sponsorblock",
+        "windows",
+        "youtube",
+        "youtube-client"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 8,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "dearrow, desktop-app, gpui, mpv, rust, sponsorblock",
+      "ageDays": 8,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "2 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\nGet the latest build from the [Releases page](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases).\nThis is an early alpha, so expect rough edges.\n\n**Windows 10/11 (64-bit)**: run `StreamTube-<version>-setup.exe`. It installs for\nyour user only, so no administrator prompt, and the app updates itself when a new\nrelease comes out (*Settings → About*).\nTo run it without installing, choose *Extract All* on\n`StreamTube-<version>-windows-x64.zip`, then open `streamtube.exe` in the extracted\nfolder with `libmpv-2.dll` beside it. It doesn't need the Visual C++ runtime.\nAfter you extract a build with portable update support, use *Settings → About*\nfor future updates. Stream Tube replaces the app files in that folder and\nrestarts with the same settings and history.\nOlder PCs whose graphics driver has no Vulkan support (for example Intel HD 4000)\nwork too: the app carries its own Vulkan loader for libmpv and uses it only when\nWindows doesn't have one.\n\n**Debian, Ubuntu, Mint**: install the `.deb`. This also installs libmpv:\n\n```sh\nsudo apt install ./streamtube_1.0.2_amd64.deb\n```\n\n**Fedora, openSUSE**: install the `.rpm`:\n\n```sh\nsudo dnf install ./streamtube-1.0.2.x86_64.rpm\n```\n\n**Any Linux (x86_64), nothing to install**: download the AppImage, make it executable\nand run it. libmpv is inside, so video plays without installing anything else:\n\n```sh\nchmod +x StreamTube-1.0.2-x86_64.AppImage\n./StreamTube-1.0.2-x86_64.AppImage\n```\n\n**Other Linux (x86_64), installed for your user**: unpack `StreamTube-<version>-linux-x86_64.tar.gz` and run\n`./install.sh`. It puts the app in `~/.local/bin` and adds a menu entry.\nVideo plays through libmpv, so install it if you don't have it:\n\n```sh\nsudo apt install libmpv2      # Debian 12+, Ubuntu 24.04+ (Ubuntu 22.04: libmpv1)\nsudo dnf install mpv-libs     # Fedora\nsudo pacman -S mpv            # Arch\n```\n\n**macOS (Apple Silicon), unofficial.** Releases may include a\n`StreamTube-<version>-macos-arm64-UNOFFICIAL.zip`. It is built from the\n[`community/macos-apple-silicon`](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/tree/community/macos-apple-silicon)\nbranch, contributed by [William Wessex](https://github.com/wwessex). I don't have a\nMac, so keeping that branch up to date and packaging it is done with the help of AI.\nIt is **not tested on a real Mac by the maintainer** and isn't supported: use it at\nyour own risk.\nIt needs `brew install mpv`, and since it isn't notarised, macOS will warn before\nopening",
+        "installCommands": [
+          "git clone https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop.git\ncd Stream-Tube-Desktop\ncargo build --release"
+        ],
+        "intro": " A native YouTube client for Windows and Linux, written in Rust.<br> No browser, no ads, no tracking. SponsorBlock, DeArrow and Return YouTube Dislike built in. I wanted YouTube on my desktop without keeping a browser tab open, and without the ads, autoplaying junk and sponsor reads. The existing options were either Electron apps or web frontends that break every other week. Stream Tube is a single native app: the UI is drawn on the GPU with goes through libmpv, so it starts fast and scrolls smo",
+        "found": true,
+        "source": "api",
+        "readmeLength": 20808
+      }
+    },
+    {
+      "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "lang": "C++",
+      "desc": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+      "stars": 2002,
+      "forks": 2,
+      "gain": 2002,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "createdAt": "2026-11-27T15:27:54Z",
+      "pushedAt": "2026-11-27T15:28:38Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 1,
+      "topics": [
+        "c-plus-plus",
+        "clipboard",
+        "cross-platform",
+        "desktop",
+        "desktop-app",
+        "input-sharing",
+        "keyboard",
+        "keyboard-sharing",
+        "kvm",
+        "linux",
+        "macos",
+        "mouse",
+        "mouse-sharing",
+        "multi-monitor",
+        "networking",
+        "open-source",
+        "productivity",
+        "qt",
+        "remote-control",
+        "windows"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 4,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "c-plus-plus, clipboard, cross-platform, desktop, desktop-app, input-sharing",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**Control multiple computers using a single keyboard and mouse with free, open-source KVM software.** Turn your Windows PC into a seamless multi-computer workstation, share input across Windows, macOS and Linux, and move between desktops without purchasing additional hardware or using complicated command-line tools. **Download the Windows application** 1. Open the repository's [Releases](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm/releases) page. 2. Download the latest releas",
+        "found": false,
+        "source": "api",
+        "readmeLength": 13131,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "voyager-so/vork",
+      "lang": "Rust",
+      "desc": "Headless 3D, VFX, and motion graphics engine for agents",
+      "stars": 2001,
+      "forks": 168,
+      "gain": 2001,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/voyager-so/vork",
+      "createdAt": "2026-11-05T22:37:07Z",
+      "pushedAt": "2026-11-27T15:31:38Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "openIssues": 3,
+      "topics": [
+        "3d",
+        "ai-agents",
+        "gpu",
+        "metal",
+        "ray-tracing",
+        "rendering",
+        "rust",
+        "slang",
+        "vfx",
+        "vulkan"
+      ],
+      "homepage": "https://voyager.so/vork",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 25,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "3d, ai-agents, gpu, metal, ray-tracing, rendering",
+      "ageDays": 25,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "音视频生成",
+      "categoryEmoji": "🎬",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": "### Setup and first use",
+        "installSection": "### Setup and first use\n\nOn [B-blocking.json](benchmarks/B-blocking.json), the final-profile setup took\n250.792 s, the first still after setup 2.298 s, and the warm median 2.094 s.\nThe retained EEVEE cold still was 20.633 s and warm median 2.405 s. Other scenes\ncan still spend substantial time compiling new programs after setup: rack-focus's\nfirst final still took 82.057 s, versus its 1.787 s warm median.",
+        "installCommands": [
+          "sudo apt-get update\nsudo apt-get install -y ca-certificates curl tar libvulkan1 libgomp1 ffmpeg\ncurl -fL https://github.com/voyager-so/vork/releases/latest/download/install.sh -o /tmp/vork-install.sh\nsh /tmp/vork-install.sh\nexport PATH=\"$HOME/.local/bin:$PATH\"\nvork --version\nvork help",
+          "curl -fL https://github.com/voyager-so/vork/releases/latest/download/install.sh -o /tmp/vork-install.sh\nsh /tmp/vork-install.sh\nexport PATH=\"$HOME/.local/bin:$PATH\"\nvork --version\nvork help",
+          "npm create vork@latest my-shot\ncd my-shot\nnpx vork setup\nnpx vork render scene.json --out render.png",
+          "python3 -m venv .venv\n. .venv/bin/activate\npython -m pip install \"$HOME/.local/lib/vork/python\"\nnpm install \"$HOME/.local/lib/vork/sdk\""
+        ],
+        "intro": "**vork is a 3D and VFX engine built for AI agents.** Agents write the whole scene as code, including their own shaders, materials, cameras and physics, and vork renders it on the GPU. The core API fits in about 2,500 tokens. https://github.com/user-attachments/assets/03cfa020-be40-483a-89af-1ef77467b7a0 **One million birds, each on its own path.** 192 frames at 1080p rendered in 97 seconds on a single NVIDIA L4. Blender EEVEE at the same sample count is projected at 13–18 minutes. [How we measur",
+        "found": true,
+        "source": "api",
+        "readmeLength": 37332
+      }
+    },
+    {
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "lang": "Rust",
+      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+      "stars": 11054,
+      "forks": 3271,
+      "gain": 1843,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "createdAt": "2026-11-25T23:35:29Z",
+      "pushedAt": "2026-12-01T02:44:07Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "openIssues": 2000,
+      "topics": [
+        "compatibility-layer",
+        "directx-12",
+        "dlss",
+        "frame-generation",
+        "nvidia",
+        "rust"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 5,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "compatibility-layer, directx-12, dlss, frame-generation, nvidia, rust",
+      "ageDays": 5,
+      "isNew": true,
+      "relativeHeatPct": 16.7,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "慎用",
+      "maintenanceNote": "未处理 issue 2000 个（相当于总星的 18%，维护压力大）",
+      "install": {
+        "installHeading": "## Quick start: how to run it",
+        "installSection": "## Quick start: how to run it\n\n**The easy way: one file, nothing to build**\n\n1. Download `victory.exe` from the\n   [latest release](https://github.com/trustno1-coder/VIctory-NVIDIA/releases/latest).\n2. Put it into the folder of **your own dump** of the title's Xbox Series\n   build v1.0.2.1, next to `game_scarlett_master.exe`.\n3. Double-click it. Windows may say the publisher is unknown (the file is not\n   signed): \"More info\", then \"Run anyway\".\n\nEvery setting of the in-game **F1** menu, what it does and what it costs, is explained in\n[The F1 menu: every setting explained](#the-f1-menu-every-setting-explained).\n\nPrompts follow the F1 settings only, nothing is detected: Xbox button prompts\nby default, keyboard keys when CONTROLS is KEYBOARD or MOUSE AND KEYBOARD is on.\nAnimated hold prompts keep their original icons. A custom mouse-and-keyboard\nbindings file keeps the gamepad pictures.\n\n- The first start asks once whether to download NVIDIA's DLSS and frame\n  generation files (about 70 MB) from NVIDIA's own GitHub. They are NVIDIA's\n  and are not part of this program; say no and the game still runs, with its\n  own upscaling and no frame generation.\n- Settings, saves, caches, logs and NVIDIA's and AMD's files are kept under\n  `%LOCALAPPDATA%\\victory`. The one exception is on Windows 10. Its own Direct3D 12\n  stops at shader model 6.5, and the game's translated shaders need 6.6. Without\n  6.6 the game shows a black screen and closes within seconds. So the first start\n  there offers to fetch Microsoft's newer Direct3D 12 runtime (the D3D12 Agility\n  SDK, `D3D12Core.dll`, about 22 MB from nuget.org). It goes into a `D3D12`\n  folder beside `victory.exe`. `victory.exe get-d3d12` does the same by hand,\n  `Get-D3D12.cmd` does it for a build of your own (into `target\\release\\D3D12`),\n  and `scripts\\play-nvidia.ps1` (and `PLAY_FRAMEGEN.cmd`)\n  runs it when that folder is missing and no device runs shader model 6.6.\n  The file is checked against Microsoft's signature and the tested SHA-256.\n  Windows 11 keeps using its own runtime. A `D3D12` folder that is already\n  there, for example from a repack or another guide (1.618, 1.620), is used\n  at the version of its `D3D12Core.dll`. Before v2026.11.27.6 that version\n  had to be 1.614, or Windows refused Direct3D 12 with `0x887E0003` (the\n  fix in .4 and .5 did not take effect).\n- To use another drive, set `$env:VICTORY_HOME = 'E:\\VIctory Data'` in\n  PowerShell, then run `.\\victory.exe config` in that window to check the c",
+        "installCommands": [
+          "git clone https://github.com/trustno1-coder/VIctory-NVIDIA\ncd VIctory-NVIDIA\n.\\Get-NVIDIA-DLSS.cmd\npowershell -ExecutionPolicy Bypass -File scripts\\play-nvidia.ps1 -Exe 'D:\\Games\\MyDump\\game_scarlett_master.exe'",
+          "git clone https://github.com/trustno1-coder/VIctory-NVIDIA\ncd VIctory-NVIDIA\ncopy victory.example.toml victory.toml      # then set game_dir to your dump's folder, outside this one\n.\\Get-NVIDIA-DLSS.cmd                        # once: NVIDIA's DLSS and frame generation files, about 70 MB\n.\\Get-D3D12.cmd                              # once, Windows 10 only: Microsoft's newer Direct3D 12 runtime, about 22 MB\nscripts\\play-nvidia.ps1 -Exe 'D:\\Games\\MyDump\\game_scarlett_master.exe'"
+        ],
+        "intro": "> **Reporting a problem?** Please attach **both** logs from the run that went > wrong. Without them we can only guess. Paste `%LOCALAPPDATA%` into the address > bar of File Explorer for the default paths below. With `VICTORY_HOME` set, > look for `logs` there. `victory.exe config` shows the active `data_dir` for crash logs. > > 1. **The play log**, in `%LOCALAPPDATA%\\victory\\logs\\`: the newest > `victory-nvidia-play-<date>-<time>-<number>.log` (from `victory.exe`) or > `victory-nvidia-<date>-<ti",
+        "found": true,
+        "source": "api",
+        "readmeLength": 319312
+      }
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "lang": "Go",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "stars": 27284,
+      "forks": 9859,
+      "gain": 1588,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "pushedAt": "2026-12-01T03:28:03Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 72,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 53,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "ai, ai-agents, artex, autonomous-agents, bug-bounty, docker",
+      "ageDays": 53,
+      "isNew": true,
+      "relativeHeatPct": 5.8,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quick start",
+        "installSection": "## Quick start\n\n```bash\ngit clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD (and optionally an LLM key)\ndocker compose up -d --build    # builds from this checkout, starts PostgreSQL\n```\n\nOpen **http://localhost:8787**. On the first visit `/setup` asks for the one-time setup token\nprinted at startup:\n\n```bash\ndocker compose logs artex | grep \"Setup token\"\n```\n\n> **On Docker Desktop for Windows or macOS**, add the Desktop overlay so agent isolation holds:\n> `docker compose -f docker-compose.yml -f docker-compose.desktop.yml up -d --build`. Without it the\n> `artex` container crash-loops on the isolation self-test. See\n> [Docker Desktop on Windows and macOS](#docker-desktop-on-windows-and-macos).\n\n> Multi-arch release images (`linux/amd64`, `linux/arm64`) are published to GitHub Container\n> Registry at `ghcr.io/baarai/artex` from the next tagged release; v0.7.0 predates the publish\n> step. For pulling the prebuilt image and all other installation paths (script, binaries,\n> source, release archives), see [Installation](#installation).\n\n---",
+        "installCommands": [
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD (and optionally an LLM key)\ndocker compose up -d --build    # builds from this checkout, starts PostgreSQL",
+          "docker compose logs artex | grep \"Setup token\"",
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\n./install.sh",
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD, optionally ANTHROPIC_API_KEY\ndocker compose up -d --build\n# → http://localhost:8787"
+        ],
+        "intro": "**Autonomous penetration testing that keeps its receipts.** Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. --- ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into **two linked graphs**: one for what you know about",
+        "found": true,
+        "source": "api",
+        "readmeLength": 61355
+      }
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "lang": "Swift",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "stars": 4280,
+      "forks": 1152,
+      "gain": 1044,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Reukix/Reloc",
+      "createdAt": "2026-11-25T17:29:48Z",
+      "pushedAt": "2026-11-30T07:42:12Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 6,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 5,
+      "isNew": true,
+      "relativeHeatPct": 24.4,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": " 基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文、韩文与阿拉伯文 · 通过本机虚拟外设实现外设级定位注入 --- > [!NOTE] > **本项目现已停止更新与维护。** > > Reloc 始终免费开源且**仅限用于开发调试**，但因近期出现倒卖、灰黑产滥用及部分不可控原因，决定停止更新与维护，后续不再提供新版本发布、系统兼容适配及技术支持。也请大家注意甄别，切勿花钱购买，更请勿将本项目用于任何灰黑产或违法违规用途。 --- **Reloc** 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 `CoreAccessories` 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权及 NMEA-0183（`$GPGGA` / `$GPRMC`）报文流式下发，使系统以标准外设 GPS 身份接收实时坐标。",
+        "found": false,
+        "source": "api",
+        "readmeLength": 13943,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "lang": "JavaScript",
+      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "stars": 91650,
+      "forks": 2606,
+      "gain": 1033,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "createdAt": "2026-09-24T16:17:19Z",
+      "pushedAt": "2026-11-30T08:02:53Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "openIssues": 142,
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 68,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "ai-agents, deepseek, deepseek-harness, developer-tools, dsh, dsh-plugin",
+      "ageDays": 67,
+      "isNew": true,
+      "relativeHeatPct": 1.1,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## 快速开始",
+        "installSection": "## 快速开始\n\n### 装进 dsh（推荐）\n\n在 dsh 的插件管理器里添加本仓库，或者用命令行：\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n装完重启应用一次，`--profile` 填你实际使用的 profile 名称。桌面端（Electron）的 profile 只允许桌面应用自己管理，这种情况请在桌面端的插件管理器里安装。\n\n### 从 npm 装\n\n本仓库发布的是带 scope 的 `@ebony-vinyl/dsh-our-free-model`：\n\n```\ndsh plugin --profile web add @ebony-vinyl/dsh-our-free-model\n```\n\n不写版本号就装 npm 上的最新版。\n\nnpm 上那个裸名的 `dsh-our-free-model` 由第三方打包，与本仓库不一致：`index.js` 与 `client.js` 被改动，还多出本仓库从未有过的 `src/channel-visibility.js`。装它拿不到签名清单校验与应用内升级。\n\n### 桌面安装包\n\nWindows 版随 Release 发布。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `<DSH_HOME>/profiles/<profile>/vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-2.9.2.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n### 独立本地服务\n\n不装 dsh 也能跑，在完整仓库根目录执行：\n\n```\nnpm run start:standalone\n```\n\n默认数据目录 `~/.our-free-model`，端口 18900，拥有自己的 API Key，不读取插件数据。启动后打开终端打印的一次性管理链接即可使用，详见[独立服务说明](packages/standalone/README.md)。\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。",
+        "installCommands": [],
+        "intro": "**简体中文** | [English](README_EN.md) > 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。 > > *Install the plugin in dsh to use the free lane without signing in, creating an > account, or entering an API key.* > > 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出， > 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。",
+        "found": true,
+        "source": "api",
+        "readmeLength": 18381
+      }
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "lang": "Dart",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 35573,
+      "forks": 1707,
+      "gain": 1014,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "createdAt": "2026-10-25T08:09:52Z",
+      "pushedAt": "2026-12-01T04:29:30Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 1173,
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 37,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness",
+      "ageDays": 36,
+      "isNew": true,
+      "relativeHeatPct": 2.9,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## 安装",
+        "installSection": "## 安装\n\n安装要求为 Android 8.0（API 26）及以上。Release 页面上的 **arm64** 安装包适用于常见的 64 位 Android 手机；x86_64 设备和模拟器用的 x64 包在发布说明末尾的「其他版本下载」里。仓库没有 32 位 ARM 构建。\n\n1. 从 [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) 或[官网下载页](https://go.dshtui.com/download)下载对应架构的 APK，并按系统提示允许该安装来源。\n2. 首次启动时，选择在本机安装运行环境，或连接远程主机。\n3. 为所选主机配置模型和所需凭据，再开始对话；部分远程渠道需要在主机侧配置。\n\n仅连接远程主机时，不必在手机上安装本机运行环境。手机操控只对正常模式下的本机引擎开放，需要按界面说明开启无障碍等权限；不打扰模式另外要求 Android 14 及以上，以及 Shizuku 或自连 ADB。首次使用可按[使用指南](docs/guide/README.md)逐项配置。\n\n本地引擎默认使用 PRoot 兼容启动。开发者选项中的直接启动默认关闭，开启后的兼容性和回退方式见[常见问题](docs/guide/zh/11-faq.md)。当前 Android 构建以 APK 侧载为目标，不是 Google Play 发布配置。",
+        "installCommands": [
+          "git clone https://github.com/ccch1mneyyy/dsh-go.git\ncd dsh-go\n\nbash tooling/setup-toolchain.sh\nsource tooling/env.sh\nflutter --version\njava -version\n\nbash runtime/build-runtime.sh arm64-v8a\nDSH_BETA_TOKEN_FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon"
+        ],
+        "intro": " DeepSeek Harness 的手机应用：Android 版已发布；iOS 版仍在开发和真机测试，需在 Mac 上自行签名编译（<a href=\"app/ios/README.md\">iOS 工程</a> · <a href=\"docs/architecture.md\">架构</a>）。 DSH Go 提供聊天界面、本机运行环境和远程连接，是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的第三方项目。运行在手机上的是 DSH 引擎；模型请求仍由你配置的模型提供方处理。 - **本机运行**：在 App 内安装 Ubuntu、Node.js 与 DSH 运行环境，无需 Root 或另装 Termux。 - **远程连接**：通过 SSH 或李国宝老师开发的 [DSHarness Remote](https://github.com/liguobao/ds-harness-remote) 使用电脑、服务器上的 DSH。 - **聊天与工具**：切换模型，发送图片、使用语音输入，处理工具审批",
+        "found": true,
+        "source": "api",
+        "readmeLength": 14815
+      }
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "lang": "JavaScript",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 202423,
+      "forks": 11570,
+      "gain": 1011,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "pushedAt": "2026-11-22T02:31:58Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 372,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "homepage": "https://ponytail.dev",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 6 月新建",
+      "_ageDays": 172,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor-rules",
+      "ageDays": 172,
+      "isNew": false,
+      "relativeHeatPct": 0.5,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "9 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\n**Claude Code**, as two separate prompts:\n\n```\n/plugin marketplace add DietrichGebert/ponytail\n```\n```\n/plugin install ponytail@ponytail\n```\n\n**Codex:**\n\n```bash\ncodex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail\n```\n\nThen open `/hooks` in Codex, trust its two lifecycle hooks, and start a new thread.\n\n**Any other agent:** copy [`AGENTS.md`](AGENTS.md) into your project, or ask your agent to install [`skills/ponytail/SKILL.md`](skills/ponytail/SKILL.md) as a skill. Step by step for Copilot, Cursor, OpenCode, Gemini and the rest: **[INSTALL.md](INSTALL.md)**.\n\nThat was it. He'd be proud. He won't say it.\n\nActive every session, with a handful of commands (see [Commands](#commands)). `/ponytail ultra` exists for when the codebase has wronged you personally. Startup and mode-change text shows the current mode.\n\nOnly install ponytail from `DietrichGebert/ponytail` on GitHub or `@dietrichgebert/ponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is not mine.",
+        "installCommands": [],
+        "intro": "--- --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Ponytail puts him inside your AI agent. Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path traversal, forged tokens, rate limiting, malformed CSV rows, caching) it passed all 30 runs: le",
+        "found": true,
+        "source": "api",
+        "readmeLength": 15052
+      }
+    },
+    {
+      "repo": "pithings/unkernel",
+      "lang": "TypeScript",
+      "desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "stars": 5047,
+      "forks": 371,
+      "gain": 888,
+      "periodLabel": "stars this month",
+      "url": "https://github.com/pithings/unkernel",
+      "createdAt": "2026-11-12T22:06:00Z",
+      "pushedAt": "2026-11-30T23:44:11Z",
+      "license": "GPL-2.0",
+      "archived": false,
+      "openIssues": 70,
+      "topics": [],
+      "homepage": "https://unkernel.dev",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 月新建",
+      "_ageDays": 18,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 18,
+      "isNew": true,
+      "relativeHeatPct": 17.6,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [
+          "npx unkernel",
+          "npm install unkernel",
+          "./setup.sh              # check, then build everything\nnode js/cli.ts          # boot your build (Alpine from vendor/build/distro/)\npnpm install && pnpm dev   # the web page at http://localhost:8080\nzig build test          # emulator tests"
+        ],
+        "intro": "**A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.** unkernel is Linux 7.x built as a single wasm module with a real MMU. The kernel (syscalls, scheduler, memory management, ext4, TCP/IP) is compiled code, not emulated, so programs get Linux's own behavior down to the edge cases. Only user programs are emulated: unmodified aarch64 (arm64) Linux binaries, so Alpine and Debian packages run as they are. shell, a package manager, a persistent disk, internet ac",
+        "found": true,
+        "source": "api",
+        "readmeLength": 49308
+      }
+    }
+  ],
+  "allParsed": [
+    {
+      "repo": "libracoder/kiri",
+      "gain": 503,
+      "stars": 14849
+    },
+    {
+      "repo": "Marvisak/VIctory",
+      "gain": 259,
+      "stars": 14636
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "gain": 640,
+      "stars": 12918
+    },
+    {
+      "repo": "Minireel/HGhub",
+      "gain": 103,
+      "stars": 12507
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "gain": 654,
+      "stars": 12192
+    },
+    {
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "gain": 1843,
+      "stars": 11054
+    },
+    {
+      "repo": "ersinkoc/phonebox",
+      "gain": 655,
+      "stars": 9579
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "gain": 43,
+      "stars": 9183
+    },
+    {
+      "repo": "xcl-dev/xcl",
+      "gain": 73,
+      "stars": 8942
+    },
+    {
+      "repo": "4lwayz/portwatch-vi",
+      "gain": 321,
+      "stars": 7968
+    },
+    {
+      "repo": "KKKKhazix/agent-autoloop",
+      "gain": 104,
+      "stars": 6944
+    },
+    {
+      "repo": "Hut-hzf/ung220z-tool",
+      "gain": 214,
+      "stars": 6402
+    },
+    {
+      "repo": "XinaTian/MROffice",
+      "gain": 371,
+      "stars": 6191
+    },
+    {
+      "repo": "simplexai-labs/linger",
+      "gain": 218,
+      "stars": 5637
+    },
+    {
+      "repo": "deepseek-ai/chat-demo",
+      "gain": 22,
+      "stars": 5579
+    },
+    {
+      "repo": "expo/exact",
+      "gain": 116,
+      "stars": 5447
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "gain": 274,
+      "stars": 5161
+    },
+    {
+      "repo": "pithings/unkernel",
+      "gain": 888,
+      "stars": 5047
+    },
+    {
+      "repo": "AFK-surf/xnulinux",
+      "gain": 125,
+      "stars": 4879
+    },
+    {
+      "repo": "JenkinWoo/sheeridVerify",
+      "gain": 56,
+      "stars": 4726
+    },
+    {
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "gain": 497,
+      "stars": 4633
+    },
+    {
+      "repo": "tangerineturtle1/NX2navi",
+      "gain": 0,
+      "stars": 4359
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "gain": 643,
+      "stars": 4310
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "gain": 1044,
+      "stars": 4280
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "gain": 742,
+      "stars": 4240
+    },
+    {
+      "repo": "jhaizhou-ops/S2Arm",
+      "gain": 86,
+      "stars": 4181
+    },
+    {
+      "repo": "FrigadeHQ/yogurt",
+      "gain": 85,
+      "stars": 3972
+    },
+    {
+      "repo": "shanselman/gputaskman",
+      "gain": 33,
+      "stars": 3956
+    },
+    {
+      "repo": "ProjectLeonida/mandy",
+      "gain": 378,
+      "stars": 3903
+    },
+    {
+      "repo": "jamesondh/chimera-vocal-synth",
+      "gain": 119,
+      "stars": 3631
+    },
+    {
+      "repo": "RMvdesi/obsidian-prism",
+      "gain": 275,
+      "stars": 3609
+    },
+    {
+      "repo": "fxceless/victory-fork",
+      "gain": 0,
+      "stars": 3391
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "gain": 3386,
+      "stars": 3386
+    },
+    {
+      "repo": "ZiChuanLan/freebie-radar",
+      "gain": 108,
+      "stars": 3356
+    },
+    {
+      "repo": "WhiteBr1ck/agy-powertools",
+      "gain": 566,
+      "stars": 3353
+    },
+    {
+      "repo": "sarpstar/cinecode",
+      "gain": 40,
+      "stars": 3290
+    },
+    {
+      "repo": "imxieyi/Kernarium",
+      "gain": 40,
+      "stars": 3258
+    },
+    {
+      "repo": "apex-compute/ANR",
+      "gain": 24,
+      "stars": 3226
+    },
+    {
+      "repo": "Kianuni/Erosion-CN",
+      "gain": 188,
+      "stars": 3158
+    },
+    {
+      "repo": "iamajmeena/neonclipping",
+      "gain": 65,
+      "stars": 3157
+    },
+    {
+      "repo": "Immortal-Protocols/lastbook",
+      "gain": 25,
+      "stars": 3157
+    },
+    {
+      "repo": "HolyArrs/HolyArrs",
+      "gain": 67,
+      "stars": 3139
+    },
+    {
+      "repo": "Noniv/abyssal-garden",
+      "gain": 32,
+      "stars": 3130
+    },
+    {
+      "repo": "govijr/terminal-mac",
+      "gain": 22,
+      "stars": 3014
+    },
+    {
+      "repo": "sybil-solutions/inference-optimisation-skill",
+      "gain": 36,
+      "stars": 3007
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "gain": 686,
+      "stars": 2969
+    },
+    {
+      "repo": "INK-Q/agy-fast",
+      "gain": 270,
+      "stars": 2965
+    },
+    {
+      "repo": "pierridotite/mobile-agent-testers",
+      "gain": 138,
+      "stars": 2954
+    },
+    {
+      "repo": "opensetlabs/openset-llm",
+      "gain": 387,
+      "stars": 2952
+    },
+    {
+      "repo": "DIYgod/pinky",
+      "gain": 38,
+      "stars": 2925
+    },
+    {
+      "repo": "Leviidev/Henge",
+      "gain": 39,
+      "stars": 2757
+    },
+    {
+      "repo": "CzzzzzzJ/mdldm-maitian",
+      "gain": 80,
+      "stars": 2521
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "gain": 2496,
+      "stars": 2496
+    },
+    {
+      "repo": "IainKay/ram-altman",
+      "gain": 9,
+      "stars": 2448
+    },
+    {
+      "repo": "Sandflow-ai/sand3d",
+      "gain": 35,
+      "stars": 2431
+    },
+    {
+      "repo": "JosssphZhou/poki",
+      "gain": 83,
+      "stars": 2386
+    },
+    {
+      "repo": "qianyiai/KuroCat",
+      "gain": 259,
+      "stars": 2356
+    },
+    {
+      "repo": "CzJam/gjgjxweb",
+      "gain": 15,
+      "stars": 2234
+    },
+    {
+      "repo": "xikhar/papercraft",
+      "gain": 2233,
+      "stars": 2233
+    },
+    {
+      "repo": "Renly1994/xiaotang-daozai",
+      "gain": 80,
+      "stars": 2232
+    },
+    {
+      "repo": "QuixiAI/nvdriver",
+      "gain": 2224,
+      "stars": 2224
+    },
+    {
+      "repo": "Leaf82770/windows-mica-backdrop-customizer",
+      "gain": 2153,
+      "stars": 2153
+    },
+    {
+      "repo": "WoYun520/gif-factory",
+      "gain": 8,
+      "stars": 2153
+    },
+    {
+      "repo": "HybridRobotics/supermimic",
+      "gain": 23,
+      "stars": 2151
+    },
+    {
+      "repo": "Goblinmine/homelab-diagram",
+      "gain": 28,
+      "stars": 2147
+    },
+    {
+      "repo": "mmdoctor/google-pro-helper",
+      "gain": 24,
+      "stars": 2143
+    },
+    {
+      "repo": "agentes-chat/agentes-chat",
+      "gain": 22,
+      "stars": 2135
+    },
+    {
+      "repo": "quartzdev666/windows-pdf-editor",
+      "gain": 2131,
+      "stars": 2131
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "gain": 2117,
+      "stars": 2117
+    },
+    {
+      "repo": "haziqahmedqasmi/PeakCut",
+      "gain": 54,
+      "stars": 2105
+    },
+    {
+      "repo": "os6/nospeaker",
+      "gain": 39,
+      "stars": 2089
+    },
+    {
+      "repo": "R0Y00/Xbox2Windows",
+      "gain": 14,
+      "stars": 2087
+    },
+    {
+      "repo": "hollow-445/windows-keyboard-manager",
+      "gain": 2056,
+      "stars": 2056
+    },
+    {
+      "repo": "Quill400/windows-image-viewer",
+      "gain": 2034,
+      "stars": 2034
+    },
+    {
+      "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "gain": 2024,
+      "stars": 2024
+    },
+    {
+      "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "gain": 2002,
+      "stars": 2002
+    },
+    {
+      "repo": "voyager-so/vork",
+      "gain": 2001,
+      "stars": 2001
+    },
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "gain": 645,
+      "stars": 289401
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "gain": 1011,
+      "stars": 202423
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "gain": 1033,
+      "stars": 91650
+    },
+    {
+      "repo": "storytold/photocraft",
+      "gain": 225,
+      "stars": 82370
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "gain": 705,
+      "stars": 80770
+    },
+    {
+      "repo": "eternity4719/HowToLiveBetter",
+      "gain": 140,
+      "stars": 78130
+    },
+    {
+      "repo": "bilawalsidhu/gods-eye-view",
+      "gain": 201,
+      "stars": 67664
+    },
+    {
+      "repo": "boykopovar/AnyPS5",
+      "gain": 177,
+      "stars": 63458
+    },
+    {
+      "repo": "Gathin23/cleanyourtv",
+      "gain": 343,
+      "stars": 62257
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "gain": 142,
+      "stars": 54154
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "gain": 413,
+      "stars": 49602
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "gain": 835,
+      "stars": 46501
+    },
+    {
+      "repo": "yetone/magpie",
+      "gain": 695,
+      "stars": 43911
+    },
+    {
+      "repo": "vorssaint/vorssaint-utils",
+      "gain": 151,
+      "stars": 37143
+    },
+    {
+      "repo": "anywhere-labs/dsh-desktop",
+      "gain": 84,
+      "stars": 37129
+    },
+    {
+      "repo": "NandhaKishorM/laya",
+      "gain": 33,
+      "stars": 36088
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "gain": 1014,
+      "stars": 35573
+    },
+    {
+      "repo": "baidu/Unlimited-OCR",
+      "gain": 35,
+      "stars": 32989
+    },
+    {
+      "repo": "KnifeLemon/Filee",
+      "gain": 415,
+      "stars": 32943
+    },
+    {
+      "repo": "hypit-ai/hypit",
+      "gain": 93,
+      "stars": 31968
+    },
+    {
+      "repo": "wheresryan22/anatomy",
+      "gain": 190,
+      "stars": 29948
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "gain": 404,
+      "stars": 29470
+    },
+    {
+      "repo": "guillaumemeyer/watermarks-remover",
+      "gain": 134,
+      "stars": 29319
+    },
+    {
+      "repo": "xai-org/grok-build",
+      "gain": 57,
+      "stars": 28003
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "gain": 1588,
+      "stars": 27284
+    },
+    {
+      "repo": "deepseek-ai/DeepInfer",
+      "gain": 27,
+      "stars": 26472
+    },
+    {
+      "repo": "google-research/harness2",
+      "gain": 393,
+      "stars": 26089
+    },
+    {
+      "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "gain": 92,
+      "stars": 25964
+    },
+    {
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "gain": 103,
+      "stars": 24926
+    },
+    {
+      "repo": "DuarteSantos8/openGym",
+      "gain": 209,
+      "stars": 24889
+    },
+    {
+      "repo": "browser-use/jev-ultrafast",
+      "gain": 16,
+      "stars": 24814
+    },
+    {
+      "repo": "lexmount/moli",
+      "gain": 111,
+      "stars": 24754
+    },
+    {
+      "repo": "heydamir/unslop",
+      "gain": 881,
+      "stars": 24427
+    },
+    {
+      "repo": "google/elephant-goldfish-model",
+      "gain": 268,
+      "stars": 24259
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "gain": 444,
+      "stars": 24053
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "gain": 382,
+      "stars": 23896
+    },
+    {
+      "repo": "firecrawl/anydoc",
+      "gain": 23,
+      "stars": 23787
+    },
+    {
+      "repo": "jub0t/Concat",
+      "gain": 489,
+      "stars": 23726
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "gain": 537,
+      "stars": 23351
+    },
+    {
+      "repo": "latent-spaces/brag",
+      "gain": 105,
+      "stars": 23035
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "gain": 295,
+      "stars": 23035
+    },
+    {
+      "repo": "Droid-Deck/DroidDeck",
+      "gain": 196,
+      "stars": 22824
+    },
+    {
+      "repo": "storytold/pdfcraft",
+      "gain": 147,
+      "stars": 22230
+    },
+    {
+      "repo": "img2threejs/img2threejs",
+      "gain": 79,
+      "stars": 22199
+    },
+    {
+      "repo": "Zagitta/gpu-unlock",
+      "gain": 119,
+      "stars": 21666
+    },
+    {
+      "repo": "dataelement/dsh-desktop",
+      "gain": 112,
+      "stars": 20846
+    },
+    {
+      "repo": "experientiallabs/experiential",
+      "gain": 173,
+      "stars": 20146
+    },
+    {
+      "repo": "anefzaoui/misterdownloadmanager",
+      "gain": 527,
+      "stars": 20037
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "gain": 61,
+      "stars": 19743
+    },
+    {
+      "repo": "tangency-labs/solidcraft",
+      "gain": 231,
+      "stars": 19364
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "gain": 85,
+      "stars": 19313
+    },
+    {
+      "repo": "robbietilton/Compositor",
+      "gain": 36,
+      "stars": 18974
+    },
+    {
+      "repo": "lidge-jun/opencodex",
+      "gain": 39,
+      "stars": 18829
+    },
+    {
+      "repo": "storytold/wordcraft",
+      "gain": 54,
+      "stars": 18821
+    },
+    {
+      "repo": "openai/math",
+      "gain": 60,
+      "stars": 18693
+    },
+    {
+      "repo": "google/artemis",
+      "gain": 28,
+      "stars": 18298
+    },
+    {
+      "repo": "langchain-ai/openwiki",
+      "gain": 29,
+      "stars": 18197
+    },
+    {
+      "repo": "FlashML-org/FreeToken",
+      "gain": 24,
+      "stars": 17857
+    },
+    {
+      "repo": "laoma528/awesome-zhuiju-free",
+      "gain": 105,
+      "stars": 17089
+    },
+    {
+      "repo": "seedds/nxnative",
+      "gain": 84,
+      "stars": 17086
+    },
+    {
+      "repo": "elayadesign/ai-design-skills",
+      "gain": 88,
+      "stars": 17025
+    },
+    {
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "gain": 94,
+      "stars": 16901
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "gain": 41,
+      "stars": 16606
+    },
+    {
+      "repo": "yc-software/qm",
+      "gain": 84,
+      "stars": 16132
+    },
+    {
+      "repo": "miuuyy/codex-chatgpt-web",
+      "gain": 8,
+      "stars": 16021
+    },
+    {
+      "repo": "Fei-Away/Codex-Dream-Skin",
+      "gain": 8,
+      "stars": 15503
+    },
+    {
+      "repo": "peach-mitao/peach",
+      "gain": 18,
+      "stars": 15500
+    },
+    {
+      "repo": "cdyforever/how-to-live-better",
+      "gain": 37,
+      "stars": 15202
+    },
+    {
+      "repo": "JuneYaooo/rea-video",
+      "gain": 604,
+      "stars": 15148
+    },
+    {
+      "repo": "shihabal3amri/DiPlay",
+      "gain": 52,
+      "stars": 14374
+    },
+    {
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "gain": 381,
+      "stars": 14129
+    },
+    {
+      "repo": "amosblomqvist/learnharness",
+      "gain": 414,
+      "stars": 14009
+    },
+    {
+      "repo": "pengchujin/aerial-tv",
+      "gain": 131,
+      "stars": 13754
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "gain": 504,
+      "stars": 13124
+    },
+    {
+      "repo": "storytold/vectorcraft",
+      "gain": 29,
+      "stars": 12230
+    },
+    {
+      "repo": "KKKKhazix/AIHOT",
+      "gain": 64,
+      "stars": 11631
+    },
+    {
+      "repo": "Jakeschincariol/replica-skill",
+      "gain": 85,
+      "stars": 11072
+    },
+    {
+      "repo": "Edge0-AI/Edge0",
+      "gain": 50,
+      "stars": 11061
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "gain": 377,
+      "stars": 10968
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "gain": 397,
+      "stars": 10775
+    },
+    {
+      "repo": "RoutineMiku/apkstart",
+      "gain": 239,
+      "stars": 10716
+    },
+    {
+      "repo": "zortos293/Lichii",
+      "gain": 53,
+      "stars": 10489
+    },
+    {
+      "repo": "wangzan101/Mika",
+      "gain": 206,
+      "stars": 10475
+    },
+    {
+      "repo": "Albert-Weasker/niubigeo",
+      "gain": 88,
+      "stars": 10349
+    },
+    {
+      "repo": "aws/aws-emulator",
+      "gain": 50,
+      "stars": 10309
+    },
+    {
+      "repo": "Jakeschincariol/day-trader-skill",
+      "gain": 161,
+      "stars": 10305
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "gain": 349,
+      "stars": 10269
+    },
+    {
+      "repo": "jaredpalmer/kev",
+      "gain": 13,
+      "stars": 10177
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "gain": 132,
+      "stars": 10123
+    },
+    {
+      "repo": "openfilm/openfilm",
+      "gain": 161,
+      "stars": 9971
+    },
+    {
+      "repo": "rehan-remade/universal-modder",
+      "gain": 8,
+      "stars": 9960
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "gain": 151,
+      "stars": 9821
+    },
+    {
+      "repo": "Lee-xeo/Claude-Cage",
+      "gain": 330,
+      "stars": 9743
+    },
+    {
+      "repo": "xiaoyang111222/cn-math-taxonomy",
+      "gain": 164,
+      "stars": 9704
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "gain": 201,
+      "stars": 9500
+    },
+    {
+      "repo": "mdiri-ai/SoduWork",
+      "gain": 381,
+      "stars": 9471
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "gain": 54,
+      "stars": 9426
+    },
+    {
+      "repo": "rddmwmddr/android-ad-cleaner",
+      "gain": 60,
+      "stars": 9191
+    },
+    {
+      "repo": "unclebob/ub-mode",
+      "gain": 79,
+      "stars": 9113
+    },
+    {
+      "repo": "anomalyco/rune",
+      "gain": 287,
+      "stars": 9091
+    },
+    {
+      "repo": "zai-org/ZCode",
+      "gain": 23,
+      "stars": 9000
+    },
+    {
+      "repo": "LNPANDY/NX2Apple",
+      "gain": 144,
+      "stars": 8940
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "gain": 38,
+      "stars": 8648
+    },
+    {
+      "repo": "valentderah/totk-pc-recomp",
+      "gain": 68,
+      "stars": 8588
+    },
+    {
+      "repo": "jev-chat/jev-chat-jarvis",
+      "gain": 15,
+      "stars": 8559
+    },
+    {
+      "repo": "tidain/YunX-Desktop",
+      "gain": 212,
+      "stars": 8546
+    },
+    {
+      "repo": "ly05010419/MacNativeGames",
+      "gain": 22,
+      "stars": 8432
+    },
+    {
+      "repo": "yang0/handraw-style",
+      "gain": 58,
+      "stars": 8400
+    },
+    {
+      "repo": "microsoft/TokenEconomizer",
+      "gain": 41,
+      "stars": 8284
+    },
+    {
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "gain": 185,
+      "stars": 8247
+    },
+    {
+      "repo": "qingjian-team/qingjian",
+      "gain": 26,
+      "stars": 8232
+    },
+    {
+      "repo": "havenicec/google-qr-sms-helper",
+      "gain": 374,
+      "stars": 8225
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "gain": 122,
+      "stars": 8219
+    },
+    {
+      "repo": "vercel-labs/ui",
+      "gain": 160,
+      "stars": 8173
+    },
+    {
+      "repo": "tamaratran/fast-jev-compaction",
+      "gain": 1,
+      "stars": 8036
+    },
+    {
+      "repo": "alchaincyf/huashu-art-motion",
+      "gain": 98,
+      "stars": 8033
+    },
+    {
+      "repo": "thtbee/nectarlink",
+      "gain": 305,
+      "stars": 7993
+    },
+    {
+      "repo": "Oldcircle/geo-sleuth",
+      "gain": 115,
+      "stars": 7962
+    },
+    {
+      "repo": "storytold/gridcraft",
+      "gain": 27,
+      "stars": 7935
+    },
+    {
+      "repo": "Louis-CFM/coucou",
+      "gain": 13,
+      "stars": 7527
+    },
+    {
+      "repo": "qybaihe/bla",
+      "gain": 115,
+      "stars": 7380
+    },
+    {
+      "repo": "haydenschmitty/floorplan",
+      "gain": 131,
+      "stars": 7378
+    },
+    {
+      "repo": "egoist/mygo",
+      "gain": 119,
+      "stars": 7286
+    },
+    {
+      "repo": "Mak5er/AirCard",
+      "gain": 30,
+      "stars": 7263
+    },
+    {
+      "repo": "mizorewww/laya-mlx",
+      "gain": 1,
+      "stars": 7139
+    },
+    {
+      "repo": "yi1108/printfilm",
+      "gain": 2600,
+      "stars": 7107
+    }
+  ],
+  "enrichedAt": "2026-12-01T06:25:11.549Z",
+  "readmeAt": "2026-12-01T06:25:16.712Z",
+  "streaks": [
+    {
+      "repo": "storytold/craft-anything",
+      "weeks": 3,
+      "totalGain": 26347,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 15027,
+          "stars": 34348,
+          "rank": 1
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 6803,
+          "stars": 41151,
+          "rank": 4
+        },
+        {
+          "week": "2026-11-30",
+          "gain": 4517,
+          "stars": 45668,
+          "rank": 7
+        }
+      ],
+      "bestRank": 1
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "weeks": 3,
+      "totalGain": 23921,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 10149,
+          "stars": 76846,
+          "rank": 5
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 7079,
+          "stars": 83925,
+          "rank": 3
+        },
+        {
+          "week": "2026-11-30",
+          "gain": 6693,
+          "stars": 90618,
+          "rank": 6
+        }
+      ],
+      "bestRank": 3
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "weeks": 3,
+      "totalGain": 17915,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 7767,
+          "stars": 24412,
+          "rank": 7
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 5736,
+          "stars": 30148,
+          "rank": 5
+        },
+        {
+          "week": "2026-11-30",
+          "gain": 4412,
+          "stars": 34560,
+          "rank": 8
+        }
+      ],
+      "bestRank": 5
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "weeks": 2,
+      "totalGain": 18686,
+      "detail": [
+        {
+          "week": "2026-11-02",
+          "gain": 12062,
+          "stars": 44714,
+          "rank": 1
+        },
+        {
+          "week": "2026-11-09",
+          "gain": 6624,
+          "stars": 50842,
+          "rank": 7
+        }
+      ],
+      "bestRank": 1
+    },
+    {
+      "repo": "heydamir/unslop",
+      "weeks": 2,
+      "totalGain": 9809,
+      "detail": [
+        {
+          "week": "2026-11-16",
+          "gain": 6620,
+          "stars": 17024,
+          "rank": 9
+        },
+        {
+          "week": "2026-11-23",
+          "gain": 3189,
+          "stars": 20213,
+          "rank": 9
+        }
+      ],
+      "bestRank": 9
+    }
+  ]
+}
