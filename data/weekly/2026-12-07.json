@@ -1,0 +1,1207 @@
+{
+  "version": 1,
+  "since": "weekly",
+  "capturedAt": "2026-12-06T22:44:29.750Z",
+  "capturedAtCN": "2026-12-07 06:44:29",
+  "dateKey": "2026-12-07",
+  "window": {
+    "startISO": "2026-11-30",
+    "endISO": "2026-12-07",
+    "label": "2026-11-30至2026-12-07"
+  },
+  "source": "https://api.github.com/search/repositories（分层查询：近 1 周新建 / 近 1 月新建 / 近 3 月新建）",
+  "snapshotFile": null,
+  "threshold": 500,
+  "maxItems": 10,
+  "totalParsed": 137,
+  "passedCount": 96,
+  "items": [
+    {
+      "repo": "wrong-nebula/forma",
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 11140,
+      "forks": 896,
+      "gain": 11140,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/wrong-nebula/forma",
+      "createdAt": "2026-12-02T18:09:07Z",
+      "pushedAt": "2026-12-06T19:17:18Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "openIssues": 134,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 周新建",
+      "_ageDays": 4,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "3d, 3mf, ai-agents, cad, gltf, mcp",
+      "ageDays": 4,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quickstart",
+        "installSection": "## Quickstart\n\n### Option 1 — Zero-Install via npm (Cross-Platform WASM)\n\n```bash\nnpx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF\n```\n\n### Option 2 — Build Native Rust Binary (~1.7–1.8 MB)\n\n```bash\ngit clone https://github.com/wrong-nebula/forma.git\ncd forma\ncargo build --release\n./target/release/forma eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF\n```\n\n<p align=\"center\">\n  <img src=\"assets/readme_quad_views.png\" alt=\"Built-In Pure-Rust 4-View Studio Renders\" width=\"100%\" />\n</p>\n\n---",
+        "installCommands": [
+          "npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF",
+          "git clone https://github.com/wrong-nebula/forma.git\ncd forma\ncargo build --release\n./target/release/forma eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF",
+          "Run `curl -fsSL https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/agent-setup.md`, read all of it, and set up Forma for me."
+        ],
+        "intro": "**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.** Forma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Forma-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero",
+        "found": true,
+        "source": "api",
+        "readmeLength": 20543
+      }
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "lang": "Go",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "stars": 33416,
+      "forks": 12032,
+      "gain": 7718,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "pushedAt": "2026-12-06T22:15:18Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 97,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 59,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "ai, ai-agents, artex, autonomous-agents, bug-bounty, docker",
+      "ageDays": 59,
+      "isNew": true,
+      "relativeHeatPct": 23.1,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quick start",
+        "installSection": "## Quick start\n\n```bash\ngit clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)\ndocker compose build artex artex-runner\ndocker compose --profile build-only build artex-worker artex-egress-proxy\ndocker compose up -d            # starts PostgreSQL, the panel and the runner\n```\n\nThe `artex-worker` and `artex-egress-proxy` images are build-only services: the runner\ninstantiates them per task from the Docker socket, and a plain `docker compose up -d --build`\ndoes not build them, so the first task of a fresh install would fail with\n`No such image: artex-egress-proxy:local` (#900).\n\nOpen **http://localhost:8787**. On the first visit `/setup` asks for the one-time setup token\nprinted at startup:\n\n```bash\ndocker compose logs artex | grep \"Setup token\"\n```\n\n> **On Docker Desktop for Windows or macOS**, add the Desktop overlay so agent isolation holds:\n> run the two build commands above, then start with\n> `docker compose -f docker-compose.yml -f docker-compose.desktop.yml up -d`. Without it the\n> `artex` container crash-loops on the isolation self-test. See\n> [Docker Desktop on Windows and macOS](#docker-desktop-on-windows-and-macos).\n\n> Multi-arch release images (`linux/amd64`, `linux/arm64`) are published to GitHub Container\n> Registry at `ghcr.io/baarai/artex`; `0.7.1` and later pull anonymously. For pulling the\n> prebuilt image and all other installation paths (script, binaries, source, release archives),\n> see [Installation](#installation).\n\n---",
+        "installCommands": [
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)\ndocker compose build artex artex-runner\ndocker compose --profile build-only build artex-worker artex-egress-proxy\ndocker compose up -d            # starts PostgreSQL, the panel and the runner",
+          "docker compose logs artex | grep \"Setup token\"",
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\n./install.sh",
+          "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD, optionally ANTHROPIC_API_KEY\ndocker compose build artex artex-runner\ndocker compose --profile build-only build artex-worker artex-egress-proxy\ndocker compose up -d\n# → http://localhost:8787"
+        ],
+        "intro": "**Autonomous penetration testing that keeps its receipts.** Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. --- ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into **two linked graphs**: one for what you know about",
+        "found": true,
+        "source": "api",
+        "readmeLength": 64317
+      }
+    },
+    {
+      "repo": "nvdriver/nvdriver",
+      "lang": "Rust",
+      "desc": "",
+      "stars": 7326,
+      "forks": 935,
+      "gain": 5698,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "createdAt": "2026-11-27T20:42:34Z",
+      "pushedAt": "2026-12-06T22:12:37Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 134,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "master",
+      "createdInWindow": false,
+      "_tier": "近 1 月新建",
+      "_ageDays": 9,
+      "gainMethod": "estimated-rate",
+      "gainEstimated": true,
+      "topicsLine": "",
+      "ageDays": 9,
+      "isNew": true,
+      "relativeHeatPct": 77.8,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quick Start",
+        "installSection": "## Quick Start\n\nFor a step-by-step distro install guide (Ubuntu/Debian, Arch/CachyOS, Fedora, NixOS, Secure Boot, troubleshooting, and rollback), see [docs/INSTALL.md](docs/INSTALL.md).\n\n### Prerequisites\n- Linux `x86_64` or `arm64` (`aarch64`) with kernel headers (`/lib/modules/$(uname -r)/build`)\n- Rust toolchain with the `x86_64-unknown-none` (or `aarch64-unknown-none`) target\n- Existing NVIDIA userspace libraries (`libcuda.so`, `nvidia-smi`, etc.)\n\n### Build & Validate\n```sh",
+        "installCommands": [],
+        "intro": "> **Platform:** This is the **Linux** driver repository. For Windows, see **[`nvdriver/nvdriver-windows`](https://github.com/nvdriver/nvdriver-windows)**. I am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out. eric@quixi.ai `nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver for NVIDIA GPUs. The goal is a full drop-in replacement for NVIDIA's proprietary kernel driver across co",
+        "found": true,
+        "source": "api",
+        "readmeLength": 52310
+      }
+    },
+    {
+      "repo": "gamingwithhomie/larp",
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 5537,
+      "forks": 1003,
+      "gain": 5537,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "createdAt": "2026-12-05T11:09:19Z",
+      "pushedAt": "2026-12-06T22:44:11Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "openIssues": 1180,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 周新建",
+      "_ageDays": 1,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 1,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "慎用",
+      "maintenanceNote": "未处理 issue 1180 个（相当于总星的 21%，维护压力大）",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "A modified version of [VIctory](https://github.com/Marvisak/VIctory), a compatibility layer that runs an Xbox Series title natively on Windows from files the user supplies. **This repository contains no game files, code or assets.** You need your own copy of the game. It is not affiliated with or endorsed by the game's developer or publisher. > **Questions, Saves & Setup Help:** Use **[GitHub Discussions (Q&A)](https://github.com/gamingwithhomie/larp/discussions)** or join **[Fluxer](https://flu",
+        "found": false,
+        "source": "api",
+        "readmeLength": 17832,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "lang": "Dart",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 39590,
+      "forks": 1893,
+      "gain": 5030,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "createdAt": "2026-10-25T08:09:52Z",
+      "pushedAt": "2026-12-06T22:44:13Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 1377,
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 43,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness",
+      "ageDays": 42,
+      "isNew": true,
+      "relativeHeatPct": 12.7,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## 安装",
+        "installSection": "## 安装\n\n安装要求为 Android 8.0（API 26）及以上。Release 页面上的 **arm64** 安装包适用于常见的 64 位 Android 手机；x86_64 设备和模拟器用的 x64 包在发布说明末尾的「其他版本下载」里。仓库没有 32 位 ARM 构建。\n\n1. 从 [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) 或[官网下载页](https://go.chimneys.ai/download)下载对应架构的 APK，并按系统提示允许该安装来源。\n2. 首次启动时，选择在本机安装运行环境，或连接远程主机。\n3. 为所选主机配置模型和所需凭据，再开始对话；部分远程渠道需要在主机侧配置。\n\n仅连接远程主机时，不必在手机上安装本机运行环境。手机操控只对正常模式下的本机引擎开放，需要按界面说明开启无障碍等权限；不打扰模式另外要求 Android 14 及以上，以及 Shizuku 或自连 ADB。首次使用可按[使用指南](docs/guide/README.md)逐项配置。\n\n本地引擎默认使用 PRoot 兼容启动。开发者选项中的直接启动默认关闭，开启后的兼容性和回退方式见[常见问题](docs/guide/zh/11-faq.md)。当前 Android 构建以 APK 侧载为目标，不是 Google Play 发布配置。",
+        "installCommands": [
+          "git clone https://github.com/ccch1mneyyy/dsh-go.git\ncd dsh-go\n\nbash tooling/setup-toolchain.sh\nsource tooling/env.sh\nflutter --version\njava -version\n\nbash runtime/build-runtime.sh arm64-v8a\nDSH_BETA_TOKEN_FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon"
+        ],
+        "intro": " DeepSeek Harness 的手机应用：Android 版已发布；iOS 版仍在开发和真机测试，需在 Mac 上自行签名编译（<a href=\"app/ios/README.md\">iOS 工程</a> · <a href=\"docs/architecture.md\">架构</a>）。 DSH Go 提供聊天界面、本机运行环境和远程连接，是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的第三方项目。运行在手机上的是 DSH 引擎；模型请求仍由你配置的模型提供方处理。 - **本机运行**：在 App 内安装 Ubuntu、Node.js 与 DSH 运行环境，无需 Root 或另装 Termux。 - **远程连接**：通过 SSH 或李国宝老师开发的 [DSHarness Remote](https://github.com/liguobao/ds-harness-remote) 使用电脑、服务器上的 DSH。 - **聊天与工具**：切换模型，发送图片、使用语音输入，处理工具审批",
+        "found": true,
+        "source": "api",
+        "readmeLength": 14827
+      }
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "lang": "",
+      "desc": "Agent skills",
+      "stars": 17202,
+      "forks": 1139,
+      "gain": 4923,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/janestreet/agent_skills",
+      "createdAt": "2026-11-03T16:50:21Z",
+      "pushedAt": "2026-11-30T15:10:47Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 4,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "master",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 33,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 33,
+      "isNew": true,
+      "relativeHeatPct": 28.6,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "6 天内有提交",
+      "install": {
+        "installHeading": "## How to use",
+        "installSection": "## How to use\n\nWith a coding agent that supports the common `SKILL.md` format, copy the skill\ndirectory into your agent's skills folder, then ask the agent to use it\n(\"teach me X\").\n\nWith a plain chatbot, paste the body of the skill's `SKILL.md` into the chat\n(or into a custom/system prompt), followed by what you want it to do.",
+        "installCommands": [],
+        "intro": "A collection of skills for AI agents and chatbots. Each skill is a directory containing a `SKILL.md` file with instructions for the agent. - **socratic-tutor** — turns an LLM into a strict personal tutor that teaches a topic of your choice using the Socratic method: a diagnostic, a skill map with levels 0-5, one question at a time, spaced review, and a final assessment. With a coding agent that supports the common `SKILL.md` format, copy the skill directory into your agent's skills folder, then ",
+        "found": true,
+        "source": "api",
+        "readmeLength": 1601
+      }
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "lang": "JavaScript",
+      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "stars": 95251,
+      "forks": 2721,
+      "gain": 4633,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "createdAt": "2026-09-24T16:17:19Z",
+      "pushedAt": "2026-12-06T11:58:33Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "openIssues": 125,
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 73,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "ai-agents, deepseek, deepseek-harness, developer-tools, dsh, dsh-plugin",
+      "ageDays": 73,
+      "isNew": true,
+      "relativeHeatPct": 4.9,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## 快速开始",
+        "installSection": "## 快速开始\n\n### 装进 dsh（推荐）\n\n在 dsh 的插件管理器里添加本仓库，或者用命令行：\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n装完重启应用一次，`--profile` 填你实际使用的 profile 名称。桌面端（Electron）的 profile 只允许桌面应用自己管理，这种情况请在桌面端的插件管理器里安装。\n\n### 从 npm 装\n\n本仓库发布的是带 scope 的 `@ebony-vinyl/dsh-our-free-model`：\n\n```\ndsh plugin --profile web add @ebony-vinyl/dsh-our-free-model\n```\n\n不写版本号就装 npm 上的最新版。\n\nnpm 上那个裸名的 `dsh-our-free-model` 由第三方打包，与本仓库不一致：`index.js` 与 `client.js` 被改动，还多出本仓库从未有过的 `src/channel-visibility.js`。装它拿不到签名清单校验与应用内升级。\n\n### 桌面安装包\n\nWindows 版随 Release 发布。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `<DSH_HOME>/profiles/<profile>/vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-3.0.0.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n### 独立本地服务\n\n不装 dsh 也能跑，在完整仓库根目录执行：\n\n```\nnpm run start:standalone\n```\n\n默认数据目录 `~/.our-free-model`，端口 18900，拥有自己的 API Key，不读取插件数据。启动后打开终端打印的一次性管理链接即可使用，详见[独立服务说明](packages/standalone/README.md)。\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。",
+        "installCommands": [],
+        "intro": "**简体中文** | [English](README_EN.md) 扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。 > 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。 > > *Install the plugin in dsh to use the free lane without signing in, creating an > account, or entering an API key.* > > 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，",
+        "found": true,
+        "source": "api",
+        "readmeLength": 19582
+      }
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "lang": "C++",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 53687,
+      "forks": 6195,
+      "gain": 4495,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/Niko1221/Strata",
+      "createdAt": "2026-09-24T16:40:20Z",
+      "pushedAt": "2026-12-05T21:13:44Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 2386,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 73,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 73,
+      "isNew": true,
+      "relativeHeatPct": 8.4,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "1 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\n<a id=\"option-a-the-strata-app\"></a>\n\n### Desktop app\n\n**[Download Strata for Windows, Linux or Mac →](https://github.com/Niko1221/Strata/releases/latest)**\n\nInstall the app, choose a model, and start chatting. There is one installer for each system. On first start the app\ndownloads the engine for your graphics card. [Help with the installer](docs/INSTALL.md#the-app).\n\n<sub>Files: `Strata-0.2.28-windows-x64-setup.exe` · `Strata-0.2.28-linux-x86_64.AppImage` · `Strata-0.2.28-macos-arm64.dmg`</sub>\n\n<p align=\"center\">\n  <img src=\"docs/media/app-chat.png\" width=\"900\" alt=\"Strata desktop app with a chat and live code preview side by side\">\n  <br><sub>Chat, files and a live preview in one window.</sub>\n</p>\n\n<a id=\"option-b-the-terminal-one-line\"></a>\n\n### Terminal app\n\nPrefer the terminal? Install Strata, then run **`strata launch`**.\n\n<details open>\n<summary><b>Install commands</b></summary>\n\n**Linux / Mac**\n\n```sh\ncurl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n```\n\n**Windows PowerShell**\n\n```powershell\nirm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex\n```\n\nOn Windows, open a new terminal afterwards. Then:\n\n```sh\nstrata launch\n```\n\nFollow the prompts to download and start a model. [Terminal guide](docs/TERMINAL_LAUNCH.md).\n\n</details>\n\n<p align=\"center\">\n  <img src=\"docs/media/terminal-monitor.png\" width=\"900\" alt=\"Strata terminal app showing model activity, speed, memory and recent requests\">\n  <br><sub>Watch your model and hardware while it runs.</sub>\n</p>\n\n<a id=\"build-from-source\"></a>\n\n[Build from source](docs/SOURCE_INSTALL.md) · [Docker](docs/DOCKER.md) · [Full install guide](docs/INSTALL.md)\n\n<a id=\"what-you-need\"></a>",
+        "installCommands": [
+          "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh"
+        ],
+        "intro": "**Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits. | Pack | Size | Made for | | --- | --- | --- | | **Strata Compact** | 11.49 GB | 12 GiB graphics card | | **Strata Balanced** | 22.64 GB | 24 GiB graphics card | | **Strata Ultra** | 28.08 GB | 32 GiB graphics card | **Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS.",
+        "found": true,
+        "source": "api",
+        "readmeLength": 14824
+      }
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 4403,
+      "forks": 279,
+      "gain": 4403,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "createdAt": "2026-12-02T08:36:55Z",
+      "pushedAt": "2026-12-06T18:15:46Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "openIssues": 34,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 周新建",
+      "_ageDays": 5,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 4,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Getting started",
+        "installSection": "## Getting started\n\n### Requirements\n\n- Windows 10 (21H2 or newer) or Windows 11 on Intel/AMD x64; Windows 11 on ARM64 with x64 emulation uses the same installer.\n- For x64 hardware acceleration: virtualization enabled in firmware and Windows Hypervisor Platform available and running.\n- 6 GB RAM minimum; more memory is recommended for multitasking.\n- A Vulkan-capable GPU; an SSD and sufficient free disk space for macOS are recommended.\n- An internet connection for initial setup.\n\n### Xcode and iOS Simulator resources\n\n| Workload | Minimum RAM in the Windows PC | RAM allocated to macOS | CPU allocation |\n| --- | --- | --- | --- |\n| Xcode without iOS Simulator | 8 GB | About 4 GB | Allocate according to the workload and available cores |\n| iOS Simulator | 16 GB | At least 8 GB | 6 or more vCPUs recommended for the best experience |\n\nThese allocations are configured in WSM Settings. Leave enough memory and CPU resources for Windows and other applications. Large projects and multiple simulator devices can need more resources.\n\n### Windows on ARM64\n\n`WSM-Setup-0.2.6.exe` also installs on Windows on ARM64, including Snapdragon PCs. WSM runs through Windows' x64 emulation, while the x86-64 macOS guest uses QEMU's TCG software CPU emulation. Setup, first boot and CPU-heavy apps can take several times longer than on an x64 PC using WHPX. Graphics-driver availability remains relevant, and the x86-64 guest retains its app-architecture limitations.\n\nThe AMD/ARM support changes were developer-tested on an Intel PC; real AMD and ARM64 hardware coverage is still being expanded. Include a WSM diagnostic report when reporting a platform-specific failure.\n\n### Installation\n\n1. Download [WSM-Setup-0.2.6.exe](https://github.com/mxhm11cr/WSM/releases/download/v0.2.6/WSM-Setup-0.2.6.exe).\n2. Run the installer and choose where to install WSM.\n3. Open WSM and follow the setup wizard to prepare the macOS runtime.\n4. Add a supported app or choose a built-in app from the library, then launch it from WSM or its shortcut.\n\nThe WSM package does not include a macOS disk image; setup downloads macOS from Apple. The first launch after a full shutdown takes longer than launching an app when the runtime is already running.\n\nAllow approximately **40–60 minutes for the complete initial setup on an SSD on a hardware-accelerated x64 PC**, including the macOS download and installation. This is an estimate: internet speed, storage, hardware and background load affect the total, and slower drives ",
+        "installCommands": [],
+        "intro": "WSM brings macOS applications to your Windows desktop. Inspired by the convenience of WSL, it manages a virtualized macOS runtime in the background and presents supported apps in their own windows alongside your Windows applications. After setup, add an app through the WSM library or open a supported Mac installer from File Explorer. WSM integrates app windows with the Windows taskbar, offers Start menu and desktop shortcuts, and provides shared clipboard and Windows drive access. The runtime ca",
+        "found": true,
+        "source": "api",
+        "readmeLength": 14892
+      }
+    },
+    {
+      "repo": "ersinkoc/phonebox",
+      "lang": "JavaScript",
+      "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "stars": 13070,
+      "forks": 1316,
+      "gain": 4144,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "createdAt": "2026-11-07T16:45:16Z",
+      "pushedAt": "2026-12-06T21:17:49Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 22,
+      "topics": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "old-phone",
+        "smart-stack",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "homepage": "https://ersinkoc.github.io/phonebox/",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 1 月新建",
+      "_ageDays": 29,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "android, claude-code, codex, dashboard, desk-panel, dotnet",
+      "ageDays": 29,
+      "isNew": true,
+      "relativeHeatPct": 31.7,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Quick start",
+        "installSection": "## Quick start\n\nYou need an **Android 5+ phone** (Android 6 or later recommended) and a supported computer. USB uses a data cable and USB debugging; Wi-Fi pairing\nworks without either. Release agents include .NET, so you do not need to install the runtime.\n\n### 1. Install the desktop agent\n\n**Windows 10/11 x64 or Windows 11 ARM64** — paste into a normal PowerShell window:\n\n```powershell\nirm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex\n```\n\n**Linux or macOS** — run as your own user:\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash\n```\n\nSetup downloads the latest release, checks its SHA-256 checksum, offers missing dependencies and start-at-login,\nand opens the settings at <http://127.0.0.1:8765>. It can also install the Android app over USB.\nRun setup again to update or repair the installation while keeping settings and pairings.\n\n> **Windows signing:** release agents are still unsigned: SignPath Foundation accepted PhoneBox and test signing works, and releases are signed once its release certificate is issued.\n> SmartScreen or antivirus software may warn or block them. See the [code signing policy](#code-signing-policy)\n> and [installation warnings](docs/SETUP.md#quick-start). USB debugging should be authorized only on computers you trust.\n\nRead the scripts before running them: [Windows](setup.ps1) · [Linux/macOS](setup.sh).\nThe [installation guide](docs/SETUP.md) covers options, dependencies, install paths, troubleshooting and uninstalling.\n\n### 2. Connect the phone\n\n| USB | Wi-Fi only |\n|---|---|\n| Enable **Developer options → USB debugging**, connect a data cable and accept the phone's authorization prompt. Let setup install the app, or use **Install the phone app** under **Settings → General → Phone connection** (shown when the phone doesn't have it). | Install the APK from the [latest release](https://github.com/ersinkoc/phonebox/releases/latest). Wi-Fi is off by default: open the settings page (tray icon, or `http://127.0.0.1:8765`), turn on **General → Wi-Fi & Tailscale → Let the phone connect without the USB cable**, click **Save**, then **Restart to apply** at the top. Choose **Pair a phone over Wi-Fi**, scan the pairing QR code and confirm the matching check code. |\n| Wakes and opens the panel on connection; supports app updates over adb. | No adb or developer options needed; tap the update notice on the panel to update the app over Wi-Fi. |\n\nThe phone app is not in any app sto",
+        "installCommands": [
+          "curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash",
+          "scoop bucket add phonebox https://github.com/ersinkoc/phonebox\n  scoop install main/adb phonebox/phonebox"
+        ],
+        "intro": "PC stats, AI coding sessions, music and touch controls over USB or Wi-Fi.<br> Windows, Linux and macOS. No root, PhoneBox account or cloud service required.</p> PhoneBox pairs a full-screen **Android app** with a small **desktop agent**. Build your panel in a browser-based visual editor: **155 widgets**, **31 templates**, multiple pages and a live preview. Connect several phones with , **31 templates**, multiple pages and a live preview. Connect several phones with their own layouts, or switch o",
+        "found": true,
+        "source": "api",
+        "readmeLength": 22493
+      }
+    }
+  ],
+  "allParsed": [
+    {
+      "repo": "wrong-nebula/forma",
+      "gain": 11140,
+      "stars": 11140
+    },
+    {
+      "repo": "gamingwithhomie/larp",
+      "gain": 5537,
+      "stars": 5537
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "gain": 4403,
+      "stars": 4403
+    },
+    {
+      "repo": "openai/mcpfs",
+      "gain": 2526,
+      "stars": 2526
+    },
+    {
+      "repo": "luka0x12/Lyra",
+      "gain": 1711,
+      "stars": 1711
+    },
+    {
+      "repo": "ibelick/skills",
+      "gain": 1679,
+      "stars": 1679
+    },
+    {
+      "repo": "okimesem1983/blender-ai-mcp-addon",
+      "gain": 1574,
+      "stars": 1574
+    },
+    {
+      "repo": "paipiange/uncensored-nsfw-ai-zh",
+      "gain": 1289,
+      "stars": 1289
+    },
+    {
+      "repo": "Futureppo/fuck_baidunetdisk",
+      "gain": 1269,
+      "stars": 1269
+    },
+    {
+      "repo": "EchoStretch/kstuff-ng",
+      "gain": 1213,
+      "stars": 1213
+    },
+    {
+      "repo": "seeARMS/keystone",
+      "gain": 1191,
+      "stars": 1191
+    },
+    {
+      "repo": "Wangdev0/ebti",
+      "gain": 1151,
+      "stars": 1151
+    },
+    {
+      "repo": "MiniMax-AI/MiniMax-M4",
+      "gain": 1102,
+      "stars": 1102
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "gain": 1020,
+      "stars": 1020
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "gain": 4633,
+      "stars": 95251
+    },
+    {
+      "repo": "storytold/photocraft",
+      "gain": 1189,
+      "stars": 83336
+    },
+    {
+      "repo": "Gathin23/cleanyourtv",
+      "gain": 1606,
+      "stars": 63522
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "gain": 4495,
+      "stars": 53687
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "gain": 3884,
+      "stars": 49552
+    },
+    {
+      "repo": "yetone/magpie",
+      "gain": 2992,
+      "stars": 46208
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "gain": 5030,
+      "stars": 39590
+    },
+    {
+      "repo": "NandhaKishorM/laya",
+      "gain": 160,
+      "stars": 36215
+    },
+    {
+      "repo": "KnifeLemon/Filee",
+      "gain": 1838,
+      "stars": 34368
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "gain": 7718,
+      "stars": 33416
+    },
+    {
+      "repo": "wheresryan22/anatomy",
+      "gain": 879,
+      "stars": 30637
+    },
+    {
+      "repo": "deepseek-ai/DeepInfer",
+      "gain": 1385,
+      "stars": 27830
+    },
+    {
+      "repo": "google-research/harness2",
+      "gain": 1609,
+      "stars": 27307
+    },
+    {
+      "repo": "heydamir/unslop",
+      "gain": 3390,
+      "stars": 26937
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "gain": 3511,
+      "stars": 26327
+    },
+    {
+      "repo": "google/elephant-goldfish-model",
+      "gain": 1503,
+      "stars": 25496
+    },
+    {
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "gain": 398,
+      "stars": 25221
+    },
+    {
+      "repo": "browser-use/jev-ultrafast",
+      "gain": 79,
+      "stars": 24877
+    },
+    {
+      "repo": "Droid-Deck/DroidDeck",
+      "gain": 1069,
+      "stars": 23697
+    },
+    {
+      "repo": "storytold/pdfcraft",
+      "gain": 555,
+      "stars": 22640
+    },
+    {
+      "repo": "Zagitta/gpu-unlock",
+      "gain": 524,
+      "stars": 22071
+    },
+    {
+      "repo": "anefzaoui/misterdownloadmanager",
+      "gain": 2396,
+      "stars": 21906
+    },
+    {
+      "repo": "tangency-labs/solidcraft",
+      "gain": 1043,
+      "stars": 20180
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "gain": 344,
+      "stars": 19572
+    },
+    {
+      "repo": "robbietilton/Compositor",
+      "gain": 112,
+      "stars": 19050
+    },
+    {
+      "repo": "storytold/wordcraft",
+      "gain": 276,
+      "stars": 19044
+    },
+    {
+      "repo": "openai/math",
+      "gain": 368,
+      "stars": 19001
+    },
+    {
+      "repo": "seedds/nxnative",
+      "gain": 360,
+      "stars": 17364
+    },
+    {
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "gain": 458,
+      "stars": 17265
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "gain": 4923,
+      "stars": 17202
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "gain": 210,
+      "stars": 16775
+    },
+    {
+      "repo": "JuneYaooo/rea-video",
+      "gain": 2183,
+      "stars": 16730
+    },
+    {
+      "repo": "libracoder/kiri",
+      "gain": 2096,
+      "stars": 16442
+    },
+    {
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "gain": 2150,
+      "stars": 15898
+    },
+    {
+      "repo": "amosblomqvist/learnharness",
+      "gain": 2229,
+      "stars": 15830
+    },
+    {
+      "repo": "cdyforever/how-to-live-better",
+      "gain": 186,
+      "stars": 15351
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "gain": 3131,
+      "stars": 14670
+    },
+    {
+      "repo": "shihabal3amri/DiPlay",
+      "gain": 192,
+      "stars": 14514
+    },
+    {
+      "repo": "pengchujin/aerial-tv",
+      "gain": 537,
+      "stars": 14160
+    },
+    {
+      "repo": "Minireel/HGhub",
+      "gain": 973,
+      "stars": 13378
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "gain": 2481,
+      "stars": 13073
+    },
+    {
+      "repo": "ersinkoc/phonebox",
+      "gain": 4144,
+      "stars": 13070
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "gain": 2026,
+      "stars": 12405
+    },
+    {
+      "repo": "storytold/vectorcraft",
+      "gain": 174,
+      "stars": 12375
+    },
+    {
+      "repo": "KKKKhazix/AIHOT",
+      "gain": 297,
+      "stars": 11864
+    },
+    {
+      "repo": "Jakeschincariol/replica-skill",
+      "gain": 709,
+      "stars": 11696
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "gain": 1639,
+      "stars": 11559
+    },
+    {
+      "repo": "RoutineMiku/apkstart",
+      "gain": 1071,
+      "stars": 11549
+    },
+    {
+      "repo": "Edge0-AI/Edge0",
+      "gain": 283,
+      "stars": 11294
+    },
+    {
+      "repo": "Jakeschincariol/day-trader-skill",
+      "gain": 1040,
+      "stars": 11184
+    },
+    {
+      "repo": "wangzan101/Mika",
+      "gain": 614,
+      "stars": 10884
+    },
+    {
+      "repo": "zortos293/Lichii",
+      "gain": 263,
+      "stars": 10698
+    },
+    {
+      "repo": "Lee-xeo/Claude-Cage",
+      "gain": 1195,
+      "stars": 10608
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "gain": 556,
+      "stars": 10547
+    },
+    {
+      "repo": "aws/aws-emulator",
+      "gain": 244,
+      "stars": 10504
+    },
+    {
+      "repo": "openfilm/openfilm",
+      "gain": 626,
+      "stars": 10437
+    },
+    {
+      "repo": "havenicec/google-qr-sms-helper",
+      "gain": 1775,
+      "stars": 10397
+    },
+    {
+      "repo": "jaredpalmer/kev",
+      "gain": 148,
+      "stars": 10312
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "gain": 575,
+      "stars": 10245
+    },
+    {
+      "repo": "mdiri-ai/SoduWork",
+      "gain": 1117,
+      "stars": 10208
+    },
+    {
+      "repo": "rehan-remade/universal-modder",
+      "gain": 129,
+      "stars": 10081
+    },
+    {
+      "repo": "xiaoyang111222/cn-math-taxonomy",
+      "gain": 521,
+      "stars": 10062
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "gain": 617,
+      "stars": 9916
+    },
+    {
+      "repo": "anomalyco/rune",
+      "gain": 928,
+      "stars": 9732
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "gain": 229,
+      "stars": 9601
+    },
+    {
+      "repo": "rddmwmddr/android-ad-cleaner",
+      "gain": 301,
+      "stars": 9432
+    },
+    {
+      "repo": "LNPANDY/NX2Apple",
+      "gain": 592,
+      "stars": 9388
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "gain": 242,
+      "stars": 9382
+    },
+    {
+      "repo": "unclebob/ub-mode",
+      "gain": 245,
+      "stars": 9279
+    },
+    {
+      "repo": "zai-org/ZCode",
+      "gain": 105,
+      "stars": 9082
+    },
+    {
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "gain": 942,
+      "stars": 9004
+    },
+    {
+      "repo": "valentderah/totk-pc-recomp",
+      "gain": 362,
+      "stars": 8882
+    },
+    {
+      "repo": "thtbee/nectarlink",
+      "gain": 985,
+      "stars": 8868
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "gain": 216,
+      "stars": 8826
+    },
+    {
+      "repo": "vercel-labs/ui",
+      "gain": 676,
+      "stars": 8691
+    },
+    {
+      "repo": "4lwayz/portwatch-vi",
+      "gain": 1022,
+      "stars": 8672
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "gain": 540,
+      "stars": 8638
+    },
+    {
+      "repo": "jev-chat/jev-chat-jarvis",
+      "gain": 87,
+      "stars": 8631
+    },
+    {
+      "repo": "ly05010419/MacNativeGames",
+      "gain": 147,
+      "stars": 8557
+    },
+    {
+      "repo": "microsoft/TokenEconomizer",
+      "gain": 188,
+      "stars": 8431
+    },
+    {
+      "repo": "qybaihe/bla",
+      "gain": 1365,
+      "stars": 8385
+    },
+    {
+      "repo": "alchaincyf/huashu-art-motion",
+      "gain": 942,
+      "stars": 8339
+    },
+    {
+      "repo": "Oldcircle/geo-sleuth",
+      "gain": 722,
+      "stars": 8249
+    },
+    {
+      "repo": "storytold/gridcraft",
+      "gain": 925,
+      "stars": 8060
+    },
+    {
+      "repo": "tamaratran/fast-jev-compaction",
+      "gain": 15,
+      "stars": 8050
+    },
+    {
+      "repo": "Hut-hzf/ung220z-tool",
+      "gain": 1288,
+      "stars": 7476
+    },
+    {
+      "repo": "nvdriver/nvdriver",
+      "gain": 5698,
+      "stars": 7326
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "gain": 1917,
+      "stars": 6805
+    },
+    {
+      "repo": "pithings/unkernel",
+      "gain": 2462,
+      "stars": 6626
+    },
+    {
+      "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "gain": 2250,
+      "stars": 6429
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "gain": 2703,
+      "stars": 6371
+    },
+    {
+      "repo": "simplexai-labs/linger",
+      "gain": 872,
+      "stars": 6292
+    },
+    {
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "gain": 1856,
+      "stars": 5993
+    },
+    {
+      "repo": "AFK-surf/xnulinux",
+      "gain": 1056,
+      "stars": 5810
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "gain": 2308,
+      "stars": 5809
+    },
+    {
+      "repo": "deepseek-ai/chat-demo",
+      "gain": 121,
+      "stars": 5678
+    },
+    {
+      "repo": "XinaTian/MROffice",
+      "gain": 0,
+      "stars": 5086
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "gain": 1743,
+      "stars": 4984
+    },
+    {
+      "repo": "WhiteBr1ck/agy-powertools",
+      "gain": 1729,
+      "stars": 4940
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "gain": 2938,
+      "stars": 4828
+    },
+    {
+      "repo": "ZiChuanLan/freebie-radar",
+      "gain": 1575,
+      "stars": 4823
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "gain": 2511,
+      "stars": 4798
+    },
+    {
+      "repo": "RMvdesi/obsidian-prism",
+      "gain": 1437,
+      "stars": 4771
+    },
+    {
+      "repo": "jhaizhou-ops/S2Arm",
+      "gain": 476,
+      "stars": 4572
+    },
+    {
+      "repo": "INK-Q/agy-fast",
+      "gain": 1692,
+      "stars": 4351
+    },
+    {
+      "repo": "tangerineturtle1/NX2navi",
+      "gain": 0,
+      "stars": 4351
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "gain": 1082,
+      "stars": 4327
+    },
+    {
+      "repo": "FrigadeHQ/yogurt",
+      "gain": 387,
+      "stars": 4275
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "gain": 968,
+      "stars": 4011
+    },
+    {
+      "repo": "pierridotite/mobile-agent-testers",
+      "gain": 1348,
+      "stars": 3852
+    },
+    {
+      "repo": "opensetlabs/openset-llm",
+      "gain": 1078,
+      "stars": 3542
+    },
+    {
+      "repo": "imxieyi/Kernarium",
+      "gain": 245,
+      "stars": 3463
+    },
+    {
+      "repo": "HolyArrs/HolyArrs",
+      "gain": 360,
+      "stars": 3432
+    },
+    {
+      "repo": "xikhar/papercraft",
+      "gain": 1500,
+      "stars": 3428
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "gain": 1192,
+      "stars": 3407
+    },
+    {
+      "repo": "baidu/Unlimited-SVG",
+      "gain": 1982,
+      "stars": 3398
+    },
+    {
+      "repo": "iamajmeena/neonclipping",
+      "gain": 262,
+      "stars": 3354
+    },
+    {
+      "repo": "apex-compute/ANR",
+      "gain": 94,
+      "stars": 3296
+    },
+    {
+      "repo": "Kianuni/Erosion-CN",
+      "gain": 848,
+      "stars": 3269
+    },
+    {
+      "repo": "sybil-solutions/inference-optimisation-skill",
+      "gain": 1142,
+      "stars": 3264
+    },
+    {
+      "repo": "Immortal-Protocols/lastbook",
+      "gain": 111,
+      "stars": 3243
+    },
+    {
+      "repo": "Noniv/abyssal-garden",
+      "gain": 127,
+      "stars": 3225
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "gain": 824,
+      "stars": 3180
+    }
+  ],
+  "enrichedAt": "2026-12-06T22:44:31.861Z",
+  "readmeAt": "2026-12-06T22:44:33.690Z"
+}
