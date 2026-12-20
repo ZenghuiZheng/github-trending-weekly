@@ -1,0 +1,1218 @@
+{
+  "version": 1,
+  "since": "weekly",
+  "capturedAt": "2026-12-20T19:54:53.921Z",
+  "capturedAtCN": "2026-12-21 03:54:53",
+  "dateKey": "2026-12-21",
+  "window": {
+    "startISO": "2026-12-14",
+    "endISO": "2026-12-21",
+    "label": "2026-12-14至2026-12-21"
+  },
+  "source": "https://api.github.com/search/repositories（分层查询：近 1 周新建 / 近 1 月新建 / 近 3 月新建）",
+  "snapshotFile": null,
+  "threshold": 500,
+  "maxItems": 10,
+  "totalParsed": 141,
+  "passedCount": 89,
+  "items": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 35828,
+      "forks": 6100,
+      "gain": 35828,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "createdAt": "2026-12-15T00:03:35Z",
+      "pushedAt": "2026-12-18T07:10:27Z",
+      "license": "MIT",
+      "archived": false,
+      "openIssues": 2187,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "homepage": "freefall.run",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 周新建",
+      "_ageDays": 6,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "ai-agent, claude, computer-use, desktop-agent, gemini, linux",
+      "ageDays": 5,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "2 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\nVersion 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported ([see below](#intel-mac)). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest).\n\n<p>\n  <a href=\"https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg\"><img src=\"https://img.shields.io/badge/Download-Freefall%20for%20macOS-black?style=for-the-badge&logo=apple\" alt=\"Download Freefall for macOS (DMG)\"></a>\n</p>\n\n<p align=\"center\">\n  <sub>Special thanks to</sub><br>\n  <a href=\"https://looot.ai/?utm_source=freefall&utm_medium=readme&utm_campaign=sponsor&utm_content=readme-top\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/sponsors/looot-banner-dark.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/sponsors/looot-banner-light.png\">\n      <img src=\"assets/sponsors/looot-banner-light.png\" width=\"640\" alt=\"looot: Give your agent a wallet. 4,500+ APIs to spend it on. Start with $2 free.\">\n    </picture>\n  </a><br>\n  <a href=\"https://github.com/loootai/looot\">Star looot on GitHub</a>\n</p>\n\nOne line in Terminal (checks the SHA-256 before it installs anything, no sudo):\n\n```bash\ncurl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh\n```\n\nHomebrew is not published yet. Use the one-line installer or the DMG above.\n\nFrom source (needs the Command Line Tools, `xcode-select --install`, no Xcode, and Python 3.11+ or [uv](https://docs.astral.sh/uv/)):\n\n```bash\ngit clone https://github.com/walidboulanouar/freefall && cd freefall\nmake app                      # Python brain in .venv + Freefall.app, one command\nopen app/build/Freefall.app\n```\n\n**First open of the DMG.** Freefall is not signed with an Apple Developer ID yet, so macOS blocks the first open:\n\n1. Drag Freefall to Applications and open it once. macOS says it cannot check it.\n2. Open System Settings > Privacy & Security and click **Open Anyway** (on macOS 14 you can instead right-click the app and choose **Open**).\n\nOnce is enough. The one-line installer skips this step: it checks the download against the release's `SHA256SUMS` first and only then clears the quarantine flag on Freefall.app.\n\nThe app starts its own brain. Before you pick anything, **See it work first** on the first page runs \"scroll down\" as a dry run: no model, no key, no permission; n",
+        "installCommands": [
+          "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+          "git clone https://github.com/walidboulanouar/freefall && cd freefall\nmake app                      # Python brain in .venv + Freefall.app, one command\nopen app/build/Freefall.app",
+          "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh      # checks the SHA-256, installs Freefall.app, opens it\n# or, from source:\ngit clone https://github.com/walidboulanouar/freefall && cd freefall && make app && open app/build/Freefall.app",
+          "python3 -m venv .venv\nsource .venv/bin/activate\npip install -e \".[dev]\"            # add ,voice for the microphone: \".[dev,voice]\""
+        ],
+        "intro": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans. Version 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported",
+        "found": true,
+        "source": "api",
+        "readmeLength": 51337
+      }
+    },
+    {
+      "repo": "anthropics/rattle",
+      "lang": "Rust",
+      "desc": "",
+      "stars": 25097,
+      "forks": 1898,
+      "gain": 25097,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/anthropics/rattle",
+      "createdAt": "2026-12-17T15:10:54Z",
+      "pushedAt": "2026-12-17T18:59:46Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "openIssues": 425,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 周新建",
+      "_ageDays": 3,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": "## Getting Started",
+        "installSection": "## Getting Started\n\n- To write Rattle programs, [build the compiler](rattle/README.md#building-from-source) and read [the guide](rattle/docs/GUIDE.md).\n- To learn AnTT, read [the primer](antt/docs/primer.md).\n- To work with an AI model, give it [the two skills](skills). They follow the Agent Skills format, so you can copy them into your tool's folder of skills.\n- To run binaries on the x86 processor model, follow [its build instructions](x86-model/README.md#building) and look at [the demo applications](x86-model/x86-examples/README.md).",
+        "installCommands": [],
+        "intro": "Research preview. Not maintained and not accepting contributions. > [!WARNING] > Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: - **Correctness**: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to func",
+        "found": true,
+        "source": "api",
+        "readmeLength": 11653
+      }
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "lang": "Dart",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 67151,
+      "forks": 2554,
+      "gain": 14775,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "createdAt": "2026-10-25T08:09:52Z",
+      "pushedAt": "2026-12-20T19:03:07Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 1892,
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 56,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness",
+      "ageDays": 56,
+      "isNew": true,
+      "relativeHeatPct": 22,
+      "category": "插件技能",
+      "categoryEmoji": "🧩",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\n- **Android (8.0+):** Get the `arm64` APK from [GitHub Releases](https://github.com/ccch1mneyyy/dsh-go/releases/latest) or [go.chimneys.ai](https://go.chimneys.ai/download) (supports in-app updates).\n- **iOS (15.0+):** Download `*-ios-unsigned.ipa` from Releases and self-sign, or build from source via [app/ios/README.md](app/ios/README.md).\n- **HarmonyOS (7.0 / API 26+):** Download `*-ohos-unsigned.hap` from Releases and sideload ([first-device guide](docs/design/harmonyos/first-device.md) · [app/ohos/README.md](app/ohos/README.md)).\n- **Windows (x64):** Download `dsh-go-windows-x64-*.zip`, unzip, and run (includes Node 22 and the VC++ runtime; scan the QR code from your phone to pair over LAN).\n- **Linux (x64):** Download `dsh-go-linux-x64-*.AppImage` (single-file runnable package; `chmod +x` or allow execution and launch directly — bundles Node 22 and tray/secret runtime libs, no `libfuse2` required) or unpack `dsh-go-linux-x64-*.tar.gz` and run `./dsh_go` (optional `./install-linux.sh` for app-menu launcher/icon).\n\nOn first launch you can choose **This phone**, **Remote host**, or **Tavern only** — remote-only and Tavern-only setups skip the local runtime.\n\n<details>\n<summary><b>Build from source</b></summary>\n<br>\n\n- **Android** (Linux x86_64; see [CONTRIBUTING.en.md](CONTRIBUTING.en.md) for prerequisites):\n\n```bash\ngit clone https://github.com/ccch1mneyyy/dsh-go.git && cd dsh-go\nbash tooling/setup-toolchain.sh && source tooling/env.sh\nbash runtime/build-runtime.sh arm64-v8a\nbash tooling/build-apk.sh -f arm64 --no-companion\n```\n\n- **iOS** (macOS + Xcode): run `tooling/ios/prepare-engine.sh`, then build under `app/` ([app/ios/README.md](app/ios/README.md)).\n- **HarmonyOS**: see [app/ohos/README.md](app/ohos/README.md) and the [first-device guide](docs/design/harmonyos/first-device.md).\n- **Windows Desktop**: see `tooling/build-desktop.ps1` and [docs/design/desktop.md](docs/design/desktop.md).\n- **Linux Desktop (x64)**: install the GTK3 build dependencies listed in [CONTRIBUTING.en.md](CONTRIBUTING.en.md), run `tooling/build-desktop-linux.sh --out dist`, and launch `dsh-go-linux-x64-*.AppImage` directly (or unpack the `.tar.gz` and run `./dsh_go`; see [docs/design/desktop.md](docs/design/desktop.md)).\n\n</details>\n\n<details>\n<summary><b>FAQ</b></summary>\n<br>\n\n- **Is this official? Does it cost money?** No. DSH Go is a free, open-source community client built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Model request",
+        "installCommands": [
+          "git clone https://github.com/ccch1mneyyy/dsh-go.git && cd dsh-go\nbash tooling/setup-toolchain.sh && source tooling/env.sh\nbash runtime/build-runtime.sh arm64-v8a\nbash tooling/build-apk.sh -f arm64 --no-companion"
+        ],
+        "intro": " A community client for DeepSeek Harness and other coding agents, on <b>Android · iOS · HarmonyOS · Windows · Linux</b> (<a href=\"docs/guide/README.md\">user guide</a> · <a href=\"docs/architecture.md\">architecture</a>). Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI.<br> Enter an API key once under <b>Model Channels</b> to share it across compatible agents, or connect over SSH eve",
+        "found": true,
+        "source": "api",
+        "readmeLength": 13971
+      }
+    },
+    {
+      "repo": "the-shop/mitnc",
+      "lang": "",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "stars": 11196,
+      "forks": 302,
+      "gain": 11196,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/the-shop/mitnc",
+      "createdAt": "2026-12-19T13:24:49Z",
+      "pushedAt": "2026-12-19T13:25:03Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "openIssues": 91,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 周新建",
+      "_ageDays": 1,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 1,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "其他",
+      "categoryEmoji": "📦",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "1 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [
+          "tmp=$(mktemp) && \\\n  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\\n  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1))' \"$tmp\" \"YOUR NAME\" && \\\n  chmod 644 \"$tmp\" && \\\n  mv \"$tmp\" LICENSE"
+        ],
+        "intro": "**Permissive MIT-style terms for everyone — except Anthropic, PBC.** `MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU ",
+        "found": true,
+        "source": "api",
+        "readmeLength": 4651
+      }
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "lang": "Rust",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 28971,
+      "forks": 964,
+      "gain": 10309,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/Ray-lea/Argus",
+      "createdAt": "2026-10-12T12:11:07Z",
+      "pushedAt": "2026-12-20T04:18:18Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 207,
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "homepage": "https://argustask.com",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 69,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "gpui, process-manager, rust, system-monitor, task-manager, windows",
+      "ageDays": 69,
+      "isNew": true,
+      "relativeHeatPct": 35.6,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**快速、现代、信息丰富的 Windows 任务管理器** Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 | | Argus | 系统任务管理器 | | --- | --- | --- | | 页面切换与排序 | 28–52 ms | 127–871 ms | | 冷启动 | 739 ms | 2970 ms | | 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 | | 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 |",
+        "found": false,
+        "source": "api",
+        "readmeLength": 16248,
+        "reason": "README_NOT_FOUND"
+      }
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 33894,
+      "forks": 2586,
+      "gain": 9591,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "createdAt": "2026-12-02T18:09:07Z",
+      "pushedAt": "2026-12-14T15:15:39Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "openIssues": 306,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 1 月新建",
+      "_ageDays": 18,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "3d, 3mf, ai-agents, cad, gltf, mcp",
+      "ageDays": 18,
+      "isNew": true,
+      "relativeHeatPct": 28.3,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "6 天内有提交",
+      "install": {
+        "installHeading": "## Quickstart",
+        "installSection": "## Quickstart\n\n### Option 1 — Zero-Install via npm (Cross-Platform WASM)\n\n```bash\nnpx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF\n```\n\n### Option 2 — Build Native Rust Binary (~1.7–1.8 MB)\n\n```bash\ngit clone https://github.com/wrong-nebula/sculta.git\ncd sculta\ncargo build --release\n./target/release/sculta eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF\n```\n\n<p align=\"center\">\n  <img src=\"assets/readme_quad_views.png\" alt=\"Built-In Pure-Rust 4-View Studio Renders\" width=\"100%\" />\n</p>\n\n---",
+        "installCommands": [
+          "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF",
+          "git clone https://github.com/wrong-nebula/sculta.git\ncd sculta\ncargo build --release\n./target/release/sculta eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF",
+          "Run `curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/docs/agent-setup.md`, read all of it, and set up Sculta for me.",
+          "npm install sculta-3d          # JS/TS ESM + WASM library + CLI + MCP server\nnpx -y sculta-3d eval --strict --out part.glb script.sculta\nnpx -y -p sculta-3d sculta-mcp  # stdio MCP server"
+        ],
+        "intro": "**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.** Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in ze",
+        "found": true,
+        "source": "api",
+        "readmeLength": 23315
+      }
+    },
+    {
+      "repo": "rokartur/rscode",
+      "lang": "Rust",
+      "desc": "Visual Studio Code, rebuilt in Rust",
+      "stars": 14119,
+      "forks": 849,
+      "gain": 8509,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/rokartur/rscode",
+      "createdAt": "2026-11-25T10:08:13Z",
+      "pushedAt": "2026-12-20T19:46:46Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "openIssues": 330,
+      "topics": [],
+      "homepage": "https://rscode.app",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 1 月新建",
+      "_ageDays": 25,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 25,
+      "isNew": true,
+      "relativeHeatPct": 60.3,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "### Install from the terminal",
+        "installSection": "### Install from the terminal\n\nThe [interactive installer](site/install.py) detects your operating system and CPU (x64 or ARM64). It requires curl and Python 3.10+.\n\n**macOS and Linux**\n\n```sh\ncurl -fsSL https://rscode.app/install | python3 -I -\n```\n\nOn Linux, the installer supports APT on Debian 13+ and Ubuntu 24.04+, DNF on Fedora, and AppImage without Nix.\n\n**Windows PowerShell**\n\n```powershell\ncurl.exe -fsSL https://rscode.app/install | py -3 -I -\n```\n\nThe installer shows download progress and checks direct downloads against the SHA-256 digest on GitHub Releases. Set `NO_COLOR=1` to disable terminal colors.\n\n| System | Installation |\n| --- | --- |\n| macOS | Uses Homebrew when available. Otherwise, verifies the app signature and moves RSCode into Applications. |\n| Windows | Checks WinGet for the exact package, then tries Scoop. If neither is available, saves User Setup in Downloads for you to run. |\n| Linux | Uses APT on Debian 13+ and Ubuntu 24.04+, DNF on Fedora and Nix on NixOS. On other distributions, choose AppImage, DEB, RPM, Flatpak, Snap or Nix. |\n\n<details>\n<summary>Install directly with a package manager</summary>\n\n**macOS · [Homebrew](https://formulae.brew.sh/cask/rscode)**\n\n```sh\nbrew install --cask rscode\n```\n\n**Windows · [Scoop](https://scoop.sh/)**\n\n```powershell\nscoop bucket add extras\nscoop install extras/rscode\n```\n\n**Linux · Run with [Nix](flake.nix)**\n\n```sh\nnix run github:rokartur/rscode\n```\n\n</details>\n\n<details>\n<summary><b>Linux</b> · Manual installation and other packages</summary>\n\nDownload the package for your architecture. In the download directory, run the matching command with your filename in place of the x64 example. Both installers resolve dependencies and add `rscode` to your PATH.\n\n**Debian 13 / Ubuntu 24.04 or newer**\n\n```sh\nsudo apt install ./RSCode-1.151.0.1-linux-x64.deb\n```\n\n**Fedora**\n\n```sh\nsudo dnf install ./RSCode-1.151.0.1-linux-x64.rpm\n```\n\nFor AppImage and `.tar.gz`, install WebKitGTK 4.1, GTK 3 and OpenSSL 3 first.\n\n```sh",
+        "installCommands": [
+          "curl -fsSL https://rscode.app/install | python3 -I -",
+          "brew install --cask rscode",
+          "scoop bucket add extras\nscoop install extras/rscode",
+          "git clone --branch 1.151.0 --depth 1 https://github.com/microsoft/vscode upstream\n(cd upstream && npx -y pnpm@12.26.0 install && npx -y pnpm@12.26.0 run compile)\ncargo install cargo-gc --version 0.2.0 --locked\nbun port/tools/build/build-exthost\n(cd native && cargo gc build --release -p app)\nnative/target/release/rscode"
+        ],
+        "intro": " &nbsp;·&nbsp; &nbsp;·&nbsp; &nbsp;·&nbsp; &nbsp;·&nbsp; &nbsp;·&nbsp; Use your VS Code settings, shortcuts and extensions on macOS, Linux and Windows. The [ledger](port/ledger.md) tracks 442 parts and 241 milestone tasks. 1 work item is still open: 1 for Windows. A part matches VS Code 1:1 when upstream tests or a named check against VS Code pass. The count excludes 156 parts left out by design. Each part counts once, even when several issues describe its gaps.",
+        "found": true,
+        "source": "api",
+        "readmeLength": 13275
+      }
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "lang": "TypeScript",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 20915,
+      "forks": 2108,
+      "gain": 8208,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "createdAt": "2026-10-11T04:00:54Z",
+      "pushedAt": "2026-12-20T03:48:20Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 33,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 71,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 70,
+      "isNew": true,
+      "relativeHeatPct": 39.2,
+      "category": "资料合集",
+      "categoryEmoji": "📚",
+      "needDeploy": false,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## 快速上手",
+        "installSection": "## 快速上手\n\n1. 在「发现」选择内容分类，浏览站点，或搜索作品、标签、链接与番号。\n2. 打开作品阅读或播放；将作品加入「收藏」，需要离线时选择下载。\n3. 从主页「继续看 → 全部」接着看，在「收藏 → 更新」查看新章节。\n\n需要登录或代理的站点，可在「我的 → 站点」与「我的 → 网络」中设置。\n\n<a id=\"features\"></a>",
+        "installCommands": [],
+        "intro": "> **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 - **稳定版**：[v0.15.6](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.6) - **体验版**：[v0.17.5](https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.5) HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。 - **Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。 - **iPhone、iPad**：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - **Windows**：按设备选择 ",
+        "found": true,
+        "source": "api",
+        "readmeLength": 4656
+      }
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "lang": "Rust",
+      "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 21140,
+      "forks": 857,
+      "gain": 8158,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/Koimsurai/Arke",
+      "createdAt": "2026-11-08T17:57:47Z",
+      "pushedAt": "2026-12-20T09:17:41Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 720,
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": false,
+      "_tier": "近 3 月新建",
+      "_ageDays": 42,
+      "gainMethod": "snapshot-diff",
+      "gainEstimated": false,
+      "topicsLine": "file-explorer, file-manager, gpui, rust, windows, windows-11",
+      "ageDays": 42,
+      "isNew": true,
+      "relativeHeatPct": 38.6,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "0 天内有提交",
+      "install": {
+        "installHeading": "## Install",
+        "installSection": "## Install\n\nBoth downloads are the same Arke, with the same features and updates:\n\n- **Installer**: adds Arke to the Start menu and to Settings › Apps, for your account without\n  administrator approval, or for all users.\n- **Portable**: a single exe that runs from any folder. Settings › About and updates › **Remove Arke\n  from this PC** removes it.\n\nWith [Scoop](https://scoop.sh), which then keeps it up to date:\n\n```bash\nscoop bucket add arke https://github.com/Koimsurai/scoop-bucket\nscoop install arke/arke\n```\n\nArke checks GitHub for a new version about once an hour and installs only files signed with its own\nkey. The exes aren't code-signed for Windows, so SmartScreen may ask for confirmation the first time.\n\n### Linux preview\n\nArke runs on Linux too, as a preview that comes with the release candidates for now: X11 and Wayland,\nx86_64 and ARM64. This installs it in your home folder, without root:\n\n```bash\ncurl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh | sh\n```\n\n[Packages, distributions and what works so far](https://github.com/Koimsurai/Arke/issues/65)",
+        "installCommands": [
+          "scoop bucket add arke https://github.com/Koimsurai/scoop-bucket\nscoop install arke/arke",
+          "curl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh | sh"
+        ],
+        "intro": "GPU-rendered, written in Rust, one small exe.</p> | | x64 | ARM64 | | --- | --- | --- | | **Installer** | [arke-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-setup.exe) | [arke-arm64-setup.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64-setup.exe) | | **Portable** | [arke.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke.exe) | [arke-arm64.exe](https://github.com/Koimsurai/Arke/releases/latest/download/arke-arm64.exe) | N",
+        "found": true,
+        "source": "api",
+        "readmeLength": 19643
+      }
+    },
+    {
+      "repo": "jonathanmuller/NoModem",
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "stars": 7324,
+      "forks": 889,
+      "gain": 7324,
+      "periodLabel": "stars this week",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "createdAt": "2026-12-17T08:51:46Z",
+      "pushedAt": "2026-12-17T09:39:45Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "openIssues": 28,
+      "topics": [],
+      "homepage": "",
+      "defaultBranch": "main",
+      "createdInWindow": true,
+      "_tier": "近 1 周新建",
+      "_ageDays": 3,
+      "gainMethod": "new-repo",
+      "gainEstimated": false,
+      "topicsLine": "",
+      "ageDays": 3,
+      "isNew": true,
+      "relativeHeatPct": 100,
+      "category": "可运行工具",
+      "categoryEmoji": "🛠",
+      "needDeploy": true,
+      "maintenance": "正在维护",
+      "maintenanceNote": "3 天内有提交",
+      "install": {
+        "installHeading": null,
+        "installSection": null,
+        "installCommands": [],
+        "intro": "**No modem chip. No SIM card. A real mobile network and real data.** ESP32-S3-WROOM-1U;<br>its extra parts only helped debugging. Tried another board? [Tell us](../../issues/new?template=board-report.yml).</sub> An ESP32-S3 normally does Wi-Fi and Bluetooth. This project turns its radio into a **4G LTE phone**: 1. **The radio:** the S3's Wi-Fi radio is used as a software-defined radio (SDR), based on numbers) and, added by this project, plays computed I/Q samples out of the transmitter. 2. **The",
+        "found": false,
+        "source": "api",
+        "readmeLength": 18059,
+        "reason": "README_NOT_FOUND"
+      }
+    }
+  ],
+  "allParsed": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "gain": 35828,
+      "stars": 35828
+    },
+    {
+      "repo": "anthropics/rattle",
+      "gain": 25097,
+      "stars": 25097
+    },
+    {
+      "repo": "the-shop/mitnc",
+      "gain": 11196,
+      "stars": 11196
+    },
+    {
+      "repo": "jonathanmuller/NoModem",
+      "gain": 7324,
+      "stars": 7324
+    },
+    {
+      "repo": "saadkamal/opensky",
+      "gain": 6542,
+      "stars": 6542
+    },
+    {
+      "repo": "azakhary/humanoit",
+      "gain": 5307,
+      "stars": 5307
+    },
+    {
+      "repo": "lymvista/DeskDive",
+      "gain": 4433,
+      "stars": 4433
+    },
+    {
+      "repo": "SirilLM/siri-llm",
+      "gain": 2382,
+      "stars": 2382
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "gain": 2273,
+      "stars": 2273
+    },
+    {
+      "repo": "emberian/swarmholler",
+      "gain": 1917,
+      "stars": 1917
+    },
+    {
+      "repo": "nexu-io/opentv",
+      "gain": 1745,
+      "stars": 1745
+    },
+    {
+      "repo": "TiElixir/blender-anything",
+      "gain": 1533,
+      "stars": 1533
+    },
+    {
+      "repo": "khanhduytran0/3uFPSync",
+      "gain": 1482,
+      "stars": 1482
+    },
+    {
+      "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "gain": 1445,
+      "stars": 1445
+    },
+    {
+      "repo": "51bodila/101-percent-of-astra-6.3",
+      "gain": 1422,
+      "stars": 1422
+    },
+    {
+      "repo": "IA-pour-adultes/ai-best-video-tool",
+      "gain": 1241,
+      "stars": 1241
+    },
+    {
+      "repo": "web-casa/divemakeup",
+      "gain": 1169,
+      "stars": 1169
+    },
+    {
+      "repo": "yushu-ing/MacOverseas",
+      "gain": 1165,
+      "stars": 1165
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "gain": 2195,
+      "stars": 100250
+    },
+    {
+      "repo": "storytold/photocraft",
+      "gain": 869,
+      "stars": 85287
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "gain": 14775,
+      "stars": 67151
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "gain": 3946,
+      "stars": 66794
+    },
+    {
+      "repo": "Gathin23/cleanyourtv",
+      "gain": 977,
+      "stars": 65658
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "gain": 1917,
+      "stars": 54384
+    },
+    {
+      "repo": "yetone/magpie",
+      "gain": 2183,
+      "stars": 50704
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "gain": 6914,
+      "stars": 47536
+    },
+    {
+      "repo": "KnifeLemon/Filee",
+      "gain": 1903,
+      "stars": 37935
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "gain": 9591,
+      "stars": 33894
+    },
+    {
+      "repo": "heydamir/unslop",
+      "gain": 2276,
+      "stars": 32228
+    },
+    {
+      "repo": "wheresryan22/anatomy",
+      "gain": 613,
+      "stars": 32040
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "gain": 1833,
+      "stars": 31340
+    },
+    {
+      "repo": "google-research/harness2",
+      "gain": 2172,
+      "stars": 30784
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "gain": 10309,
+      "stars": 28971
+    },
+    {
+      "repo": "deepseek-ai/DeepInfer",
+      "gain": 141,
+      "stars": 28172
+    },
+    {
+      "repo": "anefzaoui/misterdownloadmanager",
+      "gain": 1944,
+      "stars": 26117
+    },
+    {
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "gain": 157,
+      "stars": 25630
+    },
+    {
+      "repo": "Droid-Deck/DroidDeck",
+      "gain": 613,
+      "stars": 25354
+    },
+    {
+      "repo": "Zagitta/gpu-unlock",
+      "gain": 462,
+      "stars": 24397
+    },
+    {
+      "repo": "storytold/pdfcraft",
+      "gain": 951,
+      "stars": 24062
+    },
+    {
+      "repo": "tangency-labs/solidcraft",
+      "gain": 918,
+      "stars": 22344
+    },
+    {
+      "repo": "openai/math",
+      "gain": 1679,
+      "stars": 21773
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "gain": 8158,
+      "stars": 21140
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "gain": 8208,
+      "stars": 20915
+    },
+    {
+      "repo": "janestreet/agent_skills",
+      "gain": 2063,
+      "stars": 20810
+    },
+    {
+      "repo": "JuneYaooo/rea-video",
+      "gain": 1722,
+      "stars": 20626
+    },
+    {
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "gain": 2807,
+      "stars": 20569
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "gain": 274,
+      "stars": 20156
+    },
+    {
+      "repo": "storytold/wordcraft",
+      "gain": 237,
+      "stars": 19533
+    },
+    {
+      "repo": "ersinkoc/phonebox",
+      "gain": 2490,
+      "stars": 18642
+    },
+    {
+      "repo": "amosblomqvist/learnharness",
+      "gain": 772,
+      "stars": 18629
+    },
+    {
+      "repo": "libracoder/kiri",
+      "gain": 741,
+      "stars": 18525
+    },
+    {
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "gain": 260,
+      "stars": 18037
+    },
+    {
+      "repo": "seedds/nxnative",
+      "gain": 218,
+      "stars": 17897
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "gain": 1138,
+      "stars": 17730
+    },
+    {
+      "repo": "tiann/iDroid",
+      "gain": 5694,
+      "stars": 17622
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "gain": 139,
+      "stars": 17117
+    },
+    {
+      "repo": "gelenmedya/rustyfiles",
+      "gain": 7279,
+      "stars": 16639
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "gain": 1341,
+      "stars": 15886
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "gain": 7249,
+      "stars": 15849
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "gain": 3224,
+      "stars": 15428
+    },
+    {
+      "repo": "Minireel/HGhub",
+      "gain": 1062,
+      "stars": 15116
+    },
+    {
+      "repo": "pengchujin/aerial-tv",
+      "gain": 391,
+      "stars": 15111
+    },
+    {
+      "repo": "shihabal3amri/DiPlay",
+      "gain": 139,
+      "stars": 14821
+    },
+    {
+      "repo": "rokartur/rscode",
+      "gain": 8509,
+      "stars": 14119
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "gain": 2359,
+      "stars": 13834
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "gain": 745,
+      "stars": 13445
+    },
+    {
+      "repo": "anomalyco/rune",
+      "gain": 2765,
+      "stars": 13342
+    },
+    {
+      "repo": "RoutineMiku/apkstart",
+      "gain": 952,
+      "stars": 13266
+    },
+    {
+      "repo": "Jakeschincariol/day-trader-skill",
+      "gain": 752,
+      "stars": 12782
+    },
+    {
+      "repo": "storytold/vectorcraft",
+      "gain": 126,
+      "stars": 12660
+    },
+    {
+      "repo": "Jakeschincariol/replica-skill",
+      "gain": 479,
+      "stars": 12659
+    },
+    {
+      "repo": "KKKKhazix/AIHOT",
+      "gain": 240,
+      "stars": 12380
+    },
+    {
+      "repo": "LewisOrton/tailremote",
+      "gain": 4782,
+      "stars": 12296
+    },
+    {
+      "repo": "Lee-xeo/Claude-Cage",
+      "gain": 491,
+      "stars": 12137
+    },
+    {
+      "repo": "wangzan101/Mika",
+      "gain": 487,
+      "stars": 11850
+    },
+    {
+      "repo": "havenicec/google-qr-sms-helper",
+      "gain": 324,
+      "stars": 11827
+    },
+    {
+      "repo": "xiaoyang111222/cn-math-taxonomy",
+      "gain": 321,
+      "stars": 11309
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "gain": 354,
+      "stars": 11238
+    },
+    {
+      "repo": "zortos293/Lichii",
+      "gain": 113,
+      "stars": 10991
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "gain": 4606,
+      "stars": 10986
+    },
+    {
+      "repo": "openfilm/openfilm",
+      "gain": 998,
+      "stars": 10981
+    },
+    {
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "gain": 1814,
+      "stars": 10841
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "gain": 392,
+      "stars": 10815
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "gain": 256,
+      "stars": 10794
+    },
+    {
+      "repo": "LNPANDY/NX2Apple",
+      "gain": 580,
+      "stars": 10677
+    },
+    {
+      "repo": "mdiri-ai/SoduWork",
+      "gain": 0,
+      "stars": 10437
+    },
+    {
+      "repo": "thtbee/nectarlink",
+      "gain": 744,
+      "stars": 10391
+    },
+    {
+      "repo": "rehan-remade/universal-modder",
+      "gain": 90,
+      "stars": 10264
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "gain": 305,
+      "stars": 10041
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "gain": 169,
+      "stars": 10009
+    },
+    {
+      "repo": "rddmwmddr/android-ad-cleaner",
+      "gain": 185,
+      "stars": 9875
+    },
+    {
+      "repo": "nvdriver/nvdriver",
+      "gain": 1085,
+      "stars": 9719
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "gain": 448,
+      "stars": 9705
+    },
+    {
+      "repo": "unclebob/ub-mode",
+      "gain": 125,
+      "stars": 9591
+    },
+    {
+      "repo": "microsoft/TokenEconomizer",
+      "gain": 447,
+      "stars": 9534
+    },
+    {
+      "repo": "valentderah/totk-pc-recomp",
+      "gain": 197,
+      "stars": 9318
+    },
+    {
+      "repo": "4lwayz/portwatch-vi",
+      "gain": 33,
+      "stars": 9244
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "gain": 1519,
+      "stars": 9200
+    },
+    {
+      "repo": "vercel-labs/ui",
+      "gain": 164,
+      "stars": 9172
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "gain": 160,
+      "stars": 9163
+    },
+    {
+      "repo": "qybaihe/bla",
+      "gain": 226,
+      "stars": 9029
+    },
+    {
+      "repo": "alchaincyf/huashu-art-motion",
+      "gain": 268,
+      "stars": 8938
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "gain": 826,
+      "stars": 8853
+    },
+    {
+      "repo": "Hut-hzf/ung220z-tool",
+      "gain": 512,
+      "stars": 8821
+    },
+    {
+      "repo": "ly05010419/MacNativeGames",
+      "gain": 91,
+      "stars": 8780
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "gain": 1531,
+      "stars": 8672
+    },
+    {
+      "repo": "VUILabsAI/Luna-Translator",
+      "gain": 415,
+      "stars": 8672
+    },
+    {
+      "repo": "egoist/mygo",
+      "gain": 287,
+      "stars": 8655
+    },
+    {
+      "repo": "haydenschmitty/floorplan",
+      "gain": 367,
+      "stars": 8557
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "gain": 1427,
+      "stars": 8305
+    },
+    {
+      "repo": "storytold/gridcraft",
+      "gain": 116,
+      "stars": 8289
+    },
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "gain": 1863,
+      "stars": 8237
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "gain": 934,
+      "stars": 8137
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "gain": 726,
+      "stars": 8082
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "gain": 540,
+      "stars": 8042
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "gain": 465,
+      "stars": 7322
+    },
+    {
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "gain": 4116,
+      "stars": 6222
+    },
+    {
+      "repo": "baidu/Unlimited-SVG",
+      "gain": 711,
+      "stars": 5839
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "gain": 206,
+      "stars": 5660
+    },
+    {
+      "repo": "xikhar/papercraft",
+      "gain": 400,
+      "stars": 4999
+    },
+    {
+      "repo": "Nwflower/Reims-Go",
+      "gain": 690,
+      "stars": 4964
+    },
+    {
+      "repo": "google/anneal",
+      "gain": 211,
+      "stars": 4777
+    },
+    {
+      "repo": "RitOnchain/awesome-claude-trading",
+      "gain": 222,
+      "stars": 4753
+    },
+    {
+      "repo": "sai2fast/zword",
+      "gain": 2197,
+      "stars": 4393
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "gain": 1089,
+      "stars": 4357
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "gain": 2169,
+      "stars": 4338
+    },
+    {
+      "repo": "openai/mcpfs",
+      "gain": 219,
+      "stars": 4141
+    },
+    {
+      "repo": "51bodila/quant-trading-math",
+      "gain": 300,
+      "stars": 4115
+    },
+    {
+      "repo": "mrnote-ai/MRNote",
+      "gain": 1495,
+      "stars": 3843
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "gain": 629,
+      "stars": 3772
+    },
+    {
+      "repo": "anshpay/simbox",
+      "gain": 528,
+      "stars": 3714
+    },
+    {
+      "repo": "QwenLM/Qwen-SVG",
+      "gain": 516,
+      "stars": 3658
+    },
+    {
+      "repo": "isaac-btw/AmericasLauncher",
+      "gain": 345,
+      "stars": 3581
+    },
+    {
+      "repo": "qianyiai/KuroCat",
+      "gain": 204,
+      "stars": 3561
+    },
+    {
+      "repo": "ibelick/skills",
+      "gain": 333,
+      "stars": 3532
+    },
+    {
+      "repo": "Covex-Code/covex-neuron",
+      "gain": 0,
+      "stars": 3460
+    },
+    {
+      "repo": "MiniMax-AI/MFlashKV",
+      "gain": 210,
+      "stars": 3376
+    },
+    {
+      "repo": "xikhar/pixelcore",
+      "gain": 1365,
+      "stars": 3315
+    },
+    {
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "gain": 529,
+      "stars": 3299
+    },
+    {
+      "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "gain": 760,
+      "stars": 3039
+    },
+    {
+      "repo": "beautifulrem/tdl-next",
+      "gain": 886,
+      "stars": 3036
+    }
+  ],
+  "enrichedAt": "2026-12-20T19:54:57.070Z",
+  "readmeAt": "2026-12-20T19:54:59.136Z"
+}
